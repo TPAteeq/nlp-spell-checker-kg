@@ -1,0 +1,9 @@
+# Recreated by the setup steps (see README)
+.venv/
+cache/
+nltk_data/
+__pycache__/
+*.pyc
+.DS_Store
+# Course-provided assignment brief (not ours to redistribute)
+NLPA1PS5.docx

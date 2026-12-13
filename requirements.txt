@@ -1,0 +1,7 @@
+# Core dependencies for the Intelligent Spell Checker (tested with Python 3.9 - 3.12)
+flask>=2.3
+nltk>=3.8
+jellyfish>=1.0        # Metaphone phonetic codes
+wordfreq>=3.0         # Multilingual word-frequency priors (en, es)
+networkx>=3.0         # Knowledge graph (Task B)
+matplotlib>=3.7       # Plots, KG visualisation, architecture diagram
