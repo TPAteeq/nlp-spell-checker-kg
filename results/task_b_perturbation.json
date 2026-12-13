@@ -1,0 +1,665 @@
+[
+  {
+    "case": "B06",
+    "sentence": "Celebex was prescribed for her knee arthritis.",
+    "token": "Celebex",
+    "expected": "Celebrex",
+    "perturbation": "remove relation",
+    "change": "celecoxib -TREATS-> arthritis removed",
+    "before": {
+      "output": "Celebrex was prescribed for her knee arthritis.",
+      "recommendation": "Celebrex",
+      "status": "non-word / correct (conf 1.00)",
+      "context_entities": [
+        "arthritis",
+        "joints"
+      ],
+      "candidates": [
+        {
+          "word": "celebrex",
+          "final_score": 0.9978,
+          "lexical_similarity": 0.875,
+          "context_score": 0.161,
+          "kg_score": 4.5,
+          "kg_evidence": [
+            "celecoxib -TREATS-> arthritis"
+          ]
+        },
+        {
+          "word": "celebre",
+          "final_score": 0.001,
+          "lexical_similarity": 0.7857,
+          "context_score": 0.2027,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        },
+        {
+          "word": "celebra",
+          "final_score": 0.0006,
+          "lexical_similarity": 0.7857,
+          "context_score": 0.0656,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        },
+        {
+          "word": "cerebro",
+          "final_score": 0.0001,
+          "lexical_similarity": 0.6429,
+          "context_score": 0.5582,
+          "kg_score": 0.5,
+          "kg_evidence": []
+        }
+      ]
+    },
+    "after": {
+      "output": "Celebrex was prescribed for her knee arthritis.",
+      "recommendation": "Celebrex",
+      "status": "non-word / correct (conf 0.98)",
+      "context_entities": [
+        "arthritis",
+        "joints"
+      ],
+      "candidates": [
+        {
+          "word": "celebrex",
+          "final_score": 0.9843,
+          "lexical_similarity": 0.875,
+          "context_score": 0.161,
+          "kg_score": 2.5,
+          "kg_evidence": [
+            "celecoxib -TREATS-> joint_pain ; joint_pain -SYMPTOM_OF-> arthritis"
+          ]
+        },
+        {
+          "word": "celebre",
+          "final_score": 0.0074,
+          "lexical_similarity": 0.7857,
+          "context_score": 0.2027,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        },
+        {
+          "word": "celebra",
+          "final_score": 0.0042,
+          "lexical_similarity": 0.7857,
+          "context_score": 0.0656,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        },
+        {
+          "word": "cerebro",
+          "final_score": 0.001,
+          "lexical_similarity": 0.6429,
+          "context_score": 0.5582,
+          "kg_score": 0.5,
+          "kg_evidence": []
+        }
+      ]
+    },
+    "correct_before": true,
+    "correct_after": true
+  },
+  {
+    "case": "B07",
+    "sentence": "He started Celexia for depression last month.",
+    "token": "Celexia",
+    "expected": "Celexa",
+    "perturbation": "remove relation",
+    "change": "citalopram -TREATS-> depression removed",
+    "before": {
+      "output": "He started Celexa for depression last month.",
+      "recommendation": "Celexa",
+      "status": "non-word / correct (conf 0.99)",
+      "context_entities": [
+        "depression"
+      ],
+      "candidates": [
+        {
+          "word": "celexa",
+          "final_score": 0.9935,
+          "lexical_similarity": 0.8571,
+          "context_score": 0.0059,
+          "kg_score": 4.5,
+          "kg_evidence": [
+            "citalopram -TREATS-> depression"
+          ]
+        },
+        {
+          "word": "celia",
+          "final_score": 0.0042,
+          "lexical_similarity": 0.7143,
+          "context_score": 0.955,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        },
+        {
+          "word": "alexia",
+          "final_score": 0.0018,
+          "lexical_similarity": 0.7571,
+          "context_score": 0.0276,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        },
+        {
+          "word": "celeriac",
+          "final_score": 0.0004,
+          "lexical_similarity": 0.75,
+          "context_score": 0.0098,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        }
+      ]
+    },
+    "after": {
+      "output": "He started Celexa for depression last month.",
+      "recommendation": "Celexa",
+      "status": "non-word / correct (conf 0.74)",
+      "context_entities": [
+        "depression"
+      ],
+      "candidates": [
+        {
+          "word": "celexa",
+          "final_score": 0.7364,
+          "lexical_similarity": 0.8571,
+          "context_score": 0.0059,
+          "kg_score": 0.5,
+          "kg_evidence": []
+        },
+        {
+          "word": "celia",
+          "final_score": 0.1717,
+          "lexical_similarity": 0.7143,
+          "context_score": 0.955,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        },
+        {
+          "word": "alexia",
+          "final_score": 0.0717,
+          "lexical_similarity": 0.7571,
+          "context_score": 0.0276,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        },
+        {
+          "word": "celeriac",
+          "final_score": 0.0174,
+          "lexical_similarity": 0.75,
+          "context_score": 0.0098,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        }
+      ]
+    },
+    "correct_before": true,
+    "correct_after": true
+  },
+  {
+    "case": "B08",
+    "sentence": "Lamictel was added to control his seizures.",
+    "token": "Lamictel",
+    "expected": "Lamictal",
+    "perturbation": "incorrect relation",
+    "change": "lamotrigine -TREATS-> epilepsy removed AND wrong edge terbinafine -TREATS-> epilepsy added",
+    "before": {
+      "output": "Lamictal was added to control his seizures.",
+      "recommendation": "Lamictal",
+      "status": "non-word / correct (conf 1.00)",
+      "context_entities": [
+        "epilepsy"
+      ],
+      "candidates": [
+        {
+          "word": "lamictal",
+          "final_score": 1.0,
+          "lexical_similarity": 0.9125,
+          "context_score": 1.0,
+          "kg_score": 4.5,
+          "kg_evidence": [
+            "lamotrigine -TREATS-> epilepsy"
+          ]
+        }
+      ]
+    },
+    "after": {
+      "output": "Lamictal was added to control his seizures.",
+      "recommendation": "Lamictal",
+      "status": "non-word / correct (conf 1.00)",
+      "context_entities": [
+        "epilepsy"
+      ],
+      "candidates": [
+        {
+          "word": "lamictal",
+          "final_score": 1.0,
+          "lexical_similarity": 0.9125,
+          "context_score": 1.0,
+          "kg_score": 0.5,
+          "kg_evidence": []
+        }
+      ]
+    },
+    "correct_before": true,
+    "correct_after": true
+  },
+  {
+    "case": "B19",
+    "sentence": "Acetaminophin was given for the fever.",
+    "token": "Acetaminophin",
+    "expected": "Acetaminophen",
+    "perturbation": "remove alias",
+    "change": "English alias 'acetaminophen' removed from paracetamol",
+    "before": {
+      "output": "Acetaminophen was given for the fever.",
+      "recommendation": "Acetaminophen",
+      "status": "non-word / correct (conf 1.00)",
+      "context_entities": [
+        "fever"
+      ],
+      "candidates": [
+        {
+          "word": "acetaminophen",
+          "final_score": 1.0,
+          "lexical_similarity": 0.9462,
+          "context_score": 1.0,
+          "kg_score": 4.5,
+          "kg_evidence": [
+            "paracetamol -TREATS-> fever"
+          ]
+        }
+      ]
+    },
+    "after": {
+      "output": "Acetaminophin was given for the fever.",
+      "recommendation": "Acetaminophin",
+      "status": "protected: unknown proper noun (preserved)",
+      "candidates": []
+    },
+    "correct_before": true,
+    "correct_after": false
+  },
+  {
+    "case": "B22",
+    "sentence": "Patient reports dolor de cabesa since Monday.",
+    "token": "cabesa",
+    "expected": "cabeza",
+    "perturbation": "remove multilingual label",
+    "change": "Spanish label 'dolor de cabeza' removed from headache",
+    "before": {
+      "output": "Patient reports dolor de cabeza since Monday.",
+      "recommendation": "cabeza",
+      "status": "non-word / correct (conf 0.76)",
+      "context_entities": [
+        "pain"
+      ],
+      "candidates": [
+        {
+          "word": "cabeza",
+          "final_score": 0.7552,
+          "lexical_similarity": 0.9167,
+          "context_score": 0.0005,
+          "kg_score": 2.5,
+          "kg_evidence": [
+            "paracetamol -TREATS-> headache ; paracetamol -TREATS-> pain"
+          ]
+        },
+        {
+          "word": "caves",
+          "final_score": 0.0835,
+          "lexical_similarity": 0.75,
+          "context_score": 0.1279,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        },
+        {
+          "word": "cubes",
+          "final_score": 0.0584,
+          "lexical_similarity": 0.7167,
+          "context_score": 0.0763,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        },
+        {
+          "word": "cases",
+          "final_score": 0.0454,
+          "lexical_similarity": 0.6667,
+          "context_score": 0.7575,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        }
+      ]
+    },
+    "after": {
+      "output": "Patient reports dolor de cabesa since Monday.",
+      "recommendation": "cabesa",
+      "status": "non-word / keep (conf 0.27)",
+      "context_entities": [
+        "pain"
+      ],
+      "candidates": [
+        {
+          "word": "caves",
+          "final_score": 0.2722,
+          "lexical_similarity": 0.75,
+          "context_score": 0.1279,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        },
+        {
+          "word": "cabeza",
+          "final_score": 0.2021,
+          "lexical_similarity": 0.9167,
+          "context_score": 0.0005,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        },
+        {
+          "word": "cubes",
+          "final_score": 0.1903,
+          "lexical_similarity": 0.7167,
+          "context_score": 0.0763,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        },
+        {
+          "word": "cases",
+          "final_score": 0.1478,
+          "lexical_similarity": 0.6667,
+          "context_score": 0.7575,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        }
+      ]
+    },
+    "correct_before": true,
+    "correct_after": false
+  },
+  {
+    "case": "B29",
+    "sentence": "El omeprazol alivia la acidez y el reflujo.",
+    "token": "reflujo",
+    "expected": "reflujo",
+    "perturbation": "remove multilingual label",
+    "change": "Spanish label 'reflujo' removed from GERD",
+    "before": {
+      "output": "El omeprazol alivia la acidez y el reflujo.",
+      "recommendation": "reflujo",
+      "status": "protected: knowledge-graph entity 'gerd' (label: reflujo)",
+      "candidates": []
+    },
+    "after": {
+      "output": "El omeprazol alivia la acidez y el reflejo.",
+      "recommendation": "reflejo",
+      "status": "non-word / correct (conf 0.75)",
+      "context_entities": [
+        "heartburn",
+        "omeprazole"
+      ],
+      "candidates": [
+        {
+          "word": "reflejo",
+          "final_score": 0.7471,
+          "lexical_similarity": 0.9,
+          "context_score": 0.0786,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        },
+        {
+          "word": "refleja",
+          "final_score": 0.0926,
+          "lexical_similarity": 0.8,
+          "context_score": 0.0806,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        },
+        {
+          "word": "refleje",
+          "final_score": 0.063,
+          "lexical_similarity": 0.8,
+          "context_score": 0.0372,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        },
+        {
+          "word": "reflejó",
+          "final_score": 0.0292,
+          "lexical_similarity": 0.8571,
+          "context_score": 0.0007,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        }
+      ]
+    },
+    "correct_before": true,
+    "correct_after": false
+  },
+  {
+    "case": "B10",
+    "sentence": "Hydroxizine helped relieve the itching overnight.",
+    "token": "Hydroxizine",
+    "expected": "Hydroxyzine",
+    "perturbation": "remove entity",
+    "change": "entity hydroxyzine (and its relations) removed",
+    "before": {
+      "output": "Hydroxyzine helped relieve the itching overnight.",
+      "recommendation": "Hydroxyzine",
+      "status": "non-word / correct (conf 1.00)",
+      "context_entities": [
+        "itching"
+      ],
+      "candidates": [
+        {
+          "word": "hydroxyzine",
+          "final_score": 0.9999,
+          "lexical_similarity": 0.9091,
+          "context_score": 0.6661,
+          "kg_score": 4.5,
+          "kg_evidence": [
+            "hydroxyzine -TREATS-> itching"
+          ]
+        },
+        {
+          "word": "hydralazine",
+          "final_score": 0.0001,
+          "lexical_similarity": 0.7818,
+          "context_score": 0.3339,
+          "kg_score": 0.5,
+          "kg_evidence": []
+        }
+      ]
+    },
+    "after": {
+      "output": "Hydralazine helped relieve the itching overnight.",
+      "recommendation": "Hydralazine",
+      "status": "non-word / correct (conf 1.00)",
+      "context_entities": [
+        "itching"
+      ],
+      "candidates": [
+        {
+          "word": "hydralazine",
+          "final_score": 1.0,
+          "lexical_similarity": 0.7818,
+          "context_score": 1.0,
+          "kg_score": 0.5,
+          "kg_evidence": []
+        }
+      ]
+    },
+    "correct_before": true,
+    "correct_after": false
+  },
+  {
+    "case": "B06",
+    "sentence": "Celebex was prescribed for her knee arthritis.",
+    "token": "Celebex",
+    "expected": "Celebrex",
+    "perturbation": "incorrect relation",
+    "change": "celecoxib -TREATS-> arthritis removed AND wrong edge fosphenytoin (Cerebyx) -TREATS-> arthritis added",
+    "before": {
+      "output": "Celebrex was prescribed for her knee arthritis.",
+      "recommendation": "Celebrex",
+      "status": "non-word / correct (conf 1.00)",
+      "context_entities": [
+        "arthritis",
+        "joints"
+      ],
+      "candidates": [
+        {
+          "word": "celebrex",
+          "final_score": 0.9978,
+          "lexical_similarity": 0.875,
+          "context_score": 0.161,
+          "kg_score": 4.5,
+          "kg_evidence": [
+            "celecoxib -TREATS-> arthritis"
+          ]
+        },
+        {
+          "word": "celebre",
+          "final_score": 0.001,
+          "lexical_similarity": 0.7857,
+          "context_score": 0.2027,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        },
+        {
+          "word": "celebra",
+          "final_score": 0.0006,
+          "lexical_similarity": 0.7857,
+          "context_score": 0.0656,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        },
+        {
+          "word": "cerebro",
+          "final_score": 0.0001,
+          "lexical_similarity": 0.6429,
+          "context_score": 0.5582,
+          "kg_score": 0.5,
+          "kg_evidence": []
+        }
+      ]
+    },
+    "after": {
+      "output": "Celebrex was prescribed for her knee arthritis.",
+      "recommendation": "Celebrex",
+      "status": "non-word / correct (conf 0.94)",
+      "context_entities": [
+        "arthritis",
+        "joints"
+      ],
+      "candidates": [
+        {
+          "word": "celebrex",
+          "final_score": 0.9378,
+          "lexical_similarity": 0.875,
+          "context_score": 0.161,
+          "kg_score": 2.5,
+          "kg_evidence": [
+            "celecoxib -TREATS-> joint_pain ; joint_pain -SYMPTOM_OF-> arthritis"
+          ]
+        },
+        {
+          "word": "cerebyx",
+          "final_score": 0.0482,
+          "lexical_similarity": 0.7143,
+          "context_score": 0.0031,
+          "kg_score": 4.5,
+          "kg_evidence": [
+            "fosphenytoin -TREATS-> arthritis"
+          ]
+        },
+        {
+          "word": "celebre",
+          "final_score": 0.0071,
+          "lexical_similarity": 0.7857,
+          "context_score": 0.2027,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        },
+        {
+          "word": "celebra",
+          "final_score": 0.004,
+          "lexical_similarity": 0.7857,
+          "context_score": 0.0656,
+          "kg_score": 0.0,
+          "kg_evidence": []
+        }
+      ]
+    },
+    "correct_before": true,
+    "correct_after": true
+  },
+  {
+    "case": "B11",
+    "sentence": "Hydralazene was given to lower her blood pressure.",
+    "token": "Hydralazene",
+    "expected": "Hydralazine",
+    "perturbation": "incorrect relation",
+    "change": "wrong edge hydroxyzine -TREATS-> hypertension added",
+    "before": {
+      "output": "Hydralazine was given to lower her blood pressure.",
+      "recommendation": "Hydralazine",
+      "status": "non-word / correct (conf 1.00)",
+      "context_entities": [
+        "blood_pressure_test"
+      ],
+      "candidates": [
+        {
+          "word": "hydralazine",
+          "final_score": 0.9996,
+          "lexical_similarity": 0.9364,
+          "context_score": 0.9634,
+          "kg_score": 2.5,
+          "kg_evidence": [
+            "hydralazine -TREATS-> hypertension ; hypertension -DIAGNOSED_BY-> blood_pressure_test"
+          ]
+        },
+        {
+          "word": "hidralazina",
+          "final_score": 0.0004,
+          "lexical_similarity": 0.7818,
+          "context_score": 0.0366,
+          "kg_score": 2.5,
+          "kg_evidence": [
+            "hydralazine -TREATS-> hypertension ; hypertension -DIAGNOSED_BY-> blood_pressure_test"
+          ]
+        }
+      ]
+    },
+    "after": {
+      "output": "Hydralazine was given to lower her blood pressure.",
+      "recommendation": "Hydralazine",
+      "status": "non-word / correct (conf 1.00)",
+      "context_entities": [
+        "blood_pressure_test"
+      ],
+      "candidates": [
+        {
+          "word": "hydralazine",
+          "final_score": 0.9996,
+          "lexical_similarity": 0.9364,
+          "context_score": 0.9634,
+          "kg_score": 2.5,
+          "kg_evidence": [
+            "hydralazine -TREATS-> hypertension ; hypertension -DIAGNOSED_BY-> blood_pressure_test"
+          ]
+        },
+        {
+          "word": "hidralazina",
+          "final_score": 0.0004,
+          "lexical_similarity": 0.7818,
+          "context_score": 0.0366,
+          "kg_score": 2.5,
+          "kg_evidence": [
+            "hydralazine -TREATS-> hypertension ; hypertension -DIAGNOSED_BY-> blood_pressure_test"
+          ]
+        }
+      ]
+    },
+    "correct_before": true,
+    "correct_after": true
+  }
+]

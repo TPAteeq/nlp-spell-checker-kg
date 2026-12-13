@@ -1,0 +1,218 @@
+{
+  "taskA_as_is": {
+    "overall": {
+      "detection_precision": 0.2571428571428571,
+      "detection_recall": 0.4090909090909091,
+      "detection_f1": 0.31578947368421045,
+      "correction_accuracy": 0.13636363636363635,
+      "false_correction_rate": 0.05976095617529881,
+      "sentence_accuracy": 0.3142857142857143,
+      "tp": 9,
+      "fp": 26,
+      "fn": 13,
+      "gold_errors": 22,
+      "corrected": 3,
+      "correct_tokens": 251,
+      "false_changes": 15,
+      "sentences": 35,
+      "ne_preservation_rate": 0.819672131147541,
+      "ne_kept": 50,
+      "ne_total": 61
+    },
+    "by_category": {
+      "alias": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.030303030303030304,
+        "ne_preservation_rate": 0.9,
+        "gold_errors": 2,
+        "corrected": 0
+      },
+      "code_mixed": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.20930232558139536,
+        "ne_preservation_rate": 0.5714285714285714,
+        "gold_errors": 4,
+        "corrected": 0
+      },
+      "context_meaning": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.030303030303030304,
+        "ne_preservation_rate": 0.8571428571428571,
+        "gold_errors": 4,
+        "corrected": 0
+      },
+      "correct": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.09090909090909091,
+        "ne_preservation_rate": 0.7777777777777778,
+        "gold_errors": 0,
+        "corrected": 0
+      },
+      "domain_term": {
+        "correction_accuracy": 0.6,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "gold_errors": 5,
+        "corrected": 3
+      },
+      "ne_ambiguous": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "gold_errors": 6,
+        "corrected": 0
+      },
+      "not_in_kg": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.029411764705882353,
+        "ne_preservation_rate": 0.8571428571428571,
+        "gold_errors": 1,
+        "corrected": 0
+      }
+    }
+  },
+  "strategy1_lexical_context": {
+    "overall": {
+      "detection_precision": 0.45454545454545453,
+      "detection_recall": 0.45454545454545453,
+      "detection_f1": 0.45454545454545453,
+      "correction_accuracy": 0.18181818181818182,
+      "false_correction_rate": 0.01593625498007968,
+      "sentence_accuracy": 0.4,
+      "tp": 10,
+      "fp": 12,
+      "fn": 12,
+      "gold_errors": 22,
+      "corrected": 4,
+      "correct_tokens": 251,
+      "false_changes": 4,
+      "sentences": 35,
+      "ne_preservation_rate": 0.9344262295081968,
+      "ne_kept": 57,
+      "ne_total": 61
+    },
+    "by_category": {
+      "alias": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.030303030303030304,
+        "ne_preservation_rate": 0.9,
+        "gold_errors": 2,
+        "corrected": 0
+      },
+      "code_mixed": {
+        "correction_accuracy": 0.25,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "gold_errors": 4,
+        "corrected": 1
+      },
+      "context_meaning": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.030303030303030304,
+        "ne_preservation_rate": 0.8571428571428571,
+        "gold_errors": 4,
+        "corrected": 0
+      },
+      "correct": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.030303030303030304,
+        "ne_preservation_rate": 0.8888888888888888,
+        "gold_errors": 0,
+        "corrected": 0
+      },
+      "domain_term": {
+        "correction_accuracy": 0.6,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "gold_errors": 5,
+        "corrected": 3
+      },
+      "ne_ambiguous": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "gold_errors": 6,
+        "corrected": 0
+      },
+      "not_in_kg": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.029411764705882353,
+        "ne_preservation_rate": 0.8571428571428571,
+        "gold_errors": 1,
+        "corrected": 0
+      }
+    }
+  },
+  "strategy2_kg": {
+    "overall": {
+      "detection_precision": 0.9,
+      "detection_recall": 0.8181818181818182,
+      "detection_f1": 0.8571428571428572,
+      "correction_accuracy": 0.7727272727272727,
+      "false_correction_rate": 0.00398406374501992,
+      "sentence_accuracy": 0.8285714285714286,
+      "tp": 18,
+      "fp": 2,
+      "fn": 4,
+      "gold_errors": 22,
+      "corrected": 17,
+      "correct_tokens": 251,
+      "false_changes": 1,
+      "sentences": 35,
+      "ne_preservation_rate": 0.9836065573770492,
+      "ne_kept": 60,
+      "ne_total": 61
+    },
+    "by_category": {
+      "alias": {
+        "correction_accuracy": 1.0,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "gold_errors": 2,
+        "corrected": 2
+      },
+      "code_mixed": {
+        "correction_accuracy": 0.75,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "gold_errors": 4,
+        "corrected": 3
+      },
+      "context_meaning": {
+        "correction_accuracy": 0.25,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "gold_errors": 4,
+        "corrected": 1
+      },
+      "correct": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "gold_errors": 0,
+        "corrected": 0
+      },
+      "domain_term": {
+        "correction_accuracy": 1.0,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "gold_errors": 5,
+        "corrected": 5
+      },
+      "ne_ambiguous": {
+        "correction_accuracy": 1.0,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "gold_errors": 6,
+        "corrected": 6
+      },
+      "not_in_kg": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.029411764705882353,
+        "ne_preservation_rate": 0.8571428571428571,
+        "gold_errors": 1,
+        "corrected": 0
+      }
+    }
+  }
+}
