@@ -1,0 +1,49 @@
+id,category,language,original,expected,n_errors,errors
+A01,non_word,en,I recieved the package yesterday afternoon.,I received the package yesterday afternoon.,1,recieved->received
+A02,non_word,en,The goverment announced a new policy today.,The government announced a new policy today.,1,goverment->government
+A03,non_word,en,She is a very inteligent student.,She is a very intelligent student.,1,inteligent->intelligent
+A04,non_word,en,We need to buy some vegetabels for dinner.,We need to buy some vegetables for dinner.,1,vegetabels->vegetables
+A05,non_word,en,The restaraunt was closed on Monday.,The restaurant was closed on Monday.,1,restaraunt->restaurant
+A06,non_word,en,He forgot his umbrela at the office.,He forgot his umbrella at the office.,1,umbrela->umbrella
+A07,non_word,en,It was a beatiful morning in the village.,It was a beautiful morning in the village.,1,beatiful->beautiful
+A08,non_word,en,Please acknowlege receipt of this letter.,Please acknowledge receipt of this letter.,1,acknowlege->acknowledge
+A09,real_word,en,I would like a piece of cake for desert.,I would like a piece of cake for dessert.,1,desert->dessert
+A10,real_word,en,Their going to the market this evening.,They're going to the market this evening.,1,Their->They're
+A11,real_word,en,She is quiet sure about the answer.,She is quite sure about the answer.,1,quiet->quite
+A12,real_word,en,Please except my apology for the delay.,Please accept my apology for the delay.,1,except->accept
+A13,real_word,en,The dog wagged it's tail happily.,The dog wagged its tail happily.,1,it's->its
+A14,real_word,en,He is taller then his brother.,He is taller than his brother.,1,then->than
+A15,real_word,en,I need to by some milk on the way home.,I need to buy some milk on the way home.,1,by->buy
+A16,real_word,en,We where very happy with the results.,We were very happy with the results.,1,where->were
+A17,multiple,en,Teh studnets were very exited about the trip.,The students were very excited about the trip.,3,Teh->The; studnets->students; exited->excited
+A18,multiple,en,I beleive that the commitee will aprove the plan.,I believe that the committee will approve the plan.,3,beleive->believe; commitee->committee; aprove->approve
+A19,multiple,en,My freind sent me a mesage last nite.,My friend sent me a message last night.,3,freind->friend; mesage->message; nite->night
+A20,multiple,en,The wether forecast sais it will rain tomorow.,The weather forecast says it will rain tomorrow.,3,wether->weather; sais->says; tomorow->tomorrow
+A21,multiple,en,Their is no reason to worry about the experiment resluts.,There is no reason to worry about the experiment results.,2,Their->There; resluts->results
+A22,multiple,en,She definately wants to visit the musuem again.,She definitely wants to visit the museum again.,2,definately->definitely; musuem->museum
+A23,multiple,en,We should of finished the asignment yesterday.,We should have finished the assignment yesterday.,2,of->have; asignment->assignment
+A24,multiple,en,The childern were playng in the garden.,The children were playing in the garden.,2,childern->children; playng->playing
+A25,ambiguous,en,I will mail the leter tomorrow morning.,I will mail the letter tomorrow morning.,1,leter->letter
+A26,ambiguous,en,She fell down and hurt her hed badly.,She fell down and hurt her head badly.,1,hed->head
+A27,ambiguous,en,Turn rigt at the next traffic signal.,Turn right at the next traffic signal.,1,rigt->right
+A28,ambiguous,en,The wnd was blowing very hard last night.,The wind was blowing very hard last night.,1,wnd->wind
+A29,ambiguous,en,He cought the ball with one hand.,He caught the ball with one hand.,1,cought->caught
+A30,ambiguous,en,Please send me the fial report by Friday.,Please send me the final report by Friday.,1,fial->final
+A31,ambiguous,en,The hous on the corner was sold last year.,The house on the corner was sold last year.,1,hous->house
+A32,ambiguous,en,I need to chek the results again.,I need to check the results again.,1,chek->check
+A33,proper_domain,en,Dr. Ramanujan presented the results in Hyderabad last Febuary.,Dr. Ramanujan presented the results in Hyderabad last February.,1,Febuary->February
+A34,proper_domain,en,We fine-tuned a BERT tokenizer using PyTorch on two GPUs.,We fine-tuned a BERT tokenizer using PyTorch on two GPUs.,0,
+A35,proper_domain,en,Priyanka deployed the microservice to Kubernetes on Tuesday.,Priyanka deployed the microservice to Kubernetes on Tuesday.,0,
+A36,proper_domain,en,The NLP team uses spaCy and NetworkX for preprocessing.,The NLP team uses spaCy and NetworkX for preprocessing.,0,
+A37,proper_domain,en,Satya Nadella spoke about Azure at the conference in Seattle.,Satya Nadella spoke about Azure at the conference in Seattle.,0,
+A38,proper_domain,en,Our chatbot calls the OpenAI API through a Flask backend.,Our chatbot calls the OpenAI API through a Flask backend.,0,
+A39,proper_domain,en,The meeting with Ms. Okonkwo is scheduled for Wensday.,The meeting with Ms. Okonkwo is scheduled for Wednesday.,1,Wensday->Wednesday
+A40,proper_domain,en,The embeddings were trained with word2vec on the Wikipedia dump.,The embeddings were trained with word2vec on the Wikipedia dump.,0,
+A41,correct,en,The weather is lovely and the children are playing outside.,The weather is lovely and the children are playing outside.,0,
+A42,correct,en,She bought fresh bread and cheese from the local market.,She bought fresh bread and cheese from the local market.,0,
+A43,correct,en,The committee will review the proposal next week.,The committee will review the proposal next week.,0,
+A44,correct,en,They're planning to travel to Spain in the summer.,They're planning to travel to Spain in the summer.,0,
+A45,correct,en,Its color changed from green to bright yellow.,Its color changed from green to bright yellow.,0,
+A46,correct,en,He read the book quietly in the corner of the room.,He read the book quietly in the corner of the room.,0,
+A47,correct,en,The quick brown fox jumps over the lazy dog.,The quick brown fox jumps over the lazy dog.,0,
+A48,correct,en,I would rather walk than wait for the bus.,I would rather walk than wait for the bus.,0,

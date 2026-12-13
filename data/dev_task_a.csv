@@ -1,0 +1,33 @@
+id,category,language,original,expected,n_errors,errors
+D01,non_word,en,I hope you have a wonderfull holiday.,I hope you have a wonderful holiday.,1,wonderfull->wonderful
+D02,non_word,en,The libary opens at nine.,The library opens at nine.,1,libary->library
+D03,non_word,en,He was very embarassed by the mistake.,He was very embarrassed by the mistake.,1,embarassed->embarrassed
+D04,non_word,en,This is a seperate issue.,This is a separate issue.,1,seperate->separate
+D05,non_word,en,The temprature dropped sharply overnight.,The temperature dropped sharply overnight.,1,temprature->temperature
+D06,non_word,en,We visited a famous histroic castle.,We visited a famous historic castle.,1,histroic->historic
+D07,real_word,en,Their are many books on the shelf.,There are many books on the shelf.,1,Their->There
+D08,real_word,en,I can not here you very well.,I can not hear you very well.,1,here->hear
+D09,real_word,en,The whether is nice today.,The weather is nice today.,1,whether->weather
+D10,real_word,en,You should loose some weight.,You should lose some weight.,1,loose->lose
+D11,real_word,en,He past the exam easily.,He passed the exam easily.,1,past->passed
+D12,real_word,en,I have to right a report tonight.,I have to write a report tonight.,1,right->write
+D13,real_word,en,This is to expensive for me.,This is too expensive for me.,1,to->too
+D14,multiple,en,Teh cat was sleping on the sofa.,The cat was sleeping on the sofa.,2,Teh->The; sleping->sleeping
+D15,multiple,en,I realy enjoyed the concrt last weekend.,I really enjoyed the concert last weekend.,2,realy->really; concrt->concert
+D16,multiple,en,Your welcome to joyn us for diner.,You're welcome to join us for dinner.,3,Your->You're; joyn->join; diner->dinner
+D17,multiple,en,The goverment should adress the probelm.,The government should address the problem.,3,goverment->government; adress->address; probelm->problem
+D18,ambiguous,en,The prise of gold has increased.,The price of gold has increased.,1,prise->price
+D19,ambiguous,en,Can you hep me with this box?,Can you help me with this box?,1,hep->help
+D20,ambiguous,en,She wore a beautiful dres to the party.,She wore a beautiful dress to the party.,1,dres->dress
+D21,ambiguous,en,We should met at the station.,We should meet at the station.,1,met->meet
+D22,proper_domain,en,Anand trained the LSTM model with TensorFlow.,Anand trained the LSTM model with TensorFlow.,0,
+D23,proper_domain,en,The conference in Tokyo starts next Thrusday.,The conference in Tokyo starts next Thursday.,1,Thrusday->Thursday
+D24,proper_domain,en,Mr. Venkataraman reviewed the GitHub repository.,Mr. Venkataraman reviewed the GitHub repository.,0,
+D25,proper_domain,en,Our frontend sends JSON requests to the backend.,Our frontend sends JSON requests to the backend.,0,
+D26,correct,en,The children walked to school together.,The children walked to school together.,0,
+D27,correct,en,It is too cold to swim in the lake.,It is too cold to swim in the lake.,0,
+D28,correct,en,Whether we go depends on the weather.,Whether we go depends on the weather.,0,
+D29,correct,en,There is a piece of paper on the desk.,There is a piece of paper on the desk.,0,
+D30,correct,en,I accept your offer with pleasure.,I accept your offer with pleasure.,0,
+D31,correct,en,Your report was better than mine.,Your report was better than mine.,0,
+D32,correct,en,The new manager spoke to the staff.,The new manager spoke to the staff.,0,

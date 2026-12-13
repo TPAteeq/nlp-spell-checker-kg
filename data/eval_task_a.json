@@ -1,0 +1,650 @@
+[
+  {
+    "id": "A01",
+    "category": "non_word",
+    "language": "en",
+    "original": "I recieved the package yesterday afternoon.",
+    "expected": "I received the package yesterday afternoon.",
+    "errors": [
+      {
+        "position": 1,
+        "original": "recieved",
+        "expected": "received"
+      }
+    ]
+  },
+  {
+    "id": "A02",
+    "category": "non_word",
+    "language": "en",
+    "original": "The goverment announced a new policy today.",
+    "expected": "The government announced a new policy today.",
+    "errors": [
+      {
+        "position": 1,
+        "original": "goverment",
+        "expected": "government"
+      }
+    ]
+  },
+  {
+    "id": "A03",
+    "category": "non_word",
+    "language": "en",
+    "original": "She is a very inteligent student.",
+    "expected": "She is a very intelligent student.",
+    "errors": [
+      {
+        "position": 4,
+        "original": "inteligent",
+        "expected": "intelligent"
+      }
+    ]
+  },
+  {
+    "id": "A04",
+    "category": "non_word",
+    "language": "en",
+    "original": "We need to buy some vegetabels for dinner.",
+    "expected": "We need to buy some vegetables for dinner.",
+    "errors": [
+      {
+        "position": 5,
+        "original": "vegetabels",
+        "expected": "vegetables"
+      }
+    ]
+  },
+  {
+    "id": "A05",
+    "category": "non_word",
+    "language": "en",
+    "original": "The restaraunt was closed on Monday.",
+    "expected": "The restaurant was closed on Monday.",
+    "errors": [
+      {
+        "position": 1,
+        "original": "restaraunt",
+        "expected": "restaurant"
+      }
+    ]
+  },
+  {
+    "id": "A06",
+    "category": "non_word",
+    "language": "en",
+    "original": "He forgot his umbrela at the office.",
+    "expected": "He forgot his umbrella at the office.",
+    "errors": [
+      {
+        "position": 3,
+        "original": "umbrela",
+        "expected": "umbrella"
+      }
+    ]
+  },
+  {
+    "id": "A07",
+    "category": "non_word",
+    "language": "en",
+    "original": "It was a beatiful morning in the village.",
+    "expected": "It was a beautiful morning in the village.",
+    "errors": [
+      {
+        "position": 3,
+        "original": "beatiful",
+        "expected": "beautiful"
+      }
+    ]
+  },
+  {
+    "id": "A08",
+    "category": "non_word",
+    "language": "en",
+    "original": "Please acknowlege receipt of this letter.",
+    "expected": "Please acknowledge receipt of this letter.",
+    "errors": [
+      {
+        "position": 1,
+        "original": "acknowlege",
+        "expected": "acknowledge"
+      }
+    ]
+  },
+  {
+    "id": "A09",
+    "category": "real_word",
+    "language": "en",
+    "original": "I would like a piece of cake for desert.",
+    "expected": "I would like a piece of cake for dessert.",
+    "errors": [
+      {
+        "position": 8,
+        "original": "desert",
+        "expected": "dessert"
+      }
+    ]
+  },
+  {
+    "id": "A10",
+    "category": "real_word",
+    "language": "en",
+    "original": "Their going to the market this evening.",
+    "expected": "They're going to the market this evening.",
+    "errors": [
+      {
+        "position": 0,
+        "original": "Their",
+        "expected": "They're"
+      }
+    ]
+  },
+  {
+    "id": "A11",
+    "category": "real_word",
+    "language": "en",
+    "original": "She is quiet sure about the answer.",
+    "expected": "She is quite sure about the answer.",
+    "errors": [
+      {
+        "position": 2,
+        "original": "quiet",
+        "expected": "quite"
+      }
+    ]
+  },
+  {
+    "id": "A12",
+    "category": "real_word",
+    "language": "en",
+    "original": "Please except my apology for the delay.",
+    "expected": "Please accept my apology for the delay.",
+    "errors": [
+      {
+        "position": 1,
+        "original": "except",
+        "expected": "accept"
+      }
+    ]
+  },
+  {
+    "id": "A13",
+    "category": "real_word",
+    "language": "en",
+    "original": "The dog wagged it's tail happily.",
+    "expected": "The dog wagged its tail happily.",
+    "errors": [
+      {
+        "position": 3,
+        "original": "it's",
+        "expected": "its"
+      }
+    ]
+  },
+  {
+    "id": "A14",
+    "category": "real_word",
+    "language": "en",
+    "original": "He is taller then his brother.",
+    "expected": "He is taller than his brother.",
+    "errors": [
+      {
+        "position": 3,
+        "original": "then",
+        "expected": "than"
+      }
+    ]
+  },
+  {
+    "id": "A15",
+    "category": "real_word",
+    "language": "en",
+    "original": "I need to by some milk on the way home.",
+    "expected": "I need to buy some milk on the way home.",
+    "errors": [
+      {
+        "position": 3,
+        "original": "by",
+        "expected": "buy"
+      }
+    ]
+  },
+  {
+    "id": "A16",
+    "category": "real_word",
+    "language": "en",
+    "original": "We where very happy with the results.",
+    "expected": "We were very happy with the results.",
+    "errors": [
+      {
+        "position": 1,
+        "original": "where",
+        "expected": "were"
+      }
+    ]
+  },
+  {
+    "id": "A17",
+    "category": "multiple",
+    "language": "en",
+    "original": "Teh studnets were very exited about the trip.",
+    "expected": "The students were very excited about the trip.",
+    "errors": [
+      {
+        "position": 0,
+        "original": "Teh",
+        "expected": "The"
+      },
+      {
+        "position": 1,
+        "original": "studnets",
+        "expected": "students"
+      },
+      {
+        "position": 4,
+        "original": "exited",
+        "expected": "excited"
+      }
+    ]
+  },
+  {
+    "id": "A18",
+    "category": "multiple",
+    "language": "en",
+    "original": "I beleive that the commitee will aprove the plan.",
+    "expected": "I believe that the committee will approve the plan.",
+    "errors": [
+      {
+        "position": 1,
+        "original": "beleive",
+        "expected": "believe"
+      },
+      {
+        "position": 4,
+        "original": "commitee",
+        "expected": "committee"
+      },
+      {
+        "position": 6,
+        "original": "aprove",
+        "expected": "approve"
+      }
+    ]
+  },
+  {
+    "id": "A19",
+    "category": "multiple",
+    "language": "en",
+    "original": "My freind sent me a mesage last nite.",
+    "expected": "My friend sent me a message last night.",
+    "errors": [
+      {
+        "position": 1,
+        "original": "freind",
+        "expected": "friend"
+      },
+      {
+        "position": 5,
+        "original": "mesage",
+        "expected": "message"
+      },
+      {
+        "position": 7,
+        "original": "nite",
+        "expected": "night"
+      }
+    ]
+  },
+  {
+    "id": "A20",
+    "category": "multiple",
+    "language": "en",
+    "original": "The wether forecast sais it will rain tomorow.",
+    "expected": "The weather forecast says it will rain tomorrow.",
+    "errors": [
+      {
+        "position": 1,
+        "original": "wether",
+        "expected": "weather"
+      },
+      {
+        "position": 3,
+        "original": "sais",
+        "expected": "says"
+      },
+      {
+        "position": 7,
+        "original": "tomorow",
+        "expected": "tomorrow"
+      }
+    ]
+  },
+  {
+    "id": "A21",
+    "category": "multiple",
+    "language": "en",
+    "original": "Their is no reason to worry about the experiment resluts.",
+    "expected": "There is no reason to worry about the experiment results.",
+    "errors": [
+      {
+        "position": 0,
+        "original": "Their",
+        "expected": "There"
+      },
+      {
+        "position": 9,
+        "original": "resluts",
+        "expected": "results"
+      }
+    ]
+  },
+  {
+    "id": "A22",
+    "category": "multiple",
+    "language": "en",
+    "original": "She definately wants to visit the musuem again.",
+    "expected": "She definitely wants to visit the museum again.",
+    "errors": [
+      {
+        "position": 1,
+        "original": "definately",
+        "expected": "definitely"
+      },
+      {
+        "position": 6,
+        "original": "musuem",
+        "expected": "museum"
+      }
+    ]
+  },
+  {
+    "id": "A23",
+    "category": "multiple",
+    "language": "en",
+    "original": "We should of finished the asignment yesterday.",
+    "expected": "We should have finished the assignment yesterday.",
+    "errors": [
+      {
+        "position": 2,
+        "original": "of",
+        "expected": "have"
+      },
+      {
+        "position": 5,
+        "original": "asignment",
+        "expected": "assignment"
+      }
+    ]
+  },
+  {
+    "id": "A24",
+    "category": "multiple",
+    "language": "en",
+    "original": "The childern were playng in the garden.",
+    "expected": "The children were playing in the garden.",
+    "errors": [
+      {
+        "position": 1,
+        "original": "childern",
+        "expected": "children"
+      },
+      {
+        "position": 3,
+        "original": "playng",
+        "expected": "playing"
+      }
+    ]
+  },
+  {
+    "id": "A25",
+    "category": "ambiguous",
+    "language": "en",
+    "original": "I will mail the leter tomorrow morning.",
+    "expected": "I will mail the letter tomorrow morning.",
+    "errors": [
+      {
+        "position": 4,
+        "original": "leter",
+        "expected": "letter"
+      }
+    ]
+  },
+  {
+    "id": "A26",
+    "category": "ambiguous",
+    "language": "en",
+    "original": "She fell down and hurt her hed badly.",
+    "expected": "She fell down and hurt her head badly.",
+    "errors": [
+      {
+        "position": 6,
+        "original": "hed",
+        "expected": "head"
+      }
+    ]
+  },
+  {
+    "id": "A27",
+    "category": "ambiguous",
+    "language": "en",
+    "original": "Turn rigt at the next traffic signal.",
+    "expected": "Turn right at the next traffic signal.",
+    "errors": [
+      {
+        "position": 1,
+        "original": "rigt",
+        "expected": "right"
+      }
+    ]
+  },
+  {
+    "id": "A28",
+    "category": "ambiguous",
+    "language": "en",
+    "original": "The wnd was blowing very hard last night.",
+    "expected": "The wind was blowing very hard last night.",
+    "errors": [
+      {
+        "position": 1,
+        "original": "wnd",
+        "expected": "wind"
+      }
+    ]
+  },
+  {
+    "id": "A29",
+    "category": "ambiguous",
+    "language": "en",
+    "original": "He cought the ball with one hand.",
+    "expected": "He caught the ball with one hand.",
+    "errors": [
+      {
+        "position": 1,
+        "original": "cought",
+        "expected": "caught"
+      }
+    ]
+  },
+  {
+    "id": "A30",
+    "category": "ambiguous",
+    "language": "en",
+    "original": "Please send me the fial report by Friday.",
+    "expected": "Please send me the final report by Friday.",
+    "errors": [
+      {
+        "position": 4,
+        "original": "fial",
+        "expected": "final"
+      }
+    ]
+  },
+  {
+    "id": "A31",
+    "category": "ambiguous",
+    "language": "en",
+    "original": "The hous on the corner was sold last year.",
+    "expected": "The house on the corner was sold last year.",
+    "errors": [
+      {
+        "position": 1,
+        "original": "hous",
+        "expected": "house"
+      }
+    ]
+  },
+  {
+    "id": "A32",
+    "category": "ambiguous",
+    "language": "en",
+    "original": "I need to chek the results again.",
+    "expected": "I need to check the results again.",
+    "errors": [
+      {
+        "position": 3,
+        "original": "chek",
+        "expected": "check"
+      }
+    ]
+  },
+  {
+    "id": "A33",
+    "category": "proper_domain",
+    "language": "en",
+    "original": "Dr. Ramanujan presented the results in Hyderabad last Febuary.",
+    "expected": "Dr. Ramanujan presented the results in Hyderabad last February.",
+    "errors": [
+      {
+        "position": 9,
+        "original": "Febuary",
+        "expected": "February"
+      }
+    ]
+  },
+  {
+    "id": "A34",
+    "category": "proper_domain",
+    "language": "en",
+    "original": "We fine-tuned a BERT tokenizer using PyTorch on two GPUs.",
+    "expected": "We fine-tuned a BERT tokenizer using PyTorch on two GPUs.",
+    "errors": []
+  },
+  {
+    "id": "A35",
+    "category": "proper_domain",
+    "language": "en",
+    "original": "Priyanka deployed the microservice to Kubernetes on Tuesday.",
+    "expected": "Priyanka deployed the microservice to Kubernetes on Tuesday.",
+    "errors": []
+  },
+  {
+    "id": "A36",
+    "category": "proper_domain",
+    "language": "en",
+    "original": "The NLP team uses spaCy and NetworkX for preprocessing.",
+    "expected": "The NLP team uses spaCy and NetworkX for preprocessing.",
+    "errors": []
+  },
+  {
+    "id": "A37",
+    "category": "proper_domain",
+    "language": "en",
+    "original": "Satya Nadella spoke about Azure at the conference in Seattle.",
+    "expected": "Satya Nadella spoke about Azure at the conference in Seattle.",
+    "errors": []
+  },
+  {
+    "id": "A38",
+    "category": "proper_domain",
+    "language": "en",
+    "original": "Our chatbot calls the OpenAI API through a Flask backend.",
+    "expected": "Our chatbot calls the OpenAI API through a Flask backend.",
+    "errors": []
+  },
+  {
+    "id": "A39",
+    "category": "proper_domain",
+    "language": "en",
+    "original": "The meeting with Ms. Okonkwo is scheduled for Wensday.",
+    "expected": "The meeting with Ms. Okonkwo is scheduled for Wednesday.",
+    "errors": [
+      {
+        "position": 9,
+        "original": "Wensday",
+        "expected": "Wednesday"
+      }
+    ]
+  },
+  {
+    "id": "A40",
+    "category": "proper_domain",
+    "language": "en",
+    "original": "The embeddings were trained with word2vec on the Wikipedia dump.",
+    "expected": "The embeddings were trained with word2vec on the Wikipedia dump.",
+    "errors": []
+  },
+  {
+    "id": "A41",
+    "category": "correct",
+    "language": "en",
+    "original": "The weather is lovely and the children are playing outside.",
+    "expected": "The weather is lovely and the children are playing outside.",
+    "errors": []
+  },
+  {
+    "id": "A42",
+    "category": "correct",
+    "language": "en",
+    "original": "She bought fresh bread and cheese from the local market.",
+    "expected": "She bought fresh bread and cheese from the local market.",
+    "errors": []
+  },
+  {
+    "id": "A43",
+    "category": "correct",
+    "language": "en",
+    "original": "The committee will review the proposal next week.",
+    "expected": "The committee will review the proposal next week.",
+    "errors": []
+  },
+  {
+    "id": "A44",
+    "category": "correct",
+    "language": "en",
+    "original": "They're planning to travel to Spain in the summer.",
+    "expected": "They're planning to travel to Spain in the summer.",
+    "errors": []
+  },
+  {
+    "id": "A45",
+    "category": "correct",
+    "language": "en",
+    "original": "Its color changed from green to bright yellow.",
+    "expected": "Its color changed from green to bright yellow.",
+    "errors": []
+  },
+  {
+    "id": "A46",
+    "category": "correct",
+    "language": "en",
+    "original": "He read the book quietly in the corner of the room.",
+    "expected": "He read the book quietly in the corner of the room.",
+    "errors": []
+  },
+  {
+    "id": "A47",
+    "category": "correct",
+    "language": "en",
+    "original": "The quick brown fox jumps over the lazy dog.",
+    "expected": "The quick brown fox jumps over the lazy dog.",
+    "errors": []
+  },
+  {
+    "id": "A48",
+    "category": "correct",
+    "language": "en",
+    "original": "I would rather walk than wait for the bus.",
+    "expected": "I would rather walk than wait for the bus.",
+    "errors": []
+  }
+]
