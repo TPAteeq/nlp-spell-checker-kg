@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intelligent Spell Checker</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+  <h1>Intelligent Spell Checker</h1>
+  <p class="sub">Context-aware detection and correction &middot; noisy-channel ranking &middot; knowledge-graph-assisted multilingual mode</p>
+</header>
+
+<main>
+  <section class="card" id="input-card">
+    <div class="row">
+      <label for="mode">Mode</label>
+      <select id="mode">
+        <option value="intelligent">Intelligent (Task A, English)</option>
+        <option value="baseline">Baseline: dictionary + edit distance</option>
+        <option value="multilingual">Strategy 1: lexical + context (EN + ES)</option>
+        <option value="kg">Strategy 2: + healthcare knowledge graph (EN + ES)</option>
+      </select>
+      <label for="examples">Examples</label>
+      <select id="examples">
+        <option value="">— choose —</option>
+        <option>Teh studnets were very exited about the trip. I beleive the commitee will aprove the plan on Wensday.</option>
+        <option>I would like a piece of cake for desert. Their going to the market. She is quiet sure about the answer.</option>
+        <option>Dr. Ramanujan fine-tuned a BERT tokenizer using PyTorch in Hyderabad last Febuary.</option>
+        <option>The patient with diabetis was prescribed metfromin. Celebrex was given for arthritus.</option>
+        <option>El paciente tiene hipertension y toma lisinoprel. Patient reports dolor de cabesa since Monday.</option>
+      </select>
+    </div>
+    <textarea id="text" rows="6" placeholder="Type or paste text with several sentences…">Teh studnets were very exited about the trip. I would like a piece of cake for desert. Dr. Ramanujan fine-tuned a BERT tokenizer using PyTorch last Febuary.</textarea>
+    <div class="row">
+      <button id="check" class="primary">Check spelling</button>
+      <button id="accept-all">Accept all suggestions</button>
+      <button id="reject-all">Reject all</button>
+      <button id="finalize">Send final text to server</button>
+      <span id="status"></span>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <h2>Highlighted text <small>(click a word)</small></h2>
+      <div id="highlighted" class="textbox"></div>
+      <div class="legend">
+        <span class="hl non-word">non-word</span>
+        <span class="hl real-word">real-word</span>
+        <span class="hl proper-noun">proper noun</span>
+        <span class="hl keep">uncertain: kept</span>
+        <span class="prot">protected term</span>
+      </div>
+    </div>
+    <div class="card" id="detail">
+      <h2>Correction candidates</h2>
+      <div id="detail-body" class="muted">Select a highlighted word to see its ranked candidates.</div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <h2>Original text</h2>
+      <div id="original" class="textbox"></div>
+    </div>
+    <div class="card">
+      <h2>Corrected text <small>(reflects your decisions)</small></h2>
+      <div id="corrected" class="textbox"></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>All detected issues</h2>
+    <table id="issues">
+      <thead><tr><th>#</th><th>Word</th><th>Type</th><th>Top suggestion</th><th>Confidence</th><th>System action</th><th>Your decision</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <div id="protected" class="muted"></div>
+  </section>
+</main>
+
+<footer>NLP Applications &middot; Assignment 1 &middot; Problem Statement 5</footer>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
