@@ -1,0 +1,762 @@
+[
+  {
+    "id": "B01",
+    "category": "domain_term",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "The patient was diagnosed with pnuemonia after a chest x-ray.",
+    "expected": "The patient was diagnosed with pneumonia after a chest x-ray.",
+    "errors": [
+      {
+        "position": 5,
+        "original": "pnuemonia",
+        "expected": "pneumonia"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 9,
+        "token": "x-ray"
+      }
+    ]
+  },
+  {
+    "id": "B02",
+    "category": "domain_term",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "She has a long history of hypertenshun and high cholesterol.",
+    "expected": "She has a long history of hypertension and high cholesterol.",
+    "errors": [
+      {
+        "position": 6,
+        "original": "hypertenshun",
+        "expected": "hypertension"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 9,
+        "token": "cholesterol"
+      }
+    ]
+  },
+  {
+    "id": "B03",
+    "category": "domain_term",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "The doctor prescribed amoxicilin for the bacterial infection.",
+    "expected": "The doctor prescribed amoxicillin for the bacterial infection.",
+    "errors": [
+      {
+        "position": 3,
+        "original": "amoxicilin",
+        "expected": "amoxicillin"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 7,
+        "token": "infection"
+      }
+    ]
+  },
+  {
+    "id": "B04",
+    "category": "domain_term",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Asthma patients may present with wheezng at night.",
+    "expected": "Asthma patients may present with wheezing at night.",
+    "errors": [
+      {
+        "position": 5,
+        "original": "wheezng",
+        "expected": "wheezing"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 0,
+        "token": "Asthma"
+      }
+    ]
+  },
+  {
+    "id": "B05",
+    "category": "domain_term",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "His diabetis is monitored with regular HbA1c tests.",
+    "expected": "His diabetes is monitored with regular HbA1c tests.",
+    "errors": [
+      {
+        "position": 1,
+        "original": "diabetis",
+        "expected": "diabetes"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 6,
+        "token": "HbA1c"
+      }
+    ]
+  },
+  {
+    "id": "B06",
+    "category": "ne_ambiguous",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Celebex was prescribed for her knee arthritis.",
+    "expected": "Celebrex was prescribed for her knee arthritis.",
+    "errors": [
+      {
+        "position": 0,
+        "original": "Celebex",
+        "expected": "Celebrex"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 5,
+        "token": "knee"
+      },
+      {
+        "position": 6,
+        "token": "arthritis"
+      }
+    ]
+  },
+  {
+    "id": "B07",
+    "category": "ne_ambiguous",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "He started Celexia for depression last month.",
+    "expected": "He started Celexa for depression last month.",
+    "errors": [
+      {
+        "position": 2,
+        "original": "Celexia",
+        "expected": "Celexa"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 4,
+        "token": "depression"
+      }
+    ]
+  },
+  {
+    "id": "B08",
+    "category": "ne_ambiguous",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Lamictel was added to control his seizures.",
+    "expected": "Lamictal was added to control his seizures.",
+    "errors": [
+      {
+        "position": 0,
+        "original": "Lamictel",
+        "expected": "Lamictal"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 6,
+        "token": "seizures"
+      }
+    ]
+  },
+  {
+    "id": "B09",
+    "category": "ne_ambiguous",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Lamisill cream was applied to the fungal infection.",
+    "expected": "Lamisil cream was applied to the fungal infection.",
+    "errors": [
+      {
+        "position": 0,
+        "original": "Lamisill",
+        "expected": "Lamisil"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 6,
+        "token": "fungal"
+      },
+      {
+        "position": 7,
+        "token": "infection"
+      }
+    ]
+  },
+  {
+    "id": "B10",
+    "category": "ne_ambiguous",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Hydroxizine helped relieve the itching overnight.",
+    "expected": "Hydroxyzine helped relieve the itching overnight.",
+    "errors": [
+      {
+        "position": 0,
+        "original": "Hydroxizine",
+        "expected": "Hydroxyzine"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 4,
+        "token": "itching"
+      }
+    ]
+  },
+  {
+    "id": "B11",
+    "category": "ne_ambiguous",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Hydralazene was given to lower her blood pressure.",
+    "expected": "Hydralazine was given to lower her blood pressure.",
+    "errors": [
+      {
+        "position": 0,
+        "original": "Hydralazene",
+        "expected": "Hydralazine"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 6,
+        "token": "blood"
+      },
+      {
+        "position": 7,
+        "token": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "B12",
+    "category": "context_meaning",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "The x-ray showed a fracture of the ileum near the hip.",
+    "expected": "The x-ray showed a fracture of the ilium near the hip.",
+    "errors": [
+      {
+        "position": 7,
+        "original": "ileum",
+        "expected": "ilium"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 1,
+        "token": "x-ray"
+      },
+      {
+        "position": 4,
+        "token": "fracture"
+      }
+    ]
+  },
+  {
+    "id": "B13",
+    "category": "context_meaning",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Crohn's disease often causes inflammation of the ilium and small intestine.",
+    "expected": "Crohn's disease often causes inflammation of the ileum and small intestine.",
+    "errors": [
+      {
+        "position": 7,
+        "original": "ilium",
+        "expected": "ileum"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 0,
+        "token": "Crohn's"
+      },
+      {
+        "position": 10,
+        "token": "intestine"
+      }
+    ]
+  },
+  {
+    "id": "B14",
+    "category": "context_meaning",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Take one does of insulin before each meal.",
+    "expected": "Take one dose of insulin before each meal.",
+    "errors": [
+      {
+        "position": 2,
+        "original": "does",
+        "expected": "dose"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 4,
+        "token": "insulin"
+      }
+    ]
+  },
+  {
+    "id": "B15",
+    "category": "context_meaning",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "An enlarged prostrate can cause urinary retention.",
+    "expected": "An enlarged prostate can cause urinary retention.",
+    "errors": [
+      {
+        "position": 2,
+        "original": "prostrate",
+        "expected": "prostate"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 5,
+        "token": "urinary"
+      },
+      {
+        "position": 6,
+        "token": "retention"
+      }
+    ]
+  },
+  {
+    "id": "B16",
+    "category": "alias",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Patient with HTN was started on lisinopril.",
+    "expected": "Patient with HTN was started on lisinopril.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 2,
+        "token": "HTN"
+      },
+      {
+        "position": 6,
+        "token": "lisinopril"
+      }
+    ]
+  },
+  {
+    "id": "B17",
+    "category": "alias",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Tylenol contains acetaminophen, also called paracetamol.",
+    "expected": "Tylenol contains acetaminophen, also called paracetamol.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 0,
+        "token": "Tylenol"
+      },
+      {
+        "position": 2,
+        "token": "acetaminophen"
+      },
+      {
+        "position": 6,
+        "token": "paracetamol"
+      }
+    ]
+  },
+  {
+    "id": "B18",
+    "category": "alias",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "History of MI and AFib, currently on warfarin.",
+    "expected": "History of MI and AFib, currently on warfarin.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 2,
+        "token": "MI"
+      },
+      {
+        "position": 4,
+        "token": "AFib"
+      },
+      {
+        "position": 8,
+        "token": "warfarin"
+      }
+    ]
+  },
+  {
+    "id": "B19",
+    "category": "alias",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Acetaminophin was given for the fever.",
+    "expected": "Acetaminophen was given for the fever.",
+    "errors": [
+      {
+        "position": 0,
+        "original": "Acetaminophin",
+        "expected": "Acetaminophen"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 5,
+        "token": "fever"
+      }
+    ]
+  },
+  {
+    "id": "B20",
+    "category": "alias",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Ventolinn inhaler was used for the asthma attack.",
+    "expected": "Ventolin inhaler was used for the asthma attack.",
+    "errors": [
+      {
+        "position": 0,
+        "original": "Ventolinn",
+        "expected": "Ventolin"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 6,
+        "token": "asthma"
+      }
+    ]
+  },
+  {
+    "id": "B21",
+    "category": "code_mixed",
+    "language": "en-es",
+    "kg_coverage": "in_kg",
+    "original": "The paciente has fiebre and dolor de cabeza.",
+    "expected": "The paciente has fiebre and dolor de cabeza.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 1,
+        "token": "paciente"
+      },
+      {
+        "position": 3,
+        "token": "fiebre"
+      },
+      {
+        "position": 5,
+        "token": "dolor"
+      },
+      {
+        "position": 7,
+        "token": "cabeza"
+      }
+    ]
+  },
+  {
+    "id": "B22",
+    "category": "code_mixed",
+    "language": "en-es",
+    "kg_coverage": "in_kg",
+    "original": "Patient reports dolor de cabesa since Monday.",
+    "expected": "Patient reports dolor de cabeza since Monday.",
+    "errors": [
+      {
+        "position": 4,
+        "original": "cabesa",
+        "expected": "cabeza"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 2,
+        "token": "dolor"
+      },
+      {
+        "position": 6,
+        "token": "Monday"
+      }
+    ]
+  },
+  {
+    "id": "B23",
+    "category": "code_mixed",
+    "language": "es",
+    "kg_coverage": "in_kg",
+    "original": "El paciente tiene hipertension y toma lisinoprel.",
+    "expected": "El paciente tiene hipertensión y toma lisinopril.",
+    "errors": [
+      {
+        "position": 3,
+        "original": "hipertension",
+        "expected": "hipertensión"
+      },
+      {
+        "position": 6,
+        "original": "lisinoprel",
+        "expected": "lisinopril"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 1,
+        "token": "paciente"
+      }
+    ]
+  },
+  {
+    "id": "B24",
+    "category": "code_mixed",
+    "language": "es",
+    "kg_coverage": "in_kg",
+    "original": "La paciente con diabetes toma metformina dos veces al día.",
+    "expected": "La paciente con diabetes toma metformina dos veces al día.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 3,
+        "token": "diabetes"
+      },
+      {
+        "position": 5,
+        "token": "metformina"
+      }
+    ]
+  },
+  {
+    "id": "B25",
+    "category": "code_mixed",
+    "language": "en-es",
+    "kg_coverage": "in_kg",
+    "original": "Se recomienda ibuprofeno para el dolor articular and rest.",
+    "expected": "Se recomienda ibuprofeno para el dolor articular and rest.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 2,
+        "token": "ibuprofeno"
+      },
+      {
+        "position": 5,
+        "token": "dolor"
+      },
+      {
+        "position": 6,
+        "token": "articular"
+      }
+    ]
+  },
+  {
+    "id": "B26",
+    "category": "code_mixed",
+    "language": "en-es",
+    "kg_coverage": "in_kg",
+    "original": "Prescribed amoxicilina for neumonia, fiebre persists.",
+    "expected": "Prescribed amoxicilina for neumonía, fiebre persists.",
+    "errors": [
+      {
+        "position": 3,
+        "original": "neumonia",
+        "expected": "neumonía"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 1,
+        "token": "amoxicilina"
+      },
+      {
+        "position": 5,
+        "token": "fiebre"
+      }
+    ]
+  },
+  {
+    "id": "B27",
+    "category": "correct",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Metformin is the first-line treatment for type 2 diabetes.",
+    "expected": "Metformin is the first-line treatment for type 2 diabetes.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 0,
+        "token": "Metformin"
+      },
+      {
+        "position": 8,
+        "token": "diabetes"
+      }
+    ]
+  },
+  {
+    "id": "B28",
+    "category": "correct",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Atorvastatin lowers cholesterol and reduces the risk of heart attack.",
+    "expected": "Atorvastatin lowers cholesterol and reduces the risk of heart attack.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 0,
+        "token": "Atorvastatin"
+      },
+      {
+        "position": 2,
+        "token": "cholesterol"
+      }
+    ]
+  },
+  {
+    "id": "B29",
+    "category": "correct",
+    "language": "es",
+    "kg_coverage": "in_kg",
+    "original": "El omeprazol alivia la acidez y el reflujo.",
+    "expected": "El omeprazol alivia la acidez y el reflujo.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 1,
+        "token": "omeprazol"
+      },
+      {
+        "position": 4,
+        "token": "acidez"
+      },
+      {
+        "position": 7,
+        "token": "reflujo"
+      }
+    ]
+  },
+  {
+    "id": "B30",
+    "category": "correct",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Cetirizine is an antihistamine used for allergies.",
+    "expected": "Cetirizine is an antihistamine used for allergies.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 0,
+        "token": "Cetirizine"
+      },
+      {
+        "position": 3,
+        "token": "antihistamine"
+      }
+    ]
+  },
+  {
+    "id": "B31",
+    "category": "not_in_kg",
+    "language": "en",
+    "kg_coverage": "not_in_kg",
+    "original": "The patient was switched to Jardiance for glycemic control.",
+    "expected": "The patient was switched to Jardiance for glycemic control.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 5,
+        "token": "Jardiance"
+      },
+      {
+        "position": 7,
+        "token": "glycemic"
+      }
+    ]
+  },
+  {
+    "id": "B32",
+    "category": "not_in_kg",
+    "language": "en",
+    "kg_coverage": "not_in_kg",
+    "original": "Ozempic injections were started last month.",
+    "expected": "Ozempic injections were started last month.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 0,
+        "token": "Ozempic"
+      }
+    ]
+  },
+  {
+    "id": "B33",
+    "category": "not_in_kg",
+    "language": "en",
+    "kg_coverage": "not_in_kg",
+    "original": "She was prescribed Keytrudda for lung cancer.",
+    "expected": "She was prescribed Keytruda for lung cancer.",
+    "errors": [
+      {
+        "position": 3,
+        "original": "Keytrudda",
+        "expected": "Keytruda"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 5,
+        "token": "lung"
+      },
+      {
+        "position": 6,
+        "token": "cancer"
+      }
+    ]
+  },
+  {
+    "id": "B34",
+    "category": "not_in_kg",
+    "language": "en",
+    "kg_coverage": "not_in_kg",
+    "original": "Dapagliflozin was added for heart failure.",
+    "expected": "Dapagliflozin was added for heart failure.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 0,
+        "token": "Dapagliflozin"
+      }
+    ]
+  },
+  {
+    "id": "B35",
+    "category": "not_in_kg",
+    "language": "en",
+    "kg_coverage": "not_in_kg",
+    "original": "The patient received rituximab infusions every week.",
+    "expected": "The patient received rituximab infusions every week.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 3,
+        "token": "rituximab"
+      }
+    ]
+  }
+]

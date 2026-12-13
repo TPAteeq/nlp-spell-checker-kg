@@ -1,0 +1,36 @@
+id,category,language,kg_coverage,original,expected,errors,preserve
+B01,domain_term,en,in_kg,The patient was diagnosed with pnuemonia after a chest x-ray.,The patient was diagnosed with pneumonia after a chest x-ray.,pnuemonia->pneumonia,x-ray
+B02,domain_term,en,in_kg,She has a long history of hypertenshun and high cholesterol.,She has a long history of hypertension and high cholesterol.,hypertenshun->hypertension,cholesterol
+B03,domain_term,en,in_kg,The doctor prescribed amoxicilin for the bacterial infection.,The doctor prescribed amoxicillin for the bacterial infection.,amoxicilin->amoxicillin,infection
+B04,domain_term,en,in_kg,Asthma patients may present with wheezng at night.,Asthma patients may present with wheezing at night.,wheezng->wheezing,Asthma
+B05,domain_term,en,in_kg,His diabetis is monitored with regular HbA1c tests.,His diabetes is monitored with regular HbA1c tests.,diabetis->diabetes,HbA1c
+B06,ne_ambiguous,en,in_kg,Celebex was prescribed for her knee arthritis.,Celebrex was prescribed for her knee arthritis.,Celebex->Celebrex,knee; arthritis
+B07,ne_ambiguous,en,in_kg,He started Celexia for depression last month.,He started Celexa for depression last month.,Celexia->Celexa,depression
+B08,ne_ambiguous,en,in_kg,Lamictel was added to control his seizures.,Lamictal was added to control his seizures.,Lamictel->Lamictal,seizures
+B09,ne_ambiguous,en,in_kg,Lamisill cream was applied to the fungal infection.,Lamisil cream was applied to the fungal infection.,Lamisill->Lamisil,fungal; infection
+B10,ne_ambiguous,en,in_kg,Hydroxizine helped relieve the itching overnight.,Hydroxyzine helped relieve the itching overnight.,Hydroxizine->Hydroxyzine,itching
+B11,ne_ambiguous,en,in_kg,Hydralazene was given to lower her blood pressure.,Hydralazine was given to lower her blood pressure.,Hydralazene->Hydralazine,blood; pressure
+B12,context_meaning,en,in_kg,The x-ray showed a fracture of the ileum near the hip.,The x-ray showed a fracture of the ilium near the hip.,ileum->ilium,x-ray; fracture
+B13,context_meaning,en,in_kg,Crohn's disease often causes inflammation of the ilium and small intestine.,Crohn's disease often causes inflammation of the ileum and small intestine.,ilium->ileum,Crohn's; intestine
+B14,context_meaning,en,in_kg,Take one does of insulin before each meal.,Take one dose of insulin before each meal.,does->dose,insulin
+B15,context_meaning,en,in_kg,An enlarged prostrate can cause urinary retention.,An enlarged prostate can cause urinary retention.,prostrate->prostate,urinary; retention
+B16,alias,en,in_kg,Patient with HTN was started on lisinopril.,Patient with HTN was started on lisinopril.,,HTN; lisinopril
+B17,alias,en,in_kg,"Tylenol contains acetaminophen, also called paracetamol.","Tylenol contains acetaminophen, also called paracetamol.",,Tylenol; acetaminophen; paracetamol
+B18,alias,en,in_kg,"History of MI and AFib, currently on warfarin.","History of MI and AFib, currently on warfarin.",,MI; AFib; warfarin
+B19,alias,en,in_kg,Acetaminophin was given for the fever.,Acetaminophen was given for the fever.,Acetaminophin->Acetaminophen,fever
+B20,alias,en,in_kg,Ventolinn inhaler was used for the asthma attack.,Ventolin inhaler was used for the asthma attack.,Ventolinn->Ventolin,asthma
+B21,code_mixed,en-es,in_kg,The paciente has fiebre and dolor de cabeza.,The paciente has fiebre and dolor de cabeza.,,paciente; fiebre; dolor; cabeza
+B22,code_mixed,en-es,in_kg,Patient reports dolor de cabesa since Monday.,Patient reports dolor de cabeza since Monday.,cabesa->cabeza,dolor; Monday
+B23,code_mixed,es,in_kg,El paciente tiene hipertension y toma lisinoprel.,El paciente tiene hipertensión y toma lisinopril.,hipertension->hipertensión; lisinoprel->lisinopril,paciente
+B24,code_mixed,es,in_kg,La paciente con diabetes toma metformina dos veces al día.,La paciente con diabetes toma metformina dos veces al día.,,diabetes; metformina
+B25,code_mixed,en-es,in_kg,Se recomienda ibuprofeno para el dolor articular and rest.,Se recomienda ibuprofeno para el dolor articular and rest.,,ibuprofeno; dolor; articular
+B26,code_mixed,en-es,in_kg,"Prescribed amoxicilina for neumonia, fiebre persists.","Prescribed amoxicilina for neumonía, fiebre persists.",neumonia->neumonía,amoxicilina; fiebre
+B27,correct,en,in_kg,Metformin is the first-line treatment for type 2 diabetes.,Metformin is the first-line treatment for type 2 diabetes.,,Metformin; diabetes
+B28,correct,en,in_kg,Atorvastatin lowers cholesterol and reduces the risk of heart attack.,Atorvastatin lowers cholesterol and reduces the risk of heart attack.,,Atorvastatin; cholesterol
+B29,correct,es,in_kg,El omeprazol alivia la acidez y el reflujo.,El omeprazol alivia la acidez y el reflujo.,,omeprazol; acidez; reflujo
+B30,correct,en,in_kg,Cetirizine is an antihistamine used for allergies.,Cetirizine is an antihistamine used for allergies.,,Cetirizine; antihistamine
+B31,not_in_kg,en,not_in_kg,The patient was switched to Jardiance for glycemic control.,The patient was switched to Jardiance for glycemic control.,,Jardiance; glycemic
+B32,not_in_kg,en,not_in_kg,Ozempic injections were started last month.,Ozempic injections were started last month.,,Ozempic
+B33,not_in_kg,en,not_in_kg,She was prescribed Keytrudda for lung cancer.,She was prescribed Keytruda for lung cancer.,Keytrudda->Keytruda,lung; cancer
+B34,not_in_kg,en,not_in_kg,Dapagliflozin was added for heart failure.,Dapagliflozin was added for heart failure.,,Dapagliflozin
+B35,not_in_kg,en,not_in_kg,The patient received rituximab infusions every week.,The patient received rituximab infusions every week.,,rituximab

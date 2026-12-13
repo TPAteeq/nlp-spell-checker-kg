@@ -1,0 +1,275 @@
+[
+  {
+    "id": "BD01",
+    "category": "domain_term",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "The patient takes metfromin for diabetes.",
+    "expected": "The patient takes metformin for diabetes.",
+    "errors": [
+      {
+        "position": 3,
+        "original": "metfromin",
+        "expected": "metformin"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 5,
+        "token": "diabetes"
+      }
+    ]
+  },
+  {
+    "id": "BD02",
+    "category": "ne_ambiguous",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Zyrtek was taken for seasonal allergy.",
+    "expected": "Zyrtec was taken for seasonal allergy.",
+    "errors": [
+      {
+        "position": 0,
+        "original": "Zyrtek",
+        "expected": "Zyrtec"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 5,
+        "token": "allergy"
+      }
+    ]
+  },
+  {
+    "id": "BD03",
+    "category": "ne_ambiguous",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Xanex was prescribed for her anxiety.",
+    "expected": "Xanax was prescribed for her anxiety.",
+    "errors": [
+      {
+        "position": 0,
+        "original": "Xanex",
+        "expected": "Xanax"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 5,
+        "token": "anxiety"
+      }
+    ]
+  },
+  {
+    "id": "BD04",
+    "category": "alias",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Lipitorr was prescribed for high cholesterol.",
+    "expected": "Lipitor was prescribed for high cholesterol.",
+    "errors": [
+      {
+        "position": 0,
+        "original": "Lipitorr",
+        "expected": "Lipitor"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 5,
+        "token": "cholesterol"
+      }
+    ]
+  },
+  {
+    "id": "BD05",
+    "category": "domain_term",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Ibuprofin relieved her joint pain.",
+    "expected": "Ibuprofen relieved her joint pain.",
+    "errors": [
+      {
+        "position": 0,
+        "original": "Ibuprofin",
+        "expected": "Ibuprofen"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 3,
+        "token": "joint"
+      },
+      {
+        "position": 4,
+        "token": "pain"
+      }
+    ]
+  },
+  {
+    "id": "BD06",
+    "category": "context_meaning",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Biopsy of the ilium confirmed Crohn's disease.",
+    "expected": "Biopsy of the ileum confirmed Crohn's disease.",
+    "errors": [
+      {
+        "position": 3,
+        "original": "ilium",
+        "expected": "ileum"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 5,
+        "token": "Crohn's"
+      }
+    ]
+  },
+  {
+    "id": "BD07",
+    "category": "domain_term",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "The patient complained of chest pian and palpitations.",
+    "expected": "The patient complained of chest pain and palpitations.",
+    "errors": [
+      {
+        "position": 5,
+        "original": "pian",
+        "expected": "pain"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 7,
+        "token": "palpitations"
+      }
+    ]
+  },
+  {
+    "id": "BD08",
+    "category": "domain_term",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Warfarin was continued for atrial fibrilation.",
+    "expected": "Warfarin was continued for atrial fibrillation.",
+    "errors": [
+      {
+        "position": 5,
+        "original": "fibrilation",
+        "expected": "fibrillation"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 0,
+        "token": "Warfarin"
+      },
+      {
+        "position": 4,
+        "token": "atrial"
+      }
+    ]
+  },
+  {
+    "id": "BD09",
+    "category": "code_mixed",
+    "language": "es",
+    "kg_coverage": "in_kg",
+    "original": "La paciente toma ibuprofeno para la migrana.",
+    "expected": "La paciente toma ibuprofeno para la migraña.",
+    "errors": [
+      {
+        "position": 6,
+        "original": "migrana",
+        "expected": "migraña"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 3,
+        "token": "ibuprofeno"
+      }
+    ]
+  },
+  {
+    "id": "BD10",
+    "category": "correct",
+    "language": "es",
+    "kg_coverage": "in_kg",
+    "original": "El paciente tiene fiebre y tos desde ayer.",
+    "expected": "El paciente tiene fiebre y tos desde ayer.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 3,
+        "token": "fiebre"
+      },
+      {
+        "position": 5,
+        "token": "tos"
+      }
+    ]
+  },
+  {
+    "id": "BD11",
+    "category": "correct",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Patient denies fever, cough or wheezing.",
+    "expected": "Patient denies fever, cough or wheezing.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 2,
+        "token": "fever"
+      },
+      {
+        "position": 4,
+        "token": "cough"
+      },
+      {
+        "position": 6,
+        "token": "wheezing"
+      }
+    ]
+  },
+  {
+    "id": "BD12",
+    "category": "correct",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Sumatriptan helps with migraine attacks.",
+    "expected": "Sumatriptan helps with migraine attacks.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 0,
+        "token": "Sumatriptan"
+      },
+      {
+        "position": 3,
+        "token": "migraine"
+      }
+    ]
+  },
+  {
+    "id": "BD13",
+    "category": "not_in_kg",
+    "language": "en",
+    "kg_coverage": "not_in_kg",
+    "original": "Eliquis was continued after the procedure.",
+    "expected": "Eliquis was continued after the procedure.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 0,
+        "token": "Eliquis"
+      }
+    ]
+  }
+]
