@@ -1,0 +1,838 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d4" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d3" for="node" attr.name="aliases" attr.type="string" />
+  <key id="d2" for="node" attr.name="label_es" attr.type="string" />
+  <key id="d1" for="node" attr.name="label_en" attr.type="string" />
+  <key id="d0" for="node" attr.name="type" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="metformin">
+      <data key="d0">Drug</data>
+      <data key="d1">metformin</data>
+      <data key="d2">metformina</data>
+      <data key="d3">Glucophage</data>
+    </node>
+    <node id="insulin">
+      <data key="d0">Drug</data>
+      <data key="d1">insulin</data>
+      <data key="d2">insulina</data>
+      <data key="d3" />
+    </node>
+    <node id="lisinopril">
+      <data key="d0">Drug</data>
+      <data key="d1">lisinopril</data>
+      <data key="d2">lisinopril</data>
+      <data key="d3">Zestril</data>
+    </node>
+    <node id="amlodipine">
+      <data key="d0">Drug</data>
+      <data key="d1">amlodipine</data>
+      <data key="d2">amlodipino</data>
+      <data key="d3">Norvasc</data>
+    </node>
+    <node id="atorvastatin">
+      <data key="d0">Drug</data>
+      <data key="d1">atorvastatin</data>
+      <data key="d2">atorvastatina</data>
+      <data key="d3">Lipitor</data>
+    </node>
+    <node id="paracetamol">
+      <data key="d0">Drug</data>
+      <data key="d1">paracetamol|acetaminophen</data>
+      <data key="d2">paracetamol</data>
+      <data key="d3">Tylenol|APAP</data>
+    </node>
+    <node id="ibuprofen">
+      <data key="d0">Drug</data>
+      <data key="d1">ibuprofen</data>
+      <data key="d2">ibuprofeno</data>
+      <data key="d3">Advil|Motrin</data>
+    </node>
+    <node id="aspirin">
+      <data key="d0">Drug</data>
+      <data key="d1">aspirin</data>
+      <data key="d2">aspirina</data>
+      <data key="d3">ASA</data>
+    </node>
+    <node id="amoxicillin">
+      <data key="d0">Drug</data>
+      <data key="d1">amoxicillin</data>
+      <data key="d2">amoxicilina</data>
+      <data key="d3">Amoxil</data>
+    </node>
+    <node id="azithromycin">
+      <data key="d0">Drug</data>
+      <data key="d1">azithromycin</data>
+      <data key="d2">azitromicina</data>
+      <data key="d3">Zithromax</data>
+    </node>
+    <node id="celecoxib">
+      <data key="d0">Drug</data>
+      <data key="d1">celecoxib</data>
+      <data key="d2">celecoxib</data>
+      <data key="d3">Celebrex</data>
+    </node>
+    <node id="citalopram">
+      <data key="d0">Drug</data>
+      <data key="d1">citalopram</data>
+      <data key="d2">citalopram</data>
+      <data key="d3">Celexa</data>
+    </node>
+    <node id="fosphenytoin">
+      <data key="d0">Drug</data>
+      <data key="d1">fosphenytoin</data>
+      <data key="d2">fosfenitoína</data>
+      <data key="d3">Cerebyx</data>
+    </node>
+    <node id="lamotrigine">
+      <data key="d0">Drug</data>
+      <data key="d1">lamotrigine</data>
+      <data key="d2">lamotrigina</data>
+      <data key="d3">Lamictal</data>
+    </node>
+    <node id="terbinafine">
+      <data key="d0">Drug</data>
+      <data key="d1">terbinafine</data>
+      <data key="d2">terbinafina</data>
+      <data key="d3">Lamisil</data>
+    </node>
+    <node id="hydroxyzine">
+      <data key="d0">Drug</data>
+      <data key="d1">hydroxyzine</data>
+      <data key="d2">hidroxicina</data>
+      <data key="d3">Atarax</data>
+    </node>
+    <node id="hydralazine">
+      <data key="d0">Drug</data>
+      <data key="d1">hydralazine</data>
+      <data key="d2">hidralazina</data>
+      <data key="d3">Apresoline</data>
+    </node>
+    <node id="cetirizine">
+      <data key="d0">Drug</data>
+      <data key="d1">cetirizine</data>
+      <data key="d2">cetirizina</data>
+      <data key="d3">Zyrtec</data>
+    </node>
+    <node id="alprazolam">
+      <data key="d0">Drug</data>
+      <data key="d1">alprazolam</data>
+      <data key="d2">alprazolam</data>
+      <data key="d3">Xanax</data>
+    </node>
+    <node id="ranitidine">
+      <data key="d0">Drug</data>
+      <data key="d1">ranitidine</data>
+      <data key="d2">ranitidina</data>
+      <data key="d3">Zantac</data>
+    </node>
+    <node id="omeprazole">
+      <data key="d0">Drug</data>
+      <data key="d1">omeprazole</data>
+      <data key="d2">omeprazol</data>
+      <data key="d3">Prilosec</data>
+    </node>
+    <node id="salbutamol">
+      <data key="d0">Drug</data>
+      <data key="d1">salbutamol|albuterol</data>
+      <data key="d2">salbutamol</data>
+      <data key="d3">Ventolin</data>
+    </node>
+    <node id="warfarin">
+      <data key="d0">Drug</data>
+      <data key="d1">warfarin</data>
+      <data key="d2">warfarina</data>
+      <data key="d3">Coumadin</data>
+    </node>
+    <node id="sumatriptan">
+      <data key="d0">Drug</data>
+      <data key="d1">sumatriptan</data>
+      <data key="d2">sumatriptán</data>
+      <data key="d3">Imitrex</data>
+    </node>
+    <node id="nsaid">
+      <data key="d0">DrugClass</data>
+      <data key="d1">NSAID|anti-inflammatory</data>
+      <data key="d2">antiinflamatorio</data>
+      <data key="d3">NSAIDs|AINE</data>
+    </node>
+    <node id="antibiotic">
+      <data key="d0">DrugClass</data>
+      <data key="d1">antibiotic</data>
+      <data key="d2">antibiótico</data>
+      <data key="d3" />
+    </node>
+    <node id="antihypertensive">
+      <data key="d0">DrugClass</data>
+      <data key="d1">antihypertensive</data>
+      <data key="d2">antihipertensivo</data>
+      <data key="d3" />
+    </node>
+    <node id="antidepressant">
+      <data key="d0">DrugClass</data>
+      <data key="d1">antidepressant</data>
+      <data key="d2">antidepresivo</data>
+      <data key="d3">SSRI</data>
+    </node>
+    <node id="anticonvulsant">
+      <data key="d0">DrugClass</data>
+      <data key="d1">anticonvulsant|antiepileptic</data>
+      <data key="d2">anticonvulsivo</data>
+      <data key="d3" />
+    </node>
+    <node id="antihistamine">
+      <data key="d0">DrugClass</data>
+      <data key="d1">antihistamine</data>
+      <data key="d2">antihistamínico</data>
+      <data key="d3" />
+    </node>
+    <node id="statin">
+      <data key="d0">DrugClass</data>
+      <data key="d1">statin</data>
+      <data key="d2">estatina</data>
+      <data key="d3" />
+    </node>
+    <node id="analgesic">
+      <data key="d0">DrugClass</data>
+      <data key="d1">analgesic|painkiller</data>
+      <data key="d2">analgésico</data>
+      <data key="d3" />
+    </node>
+    <node id="diabetes">
+      <data key="d0">Disease</data>
+      <data key="d1">diabetes|diabetes mellitus</data>
+      <data key="d2">diabetes</data>
+      <data key="d3">DM|T2DM</data>
+    </node>
+    <node id="hypertension">
+      <data key="d0">Disease</data>
+      <data key="d1">hypertension|high blood pressure</data>
+      <data key="d2">hipertensión|presión alta</data>
+      <data key="d3">HTN</data>
+    </node>
+    <node id="hypercholesterolemia">
+      <data key="d0">Disease</data>
+      <data key="d1">hypercholesterolemia|high cholesterol</data>
+      <data key="d2">colesterol alto|hipercolesterolemia</data>
+      <data key="d3" />
+    </node>
+    <node id="arthritis">
+      <data key="d0">Disease</data>
+      <data key="d1">arthritis|osteoarthritis</data>
+      <data key="d2">artritis|artrosis</data>
+      <data key="d3">OA</data>
+    </node>
+    <node id="depression">
+      <data key="d0">Disease</data>
+      <data key="d1">depression</data>
+      <data key="d2">depresión</data>
+      <data key="d3">MDD</data>
+    </node>
+    <node id="epilepsy">
+      <data key="d0">Disease</data>
+      <data key="d1">epilepsy|seizures|seizure</data>
+      <data key="d2">epilepsia|convulsiones</data>
+      <data key="d3" />
+    </node>
+    <node id="anxiety">
+      <data key="d0">Disease</data>
+      <data key="d1">anxiety|panic disorder</data>
+      <data key="d2">ansiedad</data>
+      <data key="d3">GAD</data>
+    </node>
+    <node id="allergy">
+      <data key="d0">Disease</data>
+      <data key="d1">allergy|allergies|hay fever</data>
+      <data key="d2">alergia|alergias</data>
+      <data key="d3" />
+    </node>
+    <node id="fungal_infection">
+      <data key="d0">Disease</data>
+      <data key="d1">fungal infection|onychomycosis|athlete's foot</data>
+      <data key="d2">infección por hongos|onicomicosis</data>
+      <data key="d3" />
+    </node>
+    <node id="gerd">
+      <data key="d0">Disease</data>
+      <data key="d1">acid reflux|reflux|ulcer</data>
+      <data key="d2">reflujo|úlcera</data>
+      <data key="d3">GERD</data>
+    </node>
+    <node id="asthma">
+      <data key="d0">Disease</data>
+      <data key="d1">asthma</data>
+      <data key="d2">asma</data>
+      <data key="d3" />
+    </node>
+    <node id="pneumonia">
+      <data key="d0">Disease</data>
+      <data key="d1">pneumonia</data>
+      <data key="d2">neumonía</data>
+      <data key="d3" />
+    </node>
+    <node id="bacterial_infection">
+      <data key="d0">Disease</data>
+      <data key="d1">infection|bacterial infection</data>
+      <data key="d2">infección</data>
+      <data key="d3" />
+    </node>
+    <node id="migraine">
+      <data key="d0">Disease</data>
+      <data key="d1">migraine</data>
+      <data key="d2">migraña</data>
+      <data key="d3" />
+    </node>
+    <node id="myocardial_infarction">
+      <data key="d0">Disease</data>
+      <data key="d1">myocardial infarction|heart attack</data>
+      <data key="d2">infarto</data>
+      <data key="d3">MI|AMI</data>
+    </node>
+    <node id="atrial_fibrillation">
+      <data key="d0">Disease</data>
+      <data key="d1">atrial fibrillation</data>
+      <data key="d2">fibrilación auricular</data>
+      <data key="d3">AFib|AF</data>
+    </node>
+    <node id="crohns">
+      <data key="d0">Disease</data>
+      <data key="d1">crohn's disease|crohn's|ileitis</data>
+      <data key="d2">enfermedad de crohn</data>
+      <data key="d3" />
+    </node>
+    <node id="pelvic_fracture">
+      <data key="d0">Disease</data>
+      <data key="d1">pelvic fracture|fracture</data>
+      <data key="d2">fractura</data>
+      <data key="d3" />
+    </node>
+    <node id="bph">
+      <data key="d0">Disease</data>
+      <data key="d1">benign prostatic hyperplasia|enlarged prostate</data>
+      <data key="d2">hiperplasia prostática</data>
+      <data key="d3">BPH</data>
+    </node>
+    <node id="fever">
+      <data key="d0">Symptom</data>
+      <data key="d1">fever</data>
+      <data key="d2">fiebre</data>
+      <data key="d3" />
+    </node>
+    <node id="headache">
+      <data key="d0">Symptom</data>
+      <data key="d1">headache</data>
+      <data key="d2">dolor de cabeza|cefalea</data>
+      <data key="d3" />
+    </node>
+    <node id="pain">
+      <data key="d0">Symptom</data>
+      <data key="d1">pain</data>
+      <data key="d2">dolor</data>
+      <data key="d3" />
+    </node>
+    <node id="cough">
+      <data key="d0">Symptom</data>
+      <data key="d1">cough</data>
+      <data key="d2">tos</data>
+      <data key="d3" />
+    </node>
+    <node id="chest_pain">
+      <data key="d0">Symptom</data>
+      <data key="d1">chest pain</data>
+      <data key="d2">dolor torácico|dolor de pecho</data>
+      <data key="d3" />
+    </node>
+    <node id="joint_pain">
+      <data key="d0">Symptom</data>
+      <data key="d1">joint pain|stiffness</data>
+      <data key="d2">dolor articular</data>
+      <data key="d3" />
+    </node>
+    <node id="itching">
+      <data key="d0">Symptom</data>
+      <data key="d1">itching|pruritus|rash</data>
+      <data key="d2">picazón|prurito</data>
+      <data key="d3" />
+    </node>
+    <node id="wheezing">
+      <data key="d0">Symptom</data>
+      <data key="d1">wheezing|shortness of breath</data>
+      <data key="d2">sibilancias|falta de aire</data>
+      <data key="d3" />
+    </node>
+    <node id="fatigue">
+      <data key="d0">Symptom</data>
+      <data key="d1">fatigue|tiredness</data>
+      <data key="d2">fatiga|cansancio</data>
+      <data key="d3" />
+    </node>
+    <node id="heartburn">
+      <data key="d0">Symptom</data>
+      <data key="d1">heartburn</data>
+      <data key="d2">acidez</data>
+      <data key="d3" />
+    </node>
+    <node id="thirst">
+      <data key="d0">Symptom</data>
+      <data key="d1">thirst|frequent urination</data>
+      <data key="d2">sed</data>
+      <data key="d3" />
+    </node>
+    <node id="palpitations">
+      <data key="d0">Symptom</data>
+      <data key="d1">palpitations</data>
+      <data key="d2">palpitaciones</data>
+      <data key="d3" />
+    </node>
+    <node id="urinary_symptoms">
+      <data key="d0">Symptom</data>
+      <data key="d1">urinary retention|weak urine stream</data>
+      <data key="d2">retención urinaria</data>
+      <data key="d3" />
+    </node>
+    <node id="bleeding">
+      <data key="d0">Symptom</data>
+      <data key="d1">bleeding</data>
+      <data key="d2">sangrado|hemorragia</data>
+      <data key="d3" />
+    </node>
+    <node id="heart">
+      <data key="d0">BodyPart</data>
+      <data key="d1">heart</data>
+      <data key="d2">corazón</data>
+      <data key="d3" />
+    </node>
+    <node id="lungs">
+      <data key="d0">BodyPart</data>
+      <data key="d1">lungs|lung</data>
+      <data key="d2">pulmones|pulmón</data>
+      <data key="d3" />
+    </node>
+    <node id="stomach">
+      <data key="d0">BodyPart</data>
+      <data key="d1">stomach</data>
+      <data key="d2">estómago</data>
+      <data key="d3" />
+    </node>
+    <node id="joints">
+      <data key="d0">BodyPart</data>
+      <data key="d1">joints|joint|knee</data>
+      <data key="d2">articulaciones|rodilla</data>
+      <data key="d3" />
+    </node>
+    <node id="brain">
+      <data key="d0">BodyPart</data>
+      <data key="d1">brain</data>
+      <data key="d2">cerebro</data>
+      <data key="d3" />
+    </node>
+    <node id="pancreas">
+      <data key="d0">BodyPart</data>
+      <data key="d1">pancreas</data>
+      <data key="d2">páncreas</data>
+      <data key="d3" />
+    </node>
+    <node id="small_intestine">
+      <data key="d0">BodyPart</data>
+      <data key="d1">small intestine|bowel|intestine</data>
+      <data key="d2">intestino delgado|intestino</data>
+      <data key="d3" />
+    </node>
+    <node id="ileum">
+      <data key="d0">BodyPart</data>
+      <data key="d1">ileum</data>
+      <data key="d2">íleon</data>
+      <data key="d3" />
+    </node>
+    <node id="pelvis">
+      <data key="d0">BodyPart</data>
+      <data key="d1">pelvis|hip bone|pelvic</data>
+      <data key="d2">pelvis</data>
+      <data key="d3" />
+    </node>
+    <node id="ilium">
+      <data key="d0">BodyPart</data>
+      <data key="d1">ilium</data>
+      <data key="d2">ilion</data>
+      <data key="d3" />
+    </node>
+    <node id="prostate">
+      <data key="d0">BodyPart</data>
+      <data key="d1">prostate</data>
+      <data key="d2">próstata</data>
+      <data key="d3" />
+    </node>
+    <node id="skin">
+      <data key="d0">BodyPart</data>
+      <data key="d1">skin|nails|toenail</data>
+      <data key="d2">piel|uñas</data>
+      <data key="d3" />
+    </node>
+    <node id="blood_vessels">
+      <data key="d0">BodyPart</data>
+      <data key="d1">arteries|blood vessels</data>
+      <data key="d2">arterias</data>
+      <data key="d3" />
+    </node>
+    <node id="hba1c">
+      <data key="d0">Test</data>
+      <data key="d1">HbA1c|glycated hemoglobin|blood sugar</data>
+      <data key="d2">hemoglobina glicosilada|glucosa</data>
+      <data key="d3">A1C</data>
+    </node>
+    <node id="ecg">
+      <data key="d0">Test</data>
+      <data key="d1">electrocardiogram</data>
+      <data key="d2">electrocardiograma</data>
+      <data key="d3">ECG|EKG</data>
+    </node>
+    <node id="chest_xray">
+      <data key="d0">Test</data>
+      <data key="d1">chest x-ray|x-ray</data>
+      <data key="d2">radiografía de tórax|radiografía</data>
+      <data key="d3">CXR</data>
+    </node>
+    <node id="lipid_panel">
+      <data key="d0">Test</data>
+      <data key="d1">lipid panel|cholesterol test</data>
+      <data key="d2">perfil lipídico</data>
+      <data key="d3" />
+    </node>
+    <node id="blood_pressure_test">
+      <data key="d0">Test</data>
+      <data key="d1">blood pressure</data>
+      <data key="d2">presión arterial</data>
+      <data key="d3">BP</data>
+    </node>
+    <node id="colonoscopy">
+      <data key="d0">Test</data>
+      <data key="d1">colonoscopy|biopsy</data>
+      <data key="d2">colonoscopia|biopsia</data>
+      <data key="d3" />
+    </node>
+    <node id="psa_test">
+      <data key="d0">Test</data>
+      <data key="d1">PSA test</data>
+      <data key="d2">antígeno prostático</data>
+      <data key="d3">PSA</data>
+    </node>
+    <edge source="metformin" target="diabetes" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="insulin" target="diabetes" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="lisinopril" target="hypertension" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="lisinopril" target="antihypertensive" id="0">
+      <data key="d4">IS_A</data>
+    </edge>
+    <edge source="amlodipine" target="hypertension" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="amlodipine" target="antihypertensive" id="0">
+      <data key="d4">IS_A</data>
+    </edge>
+    <edge source="atorvastatin" target="hypercholesterolemia" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="atorvastatin" target="statin" id="0">
+      <data key="d4">IS_A</data>
+    </edge>
+    <edge source="paracetamol" target="fever" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="paracetamol" target="headache" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="paracetamol" target="pain" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="paracetamol" target="analgesic" id="0">
+      <data key="d4">IS_A</data>
+    </edge>
+    <edge source="ibuprofen" target="pain" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="ibuprofen" target="fever" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="ibuprofen" target="arthritis" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="ibuprofen" target="nsaid" id="0">
+      <data key="d4">IS_A</data>
+    </edge>
+    <edge source="ibuprofen" target="analgesic" id="0">
+      <data key="d4">IS_A</data>
+    </edge>
+    <edge source="aspirin" target="myocardial_infarction" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="aspirin" target="pain" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="aspirin" target="nsaid" id="0">
+      <data key="d4">IS_A</data>
+    </edge>
+    <edge source="amoxicillin" target="pneumonia" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="amoxicillin" target="bacterial_infection" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="amoxicillin" target="antibiotic" id="0">
+      <data key="d4">IS_A</data>
+    </edge>
+    <edge source="azithromycin" target="pneumonia" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="azithromycin" target="bacterial_infection" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="azithromycin" target="antibiotic" id="0">
+      <data key="d4">IS_A</data>
+    </edge>
+    <edge source="celecoxib" target="arthritis" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="celecoxib" target="joint_pain" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="celecoxib" target="nsaid" id="0">
+      <data key="d4">IS_A</data>
+    </edge>
+    <edge source="citalopram" target="depression" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="citalopram" target="anxiety" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="citalopram" target="antidepressant" id="0">
+      <data key="d4">IS_A</data>
+    </edge>
+    <edge source="fosphenytoin" target="epilepsy" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="fosphenytoin" target="anticonvulsant" id="0">
+      <data key="d4">IS_A</data>
+    </edge>
+    <edge source="lamotrigine" target="epilepsy" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="lamotrigine" target="anticonvulsant" id="0">
+      <data key="d4">IS_A</data>
+    </edge>
+    <edge source="terbinafine" target="fungal_infection" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="hydroxyzine" target="itching" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="hydroxyzine" target="anxiety" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="hydroxyzine" target="antihistamine" id="0">
+      <data key="d4">IS_A</data>
+    </edge>
+    <edge source="hydralazine" target="hypertension" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="hydralazine" target="antihypertensive" id="0">
+      <data key="d4">IS_A</data>
+    </edge>
+    <edge source="cetirizine" target="allergy" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="cetirizine" target="itching" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="cetirizine" target="antihistamine" id="0">
+      <data key="d4">IS_A</data>
+    </edge>
+    <edge source="alprazolam" target="anxiety" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="ranitidine" target="gerd" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="ranitidine" target="heartburn" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="omeprazole" target="gerd" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="omeprazole" target="heartburn" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="salbutamol" target="asthma" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="salbutamol" target="wheezing" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="warfarin" target="atrial_fibrillation" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="sumatriptan" target="migraine" id="0">
+      <data key="d4">TREATS</data>
+    </edge>
+    <edge source="diabetes" target="pancreas" id="0">
+      <data key="d4">AFFECTS</data>
+    </edge>
+    <edge source="diabetes" target="hba1c" id="0">
+      <data key="d4">DIAGNOSED_BY</data>
+    </edge>
+    <edge source="hypertension" target="heart" id="0">
+      <data key="d4">AFFECTS</data>
+    </edge>
+    <edge source="hypertension" target="blood_vessels" id="0">
+      <data key="d4">AFFECTS</data>
+    </edge>
+    <edge source="hypertension" target="blood_pressure_test" id="0">
+      <data key="d4">DIAGNOSED_BY</data>
+    </edge>
+    <edge source="hypercholesterolemia" target="blood_vessels" id="0">
+      <data key="d4">AFFECTS</data>
+    </edge>
+    <edge source="hypercholesterolemia" target="lipid_panel" id="0">
+      <data key="d4">DIAGNOSED_BY</data>
+    </edge>
+    <edge source="arthritis" target="joints" id="0">
+      <data key="d4">AFFECTS</data>
+    </edge>
+    <edge source="depression" target="brain" id="0">
+      <data key="d4">AFFECTS</data>
+    </edge>
+    <edge source="epilepsy" target="brain" id="0">
+      <data key="d4">AFFECTS</data>
+    </edge>
+    <edge source="allergy" target="skin" id="0">
+      <data key="d4">AFFECTS</data>
+    </edge>
+    <edge source="fungal_infection" target="skin" id="0">
+      <data key="d4">AFFECTS</data>
+    </edge>
+    <edge source="gerd" target="stomach" id="0">
+      <data key="d4">AFFECTS</data>
+    </edge>
+    <edge source="asthma" target="lungs" id="0">
+      <data key="d4">AFFECTS</data>
+    </edge>
+    <edge source="pneumonia" target="lungs" id="0">
+      <data key="d4">AFFECTS</data>
+    </edge>
+    <edge source="pneumonia" target="chest_xray" id="0">
+      <data key="d4">DIAGNOSED_BY</data>
+    </edge>
+    <edge source="migraine" target="brain" id="0">
+      <data key="d4">AFFECTS</data>
+    </edge>
+    <edge source="myocardial_infarction" target="heart" id="0">
+      <data key="d4">AFFECTS</data>
+    </edge>
+    <edge source="myocardial_infarction" target="ecg" id="0">
+      <data key="d4">DIAGNOSED_BY</data>
+    </edge>
+    <edge source="atrial_fibrillation" target="heart" id="0">
+      <data key="d4">AFFECTS</data>
+    </edge>
+    <edge source="atrial_fibrillation" target="ecg" id="0">
+      <data key="d4">DIAGNOSED_BY</data>
+    </edge>
+    <edge source="crohns" target="ileum" id="0">
+      <data key="d4">AFFECTS</data>
+    </edge>
+    <edge source="crohns" target="small_intestine" id="0">
+      <data key="d4">AFFECTS</data>
+    </edge>
+    <edge source="crohns" target="colonoscopy" id="0">
+      <data key="d4">DIAGNOSED_BY</data>
+    </edge>
+    <edge source="pelvic_fracture" target="ilium" id="0">
+      <data key="d4">AFFECTS</data>
+    </edge>
+    <edge source="pelvic_fracture" target="pelvis" id="0">
+      <data key="d4">AFFECTS</data>
+    </edge>
+    <edge source="pelvic_fracture" target="chest_xray" id="0">
+      <data key="d4">DIAGNOSED_BY</data>
+    </edge>
+    <edge source="bph" target="prostate" id="0">
+      <data key="d4">AFFECTS</data>
+    </edge>
+    <edge source="bph" target="psa_test" id="0">
+      <data key="d4">DIAGNOSED_BY</data>
+    </edge>
+    <edge source="fever" target="pneumonia" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="fever" target="bacterial_infection" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="headache" target="hypertension" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="headache" target="migraine" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="pain" target="pelvic_fracture" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="pain" target="crohns" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="cough" target="asthma" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="cough" target="pneumonia" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="chest_pain" target="myocardial_infarction" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="joint_pain" target="arthritis" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="itching" target="allergy" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="itching" target="fungal_infection" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="wheezing" target="asthma" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="fatigue" target="diabetes" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="fatigue" target="depression" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="fatigue" target="anxiety" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="heartburn" target="gerd" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="thirst" target="diabetes" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="palpitations" target="atrial_fibrillation" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="urinary_symptoms" target="bph" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="bleeding" target="crohns" id="0">
+      <data key="d4">SYMPTOM_OF</data>
+    </edge>
+    <edge source="ileum" target="small_intestine" id="0">
+      <data key="d4">PART_OF</data>
+    </edge>
+    <edge source="ilium" target="pelvis" id="0">
+      <data key="d4">PART_OF</data>
+    </edge>
+  </graph>
+</graphml>

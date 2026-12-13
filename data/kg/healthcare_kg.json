@@ -1,0 +1,1797 @@
+{
+  "domain": "healthcare",
+  "languages": [
+    "en",
+    "es"
+  ],
+  "nodes": [
+    {
+      "id": "metformin",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "metformin"
+        ],
+        "es": [
+          "metformina"
+        ]
+      },
+      "aliases": [
+        "Glucophage"
+      ]
+    },
+    {
+      "id": "insulin",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "insulin"
+        ],
+        "es": [
+          "insulina"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "lisinopril",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "lisinopril"
+        ],
+        "es": [
+          "lisinopril"
+        ]
+      },
+      "aliases": [
+        "Zestril"
+      ]
+    },
+    {
+      "id": "amlodipine",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "amlodipine"
+        ],
+        "es": [
+          "amlodipino"
+        ]
+      },
+      "aliases": [
+        "Norvasc"
+      ]
+    },
+    {
+      "id": "atorvastatin",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "atorvastatin"
+        ],
+        "es": [
+          "atorvastatina"
+        ]
+      },
+      "aliases": [
+        "Lipitor"
+      ]
+    },
+    {
+      "id": "paracetamol",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "paracetamol",
+          "acetaminophen"
+        ],
+        "es": [
+          "paracetamol"
+        ]
+      },
+      "aliases": [
+        "Tylenol",
+        "APAP"
+      ]
+    },
+    {
+      "id": "ibuprofen",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "ibuprofen"
+        ],
+        "es": [
+          "ibuprofeno"
+        ]
+      },
+      "aliases": [
+        "Advil",
+        "Motrin"
+      ]
+    },
+    {
+      "id": "aspirin",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "aspirin"
+        ],
+        "es": [
+          "aspirina"
+        ]
+      },
+      "aliases": [
+        "ASA"
+      ]
+    },
+    {
+      "id": "amoxicillin",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "amoxicillin"
+        ],
+        "es": [
+          "amoxicilina"
+        ]
+      },
+      "aliases": [
+        "Amoxil"
+      ]
+    },
+    {
+      "id": "azithromycin",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "azithromycin"
+        ],
+        "es": [
+          "azitromicina"
+        ]
+      },
+      "aliases": [
+        "Zithromax"
+      ]
+    },
+    {
+      "id": "celecoxib",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "celecoxib"
+        ],
+        "es": [
+          "celecoxib"
+        ]
+      },
+      "aliases": [
+        "Celebrex"
+      ]
+    },
+    {
+      "id": "citalopram",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "citalopram"
+        ],
+        "es": [
+          "citalopram"
+        ]
+      },
+      "aliases": [
+        "Celexa"
+      ]
+    },
+    {
+      "id": "fosphenytoin",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "fosphenytoin"
+        ],
+        "es": [
+          "fosfenitoína"
+        ]
+      },
+      "aliases": [
+        "Cerebyx"
+      ]
+    },
+    {
+      "id": "lamotrigine",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "lamotrigine"
+        ],
+        "es": [
+          "lamotrigina"
+        ]
+      },
+      "aliases": [
+        "Lamictal"
+      ]
+    },
+    {
+      "id": "terbinafine",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "terbinafine"
+        ],
+        "es": [
+          "terbinafina"
+        ]
+      },
+      "aliases": [
+        "Lamisil"
+      ]
+    },
+    {
+      "id": "hydroxyzine",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "hydroxyzine"
+        ],
+        "es": [
+          "hidroxicina"
+        ]
+      },
+      "aliases": [
+        "Atarax"
+      ]
+    },
+    {
+      "id": "hydralazine",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "hydralazine"
+        ],
+        "es": [
+          "hidralazina"
+        ]
+      },
+      "aliases": [
+        "Apresoline"
+      ]
+    },
+    {
+      "id": "cetirizine",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "cetirizine"
+        ],
+        "es": [
+          "cetirizina"
+        ]
+      },
+      "aliases": [
+        "Zyrtec"
+      ]
+    },
+    {
+      "id": "alprazolam",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "alprazolam"
+        ],
+        "es": [
+          "alprazolam"
+        ]
+      },
+      "aliases": [
+        "Xanax"
+      ]
+    },
+    {
+      "id": "ranitidine",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "ranitidine"
+        ],
+        "es": [
+          "ranitidina"
+        ]
+      },
+      "aliases": [
+        "Zantac"
+      ]
+    },
+    {
+      "id": "omeprazole",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "omeprazole"
+        ],
+        "es": [
+          "omeprazol"
+        ]
+      },
+      "aliases": [
+        "Prilosec"
+      ]
+    },
+    {
+      "id": "salbutamol",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "salbutamol",
+          "albuterol"
+        ],
+        "es": [
+          "salbutamol"
+        ]
+      },
+      "aliases": [
+        "Ventolin"
+      ]
+    },
+    {
+      "id": "warfarin",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "warfarin"
+        ],
+        "es": [
+          "warfarina"
+        ]
+      },
+      "aliases": [
+        "Coumadin"
+      ]
+    },
+    {
+      "id": "sumatriptan",
+      "type": "Drug",
+      "labels": {
+        "en": [
+          "sumatriptan"
+        ],
+        "es": [
+          "sumatriptán"
+        ]
+      },
+      "aliases": [
+        "Imitrex"
+      ]
+    },
+    {
+      "id": "nsaid",
+      "type": "DrugClass",
+      "labels": {
+        "en": [
+          "NSAID",
+          "anti-inflammatory"
+        ],
+        "es": [
+          "antiinflamatorio"
+        ]
+      },
+      "aliases": [
+        "NSAIDs",
+        "AINE"
+      ]
+    },
+    {
+      "id": "antibiotic",
+      "type": "DrugClass",
+      "labels": {
+        "en": [
+          "antibiotic"
+        ],
+        "es": [
+          "antibiótico"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "antihypertensive",
+      "type": "DrugClass",
+      "labels": {
+        "en": [
+          "antihypertensive"
+        ],
+        "es": [
+          "antihipertensivo"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "antidepressant",
+      "type": "DrugClass",
+      "labels": {
+        "en": [
+          "antidepressant"
+        ],
+        "es": [
+          "antidepresivo"
+        ]
+      },
+      "aliases": [
+        "SSRI"
+      ]
+    },
+    {
+      "id": "anticonvulsant",
+      "type": "DrugClass",
+      "labels": {
+        "en": [
+          "anticonvulsant",
+          "antiepileptic"
+        ],
+        "es": [
+          "anticonvulsivo"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "antihistamine",
+      "type": "DrugClass",
+      "labels": {
+        "en": [
+          "antihistamine"
+        ],
+        "es": [
+          "antihistamínico"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "statin",
+      "type": "DrugClass",
+      "labels": {
+        "en": [
+          "statin"
+        ],
+        "es": [
+          "estatina"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "analgesic",
+      "type": "DrugClass",
+      "labels": {
+        "en": [
+          "analgesic",
+          "painkiller"
+        ],
+        "es": [
+          "analgésico"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "diabetes",
+      "type": "Disease",
+      "labels": {
+        "en": [
+          "diabetes",
+          "diabetes mellitus"
+        ],
+        "es": [
+          "diabetes"
+        ]
+      },
+      "aliases": [
+        "DM",
+        "T2DM"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "type": "Disease",
+      "labels": {
+        "en": [
+          "hypertension",
+          "high blood pressure"
+        ],
+        "es": [
+          "hipertensión",
+          "presión alta"
+        ]
+      },
+      "aliases": [
+        "HTN"
+      ]
+    },
+    {
+      "id": "hypercholesterolemia",
+      "type": "Disease",
+      "labels": {
+        "en": [
+          "hypercholesterolemia",
+          "high cholesterol"
+        ],
+        "es": [
+          "colesterol alto",
+          "hipercolesterolemia"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "arthritis",
+      "type": "Disease",
+      "labels": {
+        "en": [
+          "arthritis",
+          "osteoarthritis"
+        ],
+        "es": [
+          "artritis",
+          "artrosis"
+        ]
+      },
+      "aliases": [
+        "OA"
+      ]
+    },
+    {
+      "id": "depression",
+      "type": "Disease",
+      "labels": {
+        "en": [
+          "depression"
+        ],
+        "es": [
+          "depresión"
+        ]
+      },
+      "aliases": [
+        "MDD"
+      ]
+    },
+    {
+      "id": "epilepsy",
+      "type": "Disease",
+      "labels": {
+        "en": [
+          "epilepsy",
+          "seizures",
+          "seizure"
+        ],
+        "es": [
+          "epilepsia",
+          "convulsiones"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "anxiety",
+      "type": "Disease",
+      "labels": {
+        "en": [
+          "anxiety",
+          "panic disorder"
+        ],
+        "es": [
+          "ansiedad"
+        ]
+      },
+      "aliases": [
+        "GAD"
+      ]
+    },
+    {
+      "id": "allergy",
+      "type": "Disease",
+      "labels": {
+        "en": [
+          "allergy",
+          "allergies",
+          "hay fever"
+        ],
+        "es": [
+          "alergia",
+          "alergias"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "fungal_infection",
+      "type": "Disease",
+      "labels": {
+        "en": [
+          "fungal infection",
+          "onychomycosis",
+          "athlete's foot"
+        ],
+        "es": [
+          "infección por hongos",
+          "onicomicosis"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "gerd",
+      "type": "Disease",
+      "labels": {
+        "en": [
+          "acid reflux",
+          "reflux",
+          "ulcer"
+        ],
+        "es": [
+          "reflujo",
+          "úlcera"
+        ]
+      },
+      "aliases": [
+        "GERD"
+      ]
+    },
+    {
+      "id": "asthma",
+      "type": "Disease",
+      "labels": {
+        "en": [
+          "asthma"
+        ],
+        "es": [
+          "asma"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "pneumonia",
+      "type": "Disease",
+      "labels": {
+        "en": [
+          "pneumonia"
+        ],
+        "es": [
+          "neumonía"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "bacterial_infection",
+      "type": "Disease",
+      "labels": {
+        "en": [
+          "infection",
+          "bacterial infection"
+        ],
+        "es": [
+          "infección"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "migraine",
+      "type": "Disease",
+      "labels": {
+        "en": [
+          "migraine"
+        ],
+        "es": [
+          "migraña"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "myocardial_infarction",
+      "type": "Disease",
+      "labels": {
+        "en": [
+          "myocardial infarction",
+          "heart attack"
+        ],
+        "es": [
+          "infarto"
+        ]
+      },
+      "aliases": [
+        "MI",
+        "AMI"
+      ]
+    },
+    {
+      "id": "atrial_fibrillation",
+      "type": "Disease",
+      "labels": {
+        "en": [
+          "atrial fibrillation"
+        ],
+        "es": [
+          "fibrilación auricular"
+        ]
+      },
+      "aliases": [
+        "AFib",
+        "AF"
+      ]
+    },
+    {
+      "id": "crohns",
+      "type": "Disease",
+      "labels": {
+        "en": [
+          "crohn's disease",
+          "crohn's",
+          "ileitis"
+        ],
+        "es": [
+          "enfermedad de crohn"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "pelvic_fracture",
+      "type": "Disease",
+      "labels": {
+        "en": [
+          "pelvic fracture",
+          "fracture"
+        ],
+        "es": [
+          "fractura"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "bph",
+      "type": "Disease",
+      "labels": {
+        "en": [
+          "benign prostatic hyperplasia",
+          "enlarged prostate"
+        ],
+        "es": [
+          "hiperplasia prostática"
+        ]
+      },
+      "aliases": [
+        "BPH"
+      ]
+    },
+    {
+      "id": "fever",
+      "type": "Symptom",
+      "labels": {
+        "en": [
+          "fever"
+        ],
+        "es": [
+          "fiebre"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "headache",
+      "type": "Symptom",
+      "labels": {
+        "en": [
+          "headache"
+        ],
+        "es": [
+          "dolor de cabeza",
+          "cefalea"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "pain",
+      "type": "Symptom",
+      "labels": {
+        "en": [
+          "pain"
+        ],
+        "es": [
+          "dolor"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "cough",
+      "type": "Symptom",
+      "labels": {
+        "en": [
+          "cough"
+        ],
+        "es": [
+          "tos"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "chest_pain",
+      "type": "Symptom",
+      "labels": {
+        "en": [
+          "chest pain"
+        ],
+        "es": [
+          "dolor torácico",
+          "dolor de pecho"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "joint_pain",
+      "type": "Symptom",
+      "labels": {
+        "en": [
+          "joint pain",
+          "stiffness"
+        ],
+        "es": [
+          "dolor articular"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "itching",
+      "type": "Symptom",
+      "labels": {
+        "en": [
+          "itching",
+          "pruritus",
+          "rash"
+        ],
+        "es": [
+          "picazón",
+          "prurito"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "wheezing",
+      "type": "Symptom",
+      "labels": {
+        "en": [
+          "wheezing",
+          "shortness of breath"
+        ],
+        "es": [
+          "sibilancias",
+          "falta de aire"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "fatigue",
+      "type": "Symptom",
+      "labels": {
+        "en": [
+          "fatigue",
+          "tiredness"
+        ],
+        "es": [
+          "fatiga",
+          "cansancio"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "heartburn",
+      "type": "Symptom",
+      "labels": {
+        "en": [
+          "heartburn"
+        ],
+        "es": [
+          "acidez"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "thirst",
+      "type": "Symptom",
+      "labels": {
+        "en": [
+          "thirst",
+          "frequent urination"
+        ],
+        "es": [
+          "sed"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "palpitations",
+      "type": "Symptom",
+      "labels": {
+        "en": [
+          "palpitations"
+        ],
+        "es": [
+          "palpitaciones"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "urinary_symptoms",
+      "type": "Symptom",
+      "labels": {
+        "en": [
+          "urinary retention",
+          "weak urine stream"
+        ],
+        "es": [
+          "retención urinaria"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "bleeding",
+      "type": "Symptom",
+      "labels": {
+        "en": [
+          "bleeding"
+        ],
+        "es": [
+          "sangrado",
+          "hemorragia"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "heart",
+      "type": "BodyPart",
+      "labels": {
+        "en": [
+          "heart"
+        ],
+        "es": [
+          "corazón"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "lungs",
+      "type": "BodyPart",
+      "labels": {
+        "en": [
+          "lungs",
+          "lung"
+        ],
+        "es": [
+          "pulmones",
+          "pulmón"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "stomach",
+      "type": "BodyPart",
+      "labels": {
+        "en": [
+          "stomach"
+        ],
+        "es": [
+          "estómago"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "joints",
+      "type": "BodyPart",
+      "labels": {
+        "en": [
+          "joints",
+          "joint",
+          "knee"
+        ],
+        "es": [
+          "articulaciones",
+          "rodilla"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "brain",
+      "type": "BodyPart",
+      "labels": {
+        "en": [
+          "brain"
+        ],
+        "es": [
+          "cerebro"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "pancreas",
+      "type": "BodyPart",
+      "labels": {
+        "en": [
+          "pancreas"
+        ],
+        "es": [
+          "páncreas"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "small_intestine",
+      "type": "BodyPart",
+      "labels": {
+        "en": [
+          "small intestine",
+          "bowel",
+          "intestine"
+        ],
+        "es": [
+          "intestino delgado",
+          "intestino"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "ileum",
+      "type": "BodyPart",
+      "labels": {
+        "en": [
+          "ileum"
+        ],
+        "es": [
+          "íleon"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "pelvis",
+      "type": "BodyPart",
+      "labels": {
+        "en": [
+          "pelvis",
+          "hip bone",
+          "pelvic"
+        ],
+        "es": [
+          "pelvis"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "ilium",
+      "type": "BodyPart",
+      "labels": {
+        "en": [
+          "ilium"
+        ],
+        "es": [
+          "ilion"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "prostate",
+      "type": "BodyPart",
+      "labels": {
+        "en": [
+          "prostate"
+        ],
+        "es": [
+          "próstata"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "skin",
+      "type": "BodyPart",
+      "labels": {
+        "en": [
+          "skin",
+          "nails",
+          "toenail"
+        ],
+        "es": [
+          "piel",
+          "uñas"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "blood_vessels",
+      "type": "BodyPart",
+      "labels": {
+        "en": [
+          "arteries",
+          "blood vessels"
+        ],
+        "es": [
+          "arterias"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "hba1c",
+      "type": "Test",
+      "labels": {
+        "en": [
+          "HbA1c",
+          "glycated hemoglobin",
+          "blood sugar"
+        ],
+        "es": [
+          "hemoglobina glicosilada",
+          "glucosa"
+        ]
+      },
+      "aliases": [
+        "A1C"
+      ]
+    },
+    {
+      "id": "ecg",
+      "type": "Test",
+      "labels": {
+        "en": [
+          "electrocardiogram"
+        ],
+        "es": [
+          "electrocardiograma"
+        ]
+      },
+      "aliases": [
+        "ECG",
+        "EKG"
+      ]
+    },
+    {
+      "id": "chest_xray",
+      "type": "Test",
+      "labels": {
+        "en": [
+          "chest x-ray",
+          "x-ray"
+        ],
+        "es": [
+          "radiografía de tórax",
+          "radiografía"
+        ]
+      },
+      "aliases": [
+        "CXR"
+      ]
+    },
+    {
+      "id": "lipid_panel",
+      "type": "Test",
+      "labels": {
+        "en": [
+          "lipid panel",
+          "cholesterol test"
+        ],
+        "es": [
+          "perfil lipídico"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "blood_pressure_test",
+      "type": "Test",
+      "labels": {
+        "en": [
+          "blood pressure"
+        ],
+        "es": [
+          "presión arterial"
+        ]
+      },
+      "aliases": [
+        "BP"
+      ]
+    },
+    {
+      "id": "colonoscopy",
+      "type": "Test",
+      "labels": {
+        "en": [
+          "colonoscopy",
+          "biopsy"
+        ],
+        "es": [
+          "colonoscopia",
+          "biopsia"
+        ]
+      },
+      "aliases": []
+    },
+    {
+      "id": "psa_test",
+      "type": "Test",
+      "labels": {
+        "en": [
+          "PSA test"
+        ],
+        "es": [
+          "antígeno prostático"
+        ]
+      },
+      "aliases": [
+        "PSA"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "metformin",
+      "relation": "TREATS",
+      "target": "diabetes"
+    },
+    {
+      "source": "insulin",
+      "relation": "TREATS",
+      "target": "diabetes"
+    },
+    {
+      "source": "lisinopril",
+      "relation": "TREATS",
+      "target": "hypertension"
+    },
+    {
+      "source": "amlodipine",
+      "relation": "TREATS",
+      "target": "hypertension"
+    },
+    {
+      "source": "hydralazine",
+      "relation": "TREATS",
+      "target": "hypertension"
+    },
+    {
+      "source": "atorvastatin",
+      "relation": "TREATS",
+      "target": "hypercholesterolemia"
+    },
+    {
+      "source": "paracetamol",
+      "relation": "TREATS",
+      "target": "fever"
+    },
+    {
+      "source": "paracetamol",
+      "relation": "TREATS",
+      "target": "headache"
+    },
+    {
+      "source": "paracetamol",
+      "relation": "TREATS",
+      "target": "pain"
+    },
+    {
+      "source": "ibuprofen",
+      "relation": "TREATS",
+      "target": "pain"
+    },
+    {
+      "source": "ibuprofen",
+      "relation": "TREATS",
+      "target": "fever"
+    },
+    {
+      "source": "ibuprofen",
+      "relation": "TREATS",
+      "target": "arthritis"
+    },
+    {
+      "source": "aspirin",
+      "relation": "TREATS",
+      "target": "myocardial_infarction"
+    },
+    {
+      "source": "aspirin",
+      "relation": "TREATS",
+      "target": "pain"
+    },
+    {
+      "source": "amoxicillin",
+      "relation": "TREATS",
+      "target": "pneumonia"
+    },
+    {
+      "source": "amoxicillin",
+      "relation": "TREATS",
+      "target": "bacterial_infection"
+    },
+    {
+      "source": "azithromycin",
+      "relation": "TREATS",
+      "target": "pneumonia"
+    },
+    {
+      "source": "azithromycin",
+      "relation": "TREATS",
+      "target": "bacterial_infection"
+    },
+    {
+      "source": "celecoxib",
+      "relation": "TREATS",
+      "target": "arthritis"
+    },
+    {
+      "source": "celecoxib",
+      "relation": "TREATS",
+      "target": "joint_pain"
+    },
+    {
+      "source": "citalopram",
+      "relation": "TREATS",
+      "target": "depression"
+    },
+    {
+      "source": "citalopram",
+      "relation": "TREATS",
+      "target": "anxiety"
+    },
+    {
+      "source": "fosphenytoin",
+      "relation": "TREATS",
+      "target": "epilepsy"
+    },
+    {
+      "source": "lamotrigine",
+      "relation": "TREATS",
+      "target": "epilepsy"
+    },
+    {
+      "source": "terbinafine",
+      "relation": "TREATS",
+      "target": "fungal_infection"
+    },
+    {
+      "source": "hydroxyzine",
+      "relation": "TREATS",
+      "target": "itching"
+    },
+    {
+      "source": "hydroxyzine",
+      "relation": "TREATS",
+      "target": "anxiety"
+    },
+    {
+      "source": "cetirizine",
+      "relation": "TREATS",
+      "target": "allergy"
+    },
+    {
+      "source": "cetirizine",
+      "relation": "TREATS",
+      "target": "itching"
+    },
+    {
+      "source": "alprazolam",
+      "relation": "TREATS",
+      "target": "anxiety"
+    },
+    {
+      "source": "ranitidine",
+      "relation": "TREATS",
+      "target": "gerd"
+    },
+    {
+      "source": "ranitidine",
+      "relation": "TREATS",
+      "target": "heartburn"
+    },
+    {
+      "source": "omeprazole",
+      "relation": "TREATS",
+      "target": "gerd"
+    },
+    {
+      "source": "omeprazole",
+      "relation": "TREATS",
+      "target": "heartburn"
+    },
+    {
+      "source": "salbutamol",
+      "relation": "TREATS",
+      "target": "asthma"
+    },
+    {
+      "source": "salbutamol",
+      "relation": "TREATS",
+      "target": "wheezing"
+    },
+    {
+      "source": "warfarin",
+      "relation": "TREATS",
+      "target": "atrial_fibrillation"
+    },
+    {
+      "source": "sumatriptan",
+      "relation": "TREATS",
+      "target": "migraine"
+    },
+    {
+      "source": "thirst",
+      "relation": "SYMPTOM_OF",
+      "target": "diabetes"
+    },
+    {
+      "source": "fatigue",
+      "relation": "SYMPTOM_OF",
+      "target": "diabetes"
+    },
+    {
+      "source": "headache",
+      "relation": "SYMPTOM_OF",
+      "target": "hypertension"
+    },
+    {
+      "source": "headache",
+      "relation": "SYMPTOM_OF",
+      "target": "migraine"
+    },
+    {
+      "source": "joint_pain",
+      "relation": "SYMPTOM_OF",
+      "target": "arthritis"
+    },
+    {
+      "source": "fatigue",
+      "relation": "SYMPTOM_OF",
+      "target": "depression"
+    },
+    {
+      "source": "itching",
+      "relation": "SYMPTOM_OF",
+      "target": "allergy"
+    },
+    {
+      "source": "itching",
+      "relation": "SYMPTOM_OF",
+      "target": "fungal_infection"
+    },
+    {
+      "source": "heartburn",
+      "relation": "SYMPTOM_OF",
+      "target": "gerd"
+    },
+    {
+      "source": "wheezing",
+      "relation": "SYMPTOM_OF",
+      "target": "asthma"
+    },
+    {
+      "source": "cough",
+      "relation": "SYMPTOM_OF",
+      "target": "asthma"
+    },
+    {
+      "source": "cough",
+      "relation": "SYMPTOM_OF",
+      "target": "pneumonia"
+    },
+    {
+      "source": "fever",
+      "relation": "SYMPTOM_OF",
+      "target": "pneumonia"
+    },
+    {
+      "source": "fever",
+      "relation": "SYMPTOM_OF",
+      "target": "bacterial_infection"
+    },
+    {
+      "source": "chest_pain",
+      "relation": "SYMPTOM_OF",
+      "target": "myocardial_infarction"
+    },
+    {
+      "source": "palpitations",
+      "relation": "SYMPTOM_OF",
+      "target": "atrial_fibrillation"
+    },
+    {
+      "source": "pain",
+      "relation": "SYMPTOM_OF",
+      "target": "pelvic_fracture"
+    },
+    {
+      "source": "pain",
+      "relation": "SYMPTOM_OF",
+      "target": "crohns"
+    },
+    {
+      "source": "urinary_symptoms",
+      "relation": "SYMPTOM_OF",
+      "target": "bph"
+    },
+    {
+      "source": "bleeding",
+      "relation": "SYMPTOM_OF",
+      "target": "crohns"
+    },
+    {
+      "source": "fatigue",
+      "relation": "SYMPTOM_OF",
+      "target": "anxiety"
+    },
+    {
+      "source": "diabetes",
+      "relation": "AFFECTS",
+      "target": "pancreas"
+    },
+    {
+      "source": "hypertension",
+      "relation": "AFFECTS",
+      "target": "heart"
+    },
+    {
+      "source": "hypertension",
+      "relation": "AFFECTS",
+      "target": "blood_vessels"
+    },
+    {
+      "source": "hypercholesterolemia",
+      "relation": "AFFECTS",
+      "target": "blood_vessels"
+    },
+    {
+      "source": "myocardial_infarction",
+      "relation": "AFFECTS",
+      "target": "heart"
+    },
+    {
+      "source": "atrial_fibrillation",
+      "relation": "AFFECTS",
+      "target": "heart"
+    },
+    {
+      "source": "arthritis",
+      "relation": "AFFECTS",
+      "target": "joints"
+    },
+    {
+      "source": "asthma",
+      "relation": "AFFECTS",
+      "target": "lungs"
+    },
+    {
+      "source": "pneumonia",
+      "relation": "AFFECTS",
+      "target": "lungs"
+    },
+    {
+      "source": "gerd",
+      "relation": "AFFECTS",
+      "target": "stomach"
+    },
+    {
+      "source": "epilepsy",
+      "relation": "AFFECTS",
+      "target": "brain"
+    },
+    {
+      "source": "migraine",
+      "relation": "AFFECTS",
+      "target": "brain"
+    },
+    {
+      "source": "depression",
+      "relation": "AFFECTS",
+      "target": "brain"
+    },
+    {
+      "source": "fungal_infection",
+      "relation": "AFFECTS",
+      "target": "skin"
+    },
+    {
+      "source": "crohns",
+      "relation": "AFFECTS",
+      "target": "ileum"
+    },
+    {
+      "source": "crohns",
+      "relation": "AFFECTS",
+      "target": "small_intestine"
+    },
+    {
+      "source": "pelvic_fracture",
+      "relation": "AFFECTS",
+      "target": "ilium"
+    },
+    {
+      "source": "pelvic_fracture",
+      "relation": "AFFECTS",
+      "target": "pelvis"
+    },
+    {
+      "source": "bph",
+      "relation": "AFFECTS",
+      "target": "prostate"
+    },
+    {
+      "source": "allergy",
+      "relation": "AFFECTS",
+      "target": "skin"
+    },
+    {
+      "source": "ileum",
+      "relation": "PART_OF",
+      "target": "small_intestine"
+    },
+    {
+      "source": "ilium",
+      "relation": "PART_OF",
+      "target": "pelvis"
+    },
+    {
+      "source": "ibuprofen",
+      "relation": "IS_A",
+      "target": "nsaid"
+    },
+    {
+      "source": "celecoxib",
+      "relation": "IS_A",
+      "target": "nsaid"
+    },
+    {
+      "source": "aspirin",
+      "relation": "IS_A",
+      "target": "nsaid"
+    },
+    {
+      "source": "paracetamol",
+      "relation": "IS_A",
+      "target": "analgesic"
+    },
+    {
+      "source": "ibuprofen",
+      "relation": "IS_A",
+      "target": "analgesic"
+    },
+    {
+      "source": "amoxicillin",
+      "relation": "IS_A",
+      "target": "antibiotic"
+    },
+    {
+      "source": "azithromycin",
+      "relation": "IS_A",
+      "target": "antibiotic"
+    },
+    {
+      "source": "lisinopril",
+      "relation": "IS_A",
+      "target": "antihypertensive"
+    },
+    {
+      "source": "amlodipine",
+      "relation": "IS_A",
+      "target": "antihypertensive"
+    },
+    {
+      "source": "hydralazine",
+      "relation": "IS_A",
+      "target": "antihypertensive"
+    },
+    {
+      "source": "citalopram",
+      "relation": "IS_A",
+      "target": "antidepressant"
+    },
+    {
+      "source": "fosphenytoin",
+      "relation": "IS_A",
+      "target": "anticonvulsant"
+    },
+    {
+      "source": "lamotrigine",
+      "relation": "IS_A",
+      "target": "anticonvulsant"
+    },
+    {
+      "source": "cetirizine",
+      "relation": "IS_A",
+      "target": "antihistamine"
+    },
+    {
+      "source": "hydroxyzine",
+      "relation": "IS_A",
+      "target": "antihistamine"
+    },
+    {
+      "source": "atorvastatin",
+      "relation": "IS_A",
+      "target": "statin"
+    },
+    {
+      "source": "diabetes",
+      "relation": "DIAGNOSED_BY",
+      "target": "hba1c"
+    },
+    {
+      "source": "hypertension",
+      "relation": "DIAGNOSED_BY",
+      "target": "blood_pressure_test"
+    },
+    {
+      "source": "myocardial_infarction",
+      "relation": "DIAGNOSED_BY",
+      "target": "ecg"
+    },
+    {
+      "source": "atrial_fibrillation",
+      "relation": "DIAGNOSED_BY",
+      "target": "ecg"
+    },
+    {
+      "source": "pneumonia",
+      "relation": "DIAGNOSED_BY",
+      "target": "chest_xray"
+    },
+    {
+      "source": "pelvic_fracture",
+      "relation": "DIAGNOSED_BY",
+      "target": "chest_xray"
+    },
+    {
+      "source": "hypercholesterolemia",
+      "relation": "DIAGNOSED_BY",
+      "target": "lipid_panel"
+    },
+    {
+      "source": "crohns",
+      "relation": "DIAGNOSED_BY",
+      "target": "colonoscopy"
+    },
+    {
+      "source": "bph",
+      "relation": "DIAGNOSED_BY",
+      "target": "psa_test"
+    }
+  ]
+}
