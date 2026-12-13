@@ -1,0 +1,40 @@
+# Real-word confusion sets (commonly confused, correctly spelled words).
+# Sources: Golding & Roth (1999) confusion sets and common usage guides.
+their there they're
+your you're
+its it's
+to too two
+then than
+affect effect
+accept except
+loose lose
+quiet quite
+weather whether
+piece peace
+principal principle
+advice advise
+lead led
+passed past
+brake break
+whole hole
+hear here
+know no now
+right write
+week weak
+where were wear
+desert dessert
+complement compliment
+stationary stationery
+capital capitol
+council counsel
+site sight cite
+form from
+dose does
+diary dairy
+plane plain
+cloth clothes
+breath breathe
+choose chose
+later latter
+lose loss
+farther further
