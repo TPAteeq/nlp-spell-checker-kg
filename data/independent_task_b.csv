@@ -1,19 +1,19 @@
 id,category,language,kg_coverage,original,expected,errors,preserve,named_entities
-I01,domain_term,en,in_kg,The patient developed tachycardya after starting salbutamol.,The patient developed tachycardia after starting salbutamol.,tachycardya->tachycardia,salbutamol,salbutamol
-I02,domain_term,en,in_kg,A complete blood count showed low hemoglobbin levels.,A complete blood count showed low hemoglobin levels.,hemoglobbin->hemoglobin,blood; count,
-I03,domain_term,en,in_kg,The clinician documented bradycardya during the examination.,The clinician documented bradycardia during the examination.,bradycardya->bradycardia,clinician,
-I04,domain_term,en,in_kg,The prescription included clopidogrel for stroke prevention.,The prescription included clopidogrel for stroke prevention.,,clopidogrel,clopidogrel
+I01,domain_term,en,not_in_kg,The patient developed tachycardya after starting salbutamol.,The patient developed tachycardia after starting salbutamol.,tachycardya->tachycardia,salbutamol,salbutamol
+I02,domain_term,en,not_in_kg,A complete blood count showed low hemoglobbin levels.,A complete blood count showed low hemoglobin levels.,hemoglobbin->hemoglobin,blood; count,
+I03,domain_term,en,not_in_kg,The clinician documented bradycardya during the examination.,The clinician documented bradycardia during the examination.,bradycardya->bradycardia,clinician,
+I04,domain_term,en,not_in_kg,The prescription included clopidogrel for stroke prevention.,The prescription included clopidogrel for stroke prevention.,,clopidogrel,clopidogrel
 I05,ne_ambiguous,en,in_kg,The patient takes Lipitor for elevated LDL cholesterol.,The patient takes Lipitor for elevated LDL cholesterol.,,LDL; cholesterol,Lipitor
-I06,ne_ambiguous,en,in_kg,The chart lists an allergy to penicilin.,The chart lists an allergy to penicillin.,penicilin->penicillin,allergy,
-I07,ne_ambiguous,en,in_kg,A dose of levothyroxen was prescribed for hypothyroidism.,A dose of levothyroxine was prescribed for hypothyroidism.,levothyroxen->levothyroxine,hypothyroidism,
-I08,ne_ambiguous,en,in_kg,The patient reported taking losartan for hypertension.,The patient reported taking losartan for hypertension.,,hypertension,losartan
+I06,ne_ambiguous,en,not_in_kg,The chart lists an allergy to penicilin.,The chart lists an allergy to penicillin.,penicilin->penicillin,allergy,
+I07,ne_ambiguous,en,not_in_kg,A dose of levothyroxen was prescribed for hypothyroidism.,A dose of levothyroxine was prescribed for hypothyroidism.,levothyroxen->levothyroxine,hypothyroidism,
+I08,ne_ambiguous,en,not_in_kg,The patient reported taking losartan for hypertension.,The patient reported taking losartan for hypertension.,,hypertension,losartan
 I09,context_meaning,en,in_kg,The scan showed a fracture of the ileum near the hip.,The scan showed a fracture of the ilium near the hip.,ileum->ilium,,
-I10,context_meaning,en,in_kg,The patient reported pain in the lumber region of the spine.,The patient reported pain in the lumbar region of the spine.,lumber->lumbar,,
-I11,context_meaning,en,in_kg,Take one does of digoxin every morning.,Take one dose of digoxin every morning.,does->dose,digoxin,digoxin
-I12,context_meaning,en,in_kg,The physician examined the patients mucus membrane.,The physician examined the patient’s mucous membrane.,patients->patient’s; mucus->mucous,,
-I13,alias,en,in_kg,The record says COPD and chronic obstructive pulmonary disease.,The record says COPD and chronic obstructive pulmonary disease.,,COPD,COPD
+I10,context_meaning,en,not_in_kg,The patient reported pain in the lumber region of the spine.,The patient reported pain in the lumbar region of the spine.,lumber->lumbar,,
+I11,context_meaning,en,not_in_kg,Take one does of digoxin every morning.,Take one dose of digoxin every morning.,does->dose,digoxin,digoxin
+I12,context_meaning,en,not_in_kg,The physician examined the patients mucus membrane.,The physician examined the patient’s mucous membrane.,patients->patient’s; mucus->mucous,,
+I13,alias,en,not_in_kg,The record says COPD and chronic obstructive pulmonary disease.,The record says COPD and chronic obstructive pulmonary disease.,,COPD,COPD
 I14,alias,en,in_kg,"The patient was given ASA, also known as acetylsalicylic acid.","The patient was given ASA, also known as acetylsalicylic acid.",,ASA,ASA
-I15,alias,en,in_kg,Her medication list includes Plavix and clopidogrel.,Her medication list includes Plavix and clopidogrel.,,Plavix,Plavix
+I15,alias,en,not_in_kg,Her medication list includes Plavix and clopidogrel.,Her medication list includes Plavix and clopidogrel.,,Plavix,Plavix
 I16,code_mixed,en-es,in_kg,El paciente presenta tos y dificultad para respirar.,El paciente presenta tos y dificultad para respirar.,,paciente; tos,
 I17,code_mixed,es,in_kg,La paciente tiene diabetis y toma metformina.,La paciente tiene diabetes y toma metformina.,diabetis->diabetes,paciente; metformina,metformina
 I18,code_mixed,en-es,in_kg,The paciente takes warfarina cada mañana.,The paciente takes warfarina cada mañana.,,paciente; warfarina,warfarina
