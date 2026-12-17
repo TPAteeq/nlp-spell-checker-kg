@@ -14,7 +14,7 @@ On a held-out set of 48 sentences, I compared it with a plain dictionary + edit-
 
 For Task B I extended the checker to healthcare text in English and Spanish. I built a small knowledge graph in NetworkX: 85 entities, 106 relations of 6 types, Spanish and English labels on every entity, and 46 brand-name and abbreviation aliases. The checker uses it to protect entity mentions, to propose entity names as candidates, and to prefer candidates that are related to other entities in the sentence. It also uses it to notice when a valid entity looks like a mix-up with a similar one.
 
-On 35 domain sentences, adding the graph raises correction accuracy from 0.182 to 0.773 and named-entity preservation from 0.934 to 0.984. A perturbation experiment shows the other side: when the graph is missing an entity or contains a wrong fact, the checker can make confident and dangerous mistakes.
+On 35 domain sentences, adding the graph raises correction accuracy from 0.182 to 0.773 and named-entity preservation from 0.931 to 1.000. A perturbation experiment shows the other side: when the graph is missing an entity or contains a wrong fact, the checker can lose a correction or damage a correct word.
 
 Every number here comes from the scripts in `evaluation/` (`bash run_all.sh` reruns everything) and is stored in `results/`. Section 3.10 explains how the test sets were used during development, which matters for how far the Task B numbers can be trusted.
 
@@ -299,7 +299,7 @@ Run unchanged on this data, the Task A checker gets a correction accuracy of 0.1
 
 **It has no sense of meaning.** Nothing tells it that *ileum* is odd in a sentence about a pelvic fracture.
 
-Strategy 1 is the same mechanism with a Spanish dictionary, token-level language identification and a Spanish Kneser-Ney model trained on CESS-ESP. It fixes most of the Spanish damage (NE preservation 0.934). It still can't handle the entities: correction accuracy is only 0.182. *Celebex* becomes *Celebre*, *reflujo* becomes *reflejo*, *amoxicilin* is left as is, and *wheezng* becomes *wheeling*.
+Strategy 1 is the same mechanism with a Spanish dictionary, token-level language identification and a Spanish Kneser-Ney model trained on CESS-ESP. It fixes most of the Spanish damage (protected-term preservation 0.934). It still can't handle the entities: correction accuracy is only 0.182. *Celebex* becomes *Celebre*, *reflujo* becomes *reflejo*, *amoxicilin* is left as is, and *wheezng* becomes *wheeling*.
 
 ## 3.4 The knowledge graph
 
@@ -329,6 +329,8 @@ Matching ignores accents, but correctness doesn't. *hipertension* links to the e
 
 A capitalised unknown word close to a graph label (distance ≤ 1.5) is checked as a probable misspelled drug rather than kept as a name.
 
+The first word of a sentence needs extra care, because its capital letter proves nothing. Task A treats an unknown first word as a typo if any dictionary word is within 1.5 edits. On the development set that turned the drug *Eliquis* into *Liquid* with a posterior of 0.98. Strategy 2 therefore only checks such a word when a dictionary word is within one full edit or a graph label is near. Otherwise it keeps the word as a name.
+
 **(c) Ranking by relationships.** The other words in the sentence are linked to entities first. For each candidate, the checker works out which entity it would be, either on its own or by completing a multi-word label with its neighbours: *cabesa → cabeza* completes *dolor de cabeza*, which is the entity *headache*. The score then becomes:
 
 $$\text{score}_{KG}(c) = \text{score}(c) + \kappa \cdot \text{rel}(e_c, E_{ctx}) + \nu \cdot [c \in KG]$$
@@ -337,19 +339,24 @@ Here rel is 1 when the candidate's entity is directly related to an entity in th
 
 **(d) Entity mix-ups.** A correctly spelled entity with no link to anything in its sentence competes against similar-looking entities (d_w ≤ 1.5) that are linked. This works like the real-word check. It is how *ilium* in a Crohn's-disease sentence gets changed to *ileum*.
 
-**Weights.** I tuned κ and ν on the development set only (`results/tuning_task_b.json`). The best objective value is reached at κ = 3 with ν = 1.5, and at κ ≥ 4 with any ν ≥ 0.5. I took κ = 4, ν = 0.5, the option that relies least on bare membership and most on actual relations. With β = 3, one direct relation (+4) is worth a bit more than one full edit.
+**Weights.** I tuned κ and ν on the development set only (`results/tuning_task_b.json`). Every setting with κ ≥ 3 reaches the best objective value, whatever ν is. I took the smallest, κ = 3 with ν = 0, so being in the graph earns nothing by itself and only an actual relation counts. With β = 3, one direct relation (+3) is worth exactly one full edit.
 
 ## 3.6 Results: Strategy 1 vs Strategy 2
 
-Both strategies ran on the same 35 sentences (`results/task_b_summary.json`, `task_b_details.json`, `task_b_per_sentence.csv`). Correction accuracy and FCR are defined as in Task A. **Named-entity preservation** is the share of the 61 labelled entity, domain or Spanish tokens that came through unchanged.
+Both strategies ran on the same 35 sentences (`results/task_b_summary.json`, `task_b_details.json`, `task_b_per_sentence.csv`). Correction accuracy and FCR are defined as in Task A. Two preservation rates are reported:
 
-| System | Correction acc. | FCR | NE preservation | Detection P / R / F1 | Sentence acc. |
-|---|---|---|---|---|---|
-| Task A checker, unchanged | 0.136 (3/22) | 0.060 | 0.820 | 0.257 / 0.409 / 0.316 | 0.314 |
-| Strategy 1 (lexical + context, EN+ES) | 0.182 (4/22) | 0.016 | 0.934 | 0.455 / 0.455 / 0.455 | 0.400 |
-| Strategy 2 (+ knowledge graph) | 0.773 (17/22) | 0.004 | 0.984 | 0.900 / 0.818 / 0.857 | 0.829 |
+- **Named-entity preservation** is the share of correctly written clinical entities (drugs, diseases, anatomy, tests) that came through unchanged. There are 29 in this set.
+- **Protected-term preservation** is the same idea for the wider list of 61 entity, domain and Spanish tokens.
 
-| Category | Correction acc. S1 → S2 | NE preservation S1 → S2 |
+The other 19 labelled entities are misspelled or mixed up in the input. They are scored by **entity correction**, the share restored to the expected form, because changing *Celebex* to *Celebrex* is the goal and not a lost entity.
+
+| System | Correction acc. | FCR | NE preservation | Entity correction | Protected terms | Detection P / R / F1 | Sentence acc. |
+|---|---|---|---|---|---|---|---|
+| Task A checker, unchanged | 0.136 (3/22) | 0.060 | 0.931 (27/29) | 0.158 (3/19) | 0.820 (50/61) | 0.257 / 0.409 / 0.316 | 0.314 |
+| Strategy 1 (lexical + context, EN+ES) | 0.182 (4/22) | 0.016 | 0.931 (27/29) | 0.211 (4/19) | 0.934 (57/61) | 0.455 / 0.455 / 0.455 | 0.400 |
+| Strategy 2 (+ knowledge graph) | 0.773 (17/22) | 0.004 | 1.000 (29/29) | 0.789 (15/19) | 0.984 (60/61) | 0.900 / 0.818 / 0.857 | 0.829 |
+
+| Category | Correction acc. S1 → S2 | Protected-term preservation S1 → S2 |
 |---|---|---|
 | domain terms | 0.60 → 1.00 | 1.00 → 1.00 |
 | names with several candidates | 0.00 → 1.00 | 1.00 → 1.00 |
@@ -375,12 +382,12 @@ A few examples:
 | Sentence | Strategy | Top candidates: posterior (lexical sim., context, KG score) | Linked entities / evidence | Result |
 |---|---|---|---|---|
 | *Celebex was prescribed for her knee arthritis* | S1 | celebre 0.54 (0.79, 0.73, –); celebra 0.31 (0.79, 0.24, –) | – | *Celebre*, wrong |
-| | S2 | celebrex 0.998 (0.88, 0.16, 4.5); celebre 0.001; cerebyx 0.000 (0.71, 0.00, 0.5) | arthritis, joints; `celecoxib -TREATS-> arthritis` | *Celebrex*, right |
+| | S2 | celebrex 0.991 (0.88, 0.16, 3.0); celebre 0.005; cerebyx 0.000 (0.71, 0.00, 0.0) | arthritis, joints; `celecoxib -TREATS-> arthritis` | *Celebrex*, right |
 | *Patient reports dolor de cabesa* | S1 | caves 0.27; cabeza 0.20; cubes 0.19 | – | kept *cabesa*, wrong |
-| | S2 | cabeza 0.76 (KG 2.5, completes *dolor de cabeza*); caves 0.08 | pain (*dolor*); `paracetamol -TREATS-> headache`, `paracetamol -TREATS-> pain` | *cabeza*, right |
+| | S2 | cabeza 0.53 (KG 1.5, completes *dolor de cabeza*); caves 0.16 | pain (*dolor*); `paracetamol -TREATS-> headache`, `paracetamol -TREATS-> pain` | *cabeza*, right |
 | *El omeprazol alivia la acidez y el reflujo* | S1 | reflejo 0.75 | – | *reflejo*, wrong |
 | | S2 | *reflujo* protected (Spanish label of `gerd`) | – | unchanged, right |
-| *Prescribed amoxicilina for neumonia* | S2 | pneumonia 0.98 (0.89, 1.00, 4.5); neumonía 0.02 (0.96, 0.00, 4.5) | amoxicillin, fever | *pneumonia*, counted wrong |
+| *Prescribed amoxicilina for neumonia* | S2 | pneumonia 0.98 (0.89, 1.00, 3.0); neumonía 0.02 (0.96, 0.00, 3.0) | amoxicillin, fever | *pneumonia*, counted wrong |
 
 ## 3.7 Perturbation experiment
 
@@ -388,34 +395,38 @@ I ran nine perturbations on eight test cases (`evaluation/perturbation.py`, `res
 
 | Case | Change to the graph | Before → after (top candidate, posterior) | Outcome |
 |---|---|---|---|
-| B06 *Celebex* | remove `celecoxib TREATS arthritis` | Celebrex 0.998 (KG 4.5) → 0.984 (KG 2.5, via *joint pain*) | still right |
-| B07 *Celexia* | remove `citalopram TREATS depression` | Celexa 0.994 (KG 4.5) → 0.736 (KG 0.5); *Celia* rises to 0.17 | still right, much less sure |
+| B06 *Celebex* | remove `celecoxib TREATS arthritis` | Celebrex 0.991 (KG 3.0) → 0.961 (KG 1.5, via *joint pain*) | still right |
+| B07 *Celexia* | remove `citalopram TREATS depression` | Celexa 0.972 (KG 3.0) → 0.629 (KG 0.0); *Celia* rises to 0.24 | still right, much less sure |
 | B08 *Lamictel* | remove `lamotrigine TREATS epilepsy` and add a false `terbinafine TREATS epilepsy` | Lamictal 1.00 → 1.00 | unchanged: *Lamisil* is too far in spelling to be a candidate |
 | B19 *Acetaminophin* | remove the alias *acetaminophen* | Acetaminophen 1.00 → kept as an unknown name | now wrong |
-| B22 *cabesa* | remove the Spanish label *dolor de cabeza* | cabeza 0.76 → 0.20; *caves* 0.27; word kept | now wrong |
+| B22 *cabesa* | remove the Spanish label *dolor de cabeza* | cabeza 0.53 → 0.20; *caves* 0.27; word kept | now wrong |
 | B29 *reflujo* | remove the Spanish label *reflujo* | protected → changed to *reflejo* (0.75) | now wrong: a correct word damaged |
-| B10 *Hydroxizine* | remove the entity hydroxyzine | Hydroxyzine 1.00 → **Hydralazine** 1.00 | now wrong: the wrong drug, at full confidence |
-| B06 *Celebex* | remove the celecoxib relation and add a false `fosphenytoin (Cerebyx) TREATS arthritis` | Celebrex 0.998 → 0.938; *Cerebyx* rises from 0.000 to 0.048 | still right, but the false fact pulls towards the wrong drug |
+| B10 *Hydroxizine* | remove the entity hydroxyzine | Hydroxyzine 1.00 → kept as an unknown name | now wrong: the typo stays |
+| B06 *Celebex* | remove the celecoxib relation and add a false `fosphenytoin (Cerebyx) TREATS arthritis` | Celebrex 0.991 → 0.934; *Cerebyx* rises from 0.000 to 0.029 | still right, but the false fact pulls towards the wrong drug |
 | B11 *Hydralazene* | add a false `hydroxyzine TREATS hypertension` | Hydralazine 1.00 → 1.00 | unchanged: spelling filter |
 
 ## 3.8 What the experiments say
 
 **Do the relations improve accuracy?** Yes. On the same data, correction accuracy goes from 0.182 to 0.773 and detection F1 from 0.455 to 0.857. I checked all 13 errors that Strategy 2 fixes and Strategy 1 doesn't. In every one, the winning candidate is a graph entity with a relation path to another entity in the same sentence. Examples: `amoxicillin -TREATS-> bacterial_infection`, `wheezing -SYMPTOM_OF-> asthma`, `crohns -AFFECTS-> ileum` (the *ilium → ileum* mix-up), `lisinopril -TREATS-> hypertension`.
 
-Two separate things are going on. The graph supplies candidates the dictionary doesn't have at all, and the relations choose between candidates that look alike. The B07 perturbation isolates the second effect: removing one TREATS edge drops *Celexa* from 0.99 to 0.74.
+Two separate things are going on. The graph supplies candidates the dictionary doesn't have at all, and the relations choose between candidates that look alike. The B07 perturbation isolates the second effect: removing one TREATS edge drops *Celexa* from 0.97 to 0.63.
 
-**Can the graph separate candidates that are lexically similar?** Yes, as long as the sentence mentions something the graph knows. For *Celebex*, the candidates *celebre* and *celebra* have lexical similarity 0.79, *celebrex* 0.88 and *cerebyx* 0.71. Only *celebrex* has a path to *arthritis*, and it ends at 0.998. Planting a false `Cerebyx TREATS arthritis` edge moves *Cerebyx* up from 0.000 to 0.048. That's the same mechanism working in the wrong direction. When no entity in the sentence is linked, every candidate gets rel = 0 and the ranking falls back to Strategy 1.
+**Can the graph separate candidates that are lexically similar?** Yes, as long as the sentence mentions something the graph knows. For *Celebex*, the candidates *celebre* and *celebra* have lexical similarity 0.79, *celebrex* 0.88 and *cerebyx* 0.71. Only *celebrex* has a path to *arthritis*, and it ends at 0.991. Planting a false `Cerebyx TREATS arthritis` edge moves *Cerebyx* up from 0.000 to 0.029. That's the same mechanism working in the wrong direction. When no entity in the sentence is linked, every candidate gets rel = 0 and the ranking falls back to Strategy 1.
 
-**Does it help keep valid Spanish and domain terms?** Yes. NE preservation goes from 0.934 to 0.984 and the false-correction rate from 0.016 to 0.004. Spanish labels protect *reflujo*, *acidez* and *dolor articular*. Aliases protect *HTN*, *AFib* and *Tylenol*. Taking the *reflujo* label out brings the false correction straight back.
+**Does it help keep valid Spanish and domain terms?** Yes. Named-entity preservation goes from 0.931 to 1.000, protected-term preservation from 0.934 to 0.984, and the false-correction rate from 0.016 to 0.004. Spanish labels protect *reflujo*, *acidez* and *dolor articular*. Aliases protect *HTN*, *AFib* and *Tylenol*. Taking the *reflujo* label out brings the false correction straight back.
 
 **What happens when entities or relations are missing?** It depends on what is missing:
 
 - **A relation.** The checker degrades gently. *Celexa* gets less confident but stays right, and *Celebrex* is still reached through a two-step path.
-- **The entity or alias itself.** It fails outright, because nothing protects the word and nothing proposes the right form. *Acetaminophin* is kept, *cabesa* isn't fixed, and *Keytrudda* is never touched.
+- **The entity or alias itself.** It fails outright, because nothing protects the word and nothing proposes the right form. *Acetaminophin* and *Hydroxizine* are kept, *cabesa* isn't fixed, and *Keytrudda* is never touched.
 - **Unknown drugs spelled correctly** (*Jardiance*, *Ozempic*, *Dapagliflozin*, *rituximab*). These survive through the proper-noun and dictionary rules.
 - **A lowercase medical word outside both graph and dictionary.** It can still be damaged (*glycemic → glycerin*).
 
-**Can bad graph data cause bad corrections?** Yes, and this is the result that worries me most. Removing *hydroxyzine* from the graph turns *Hydroxizine* into *Hydralazine*: a blood-pressure drug in place of an antihistamine, at 100 % confidence. That is exactly the medication error the system is supposed to prevent. Two things limited the damage in these tests:
+**Can bad graph data cause bad corrections?** Yes. Removing the Spanish label *reflujo* makes the checker change a correct word to *reflejo* (0.75), and a false `Cerebyx TREATS arthritis` edge pulls *Celebex* towards the wrong drug.
+
+The most worrying case came from an earlier version. With *hydroxyzine* removed from the graph, *Hydroxizine* became *Hydralazine* with a posterior of 1.00: a blood-pressure drug in place of an antihistamine. The sentence-start rule in Section 3.5 now keeps the typo instead. That is a safer failure, but the rule doesn't cover every case. A misspelled drug that sits close to another drug's label can still be pulled towards it.
+
+Two things limited the damage in these tests:
 
 - a graph candidate must be close in spelling, so *Lamisil* never became a candidate for *Lamictel*;
 - redundant paths keep the right answer reachable when one edge disappears (*Celebrex* through *joint pain*).
@@ -427,14 +438,14 @@ But a high posterior says nothing about whether the fact behind it is true.
 **B12, *a fracture of the **ileum** near the hip* (should be *ilium*).** The ranking mechanism loses.
 
 - The sentence links to `pelvic_fracture` and `chest_xray`, and *ilium* gets the full graph bonus (`pelvic_fracture -AFFECTS-> ilium`).
-- It still loses, 0.11 to 0.89, because three things work against it:
+- It still loses, 0.04 to 0.96, because three things work against it:
   - the general real-word edit cost (0.7 + 0.5, times β = 3);
   - the bonus for keeping the typed word;
   - the language model, which prefers the more common *ileum* by 4 nats.
 
 Graph-derived look-alike pairs are treated like any edit-distance alternative instead of a trusted confusion set. That is a design choice, and it turned out wrong here.
 
-**B15, *an enlarged **prostrate*** (should be *prostate*).** This is ranking plus entity recognition. *prostate* completes the graph label *enlarged prostate*, which is related to *urinary retention*, but it still scores 0.32 against 0.68. *prostrate* is an ordinary English word and not a graph entity, so mix-up check (d) never runs, and the general real-word path charges for the edit.
+**B15, *an enlarged **prostrate*** (should be *prostate*).** This is ranking plus entity recognition. *prostate* completes the graph label *enlarged prostate*, which is related to *urinary retention*, but it still scores 0.10 against 0.90. *prostrate* is an ordinary English word and not a graph entity, so mix-up check (d) never runs, and the general real-word path charges for the edit.
 
 **B26, *Prescribed amoxicilina for **neumonia*** (expected *neumonía*).** This is contextual ambiguity combined with language identification. *pneumonia* and *neumonía* are labels of the same entity and get the same graph bonus. The English words around it and the English language model pick *pneumonia*. The graph knows the two forms mean the same thing, but not which language the writer wanted. You could fairly argue that *pneumonia* is an acceptable answer, which suggests scoring at the entity level as well as the string level.
 
@@ -442,7 +453,7 @@ Graph-derived look-alike pairs are treated like any edit-distance alternative in
 
 **B31, *glycemic control* → *glycerin*.** A coverage gap again, for a different kind of word. *glycemic* is a normal medical adjective, not a named entity, and it is in neither the dictionary nor the graph. The Brown/Reuters model strongly prefers *glycerin*. A full medical vocabulary such as UMLS (Bodenreider, 2004) would cover it.
 
-**B14, *one **does** of insulin* (should be *dose*).** Contextual ambiguity. *dose/does* is a confusion set, but the language model is nearly split (0.44 vs 0.56), and the graph has no concept of *dose*, so it can't tip the balance.
+**B14, *one **does** of insulin* (should be *dose*).** Contextual ambiguity. *dose/does* is a confusion set, but the language model is nearly split (0.44 vs 0.55), and the graph has no concept of *dose*, so it can't tip the balance.
 
 ## 3.10 How the test sets were used
 
@@ -456,7 +467,29 @@ I want to be upfront about this, because it affects how much weight the Task B n
 2. accent-insensitive linking no longer protects an unaccented misspelling such as *hipertension*;
 3. a capitalised unknown word close to a graph label is checked rather than kept as a name (*Celexia*).
 
-None of these rules mentions a specific sentence, and κ and ν were tuned on the development set afterwards. The graph's contents were never changed after evaluation. Still, these rules were prompted by test sentences, so the Strategy 2 test numbers are probably somewhat optimistic. A fresh test set written after the design was frozen would give a fairer estimate.
+None of these rules mentions a specific sentence, and κ and ν were tuned on the development set afterwards. The graph's contents were never changed after evaluation. Still, these rules were prompted by test sentences, so the Strategy 2 test numbers are probably somewhat optimistic. Section 3.11 reports a second test set that had no part in those changes.
+
+## 3.11 A second test set, and a correction to the entity metric
+
+**The metric.** An interim version of this evaluation reported named-entity preservation of 0.833 for Strategy 1 and 0.667 for Strategy 2, which looked as if the graph was damaging entities. It wasn't. The entity labels included misspelled mentions such as *pnuemonia* and *Celebex*, so each correct fix counted as a lost entity. Of the 16 changes counted against Strategy 2, 15 were correct fixes. The other was *neumonia → pneumonia* (B26), a wrong fix to a word that was already misspelled. Preservation now covers correctly written entities only, and misspelled ones are scored as entity correction.
+
+**A real weakness.** With the metric fixed, one true violation was left on the development set: *Eliquis → Liquid*. That led to the sentence-start rule in Section 3.5. It removed the only false correction on the development set and changed no output on either test set. The rule is not complete: a drug name within one edit of an ordinary word (*Lyrica*, *lyrics*) is still at risk at the start of a sentence if the graph doesn't list it.
+
+**The second test set.** `data/independent_task_b.json` has 25 new sentences with 12 errors. It was not used for tuning or for choosing any rule.
+
+| System | Correction acc. | FCR | NE preservation | Protected terms | Detection P / R / F1 | Sentence acc. |
+|---|---|---|---|---|---|---|
+| Task A checker, unchanged | 0.417 (5/12) | 0.082 | 1.000 (15/15) | 0.793 (23/29) | 0.184 / 0.583 / 0.280 | 0.520 |
+| Strategy 1 | 0.500 (6/12) | 0.005 | 1.000 (15/15) | 1.000 (29/29) | 0.350 / 0.583 / 0.438 | 0.760 |
+| Strategy 2 | 0.500 (6/12) | 0.005 | 1.000 (15/15) | 1.000 (29/29) | 0.438 / 0.583 / 0.500 | 0.760 |
+
+Strategy 2 corrects no more errors than Strategy 1 here. Its only gain is fewer false alarms (9 instead of 13).
+
+The main reason is coverage. The expected word is in the graph for only 3 of the 12 errors (*ilium*, *diabetes*, *infección*), against 19 of 22 in the first set. Strategy 1 already fixes two of those three, and the third, *ileum → ilium*, is the known failure B12. Words such as *levothyroxine*, *lumbar* and *mucous* are in neither strategy's reach.
+
+So the two sets answer different questions. The first shows what the graph does when it covers the text. The second shows that it adds almost nothing when it doesn't. With 12 errors, one sentence moves correction accuracy by 8 points, so small differences mean little.
+
+To reproduce it, run `python evaluate_task_b.py --dataset independent_task_b.json --tag task_b_independent` from `evaluation/`.
 
 # 4. Proposed architecture
 
@@ -492,9 +525,9 @@ The assignment's questions, answered against the experiments:
 - treat several independent paths as more trustworthy than one;
 - log every time a user rejects a graph-driven correction, and send repeated rejections to whoever maintains the graph.
 
-One missing entity was enough to produce *Hydroxizine → Hydralazine* at full confidence.
+In an earlier version, one missing entity was enough to produce *Hydroxizine → Hydralazine* at full confidence (Section 3.8).
 
-**Avoiding unnecessary corrections.** Protect linked mentions in every language, keep domain and user dictionaries, use bilingual dictionaries with per-token language detection, and penalise switching language. Entity preservation went from 0.820 (Task A as-is) to 0.934 (Strategy 1) to 0.984 (Strategy 2).
+**Avoiding unnecessary corrections.** Protect linked mentions in every language, keep domain and user dictionaries, use bilingual dictionaries with per-token language detection, and penalise switching language. Protected-term preservation went from 0.820 (Task A as-is) to 0.934 (Strategy 1) to 0.984 (Strategy 2), and Strategy 2 left all 29 correctly written entities alone.
 
 **When to keep the word or ask.**
 
@@ -584,7 +617,7 @@ For a small, safety-sensitive, bilingual checker, I think the evidence points to
 
 **Meaning.** Typed relations (TREATS, AFFECTS, PART_OF) pick between look-alike drugs and anatomy terms by what they mean rather than how they are spelled.
 
-**Multilingual support.** Labels in both languages share one entity and one set of relations. Spanish and mixed text work without any Spanish-specific rules (NE preservation 0.984).
+**Multilingual support.** Labels in both languages share one entity and one set of relations. Spanish and mixed text work without any Spanish-specific rules (protected-term preservation 0.984).
 
 **Coverage.** This is the weak spot. A missing relation does little harm; a missing entity can do a lot. That is why the architecture adds provenance, an "ask before changing an entity" rule and a feedback loop.
 
@@ -606,7 +639,7 @@ For a small, safety-sensitive, bilingual checker, I think the evidence points to
 
 For Task A, a carefully built noisy-channel ranker beats the dictionary + edit-distance baseline on every detection metric. It combines a weighted error model, phonetic candidates, a Kneser-Ney context model, protection rules and the option to keep a word when unsure. Correction accuracy rises by 17 points and false corrections drop by about two thirds.
 
-Task B shows what lexical and context models are missing for domain text: knowledge of the entities themselves. A small bilingual healthcare graph lifts correction accuracy from 0.18 to 0.77, and every decision can be traced to a relation. The perturbation experiment is the caveat I'd stress. When the graph is missing an entity or contains a wrong fact, the checker can be confidently and dangerously wrong. The architecture I propose answers that with agreement between signals, provenance for every fact, and a rule that entity-changing corrections always go to the user. The Task B numbers should also be read with Section 3.10 in mind.
+Task B shows what lexical and context models are missing for domain text: knowledge of the entities themselves. A small bilingual healthcare graph lifts correction accuracy from 0.18 to 0.77, and every decision can be traced to a relation. The perturbation experiment is the caveat I'd stress. When the graph is missing an entity or contains a wrong fact, the checker can be confidently wrong. The architecture I propose answers that with agreement between signals, provenance for every fact, and a rule that entity-changing corrections always go to the user. The Task B numbers should also be read with Section 3.10 in mind.
 
 # References
 
@@ -636,11 +669,11 @@ Task B shows what lexical and context models are missing for domain text: knowle
 |---|---|
 | source code and frontend | `app.py`, `speller/`, `kg/`, `templates/`, `static/` |
 | dependencies and lab instructions | `requirements.txt`, `setup_resources.py`, `README.md`, `run_all.sh` |
-| labelled datasets | `data/eval_task_a.{json,csv}`, `data/dev_task_a.*`, `data/eval_task_b.{json,csv}`, `data/dev_task_b.json` |
+| labelled datasets | `data/eval_task_a.{json,csv}`, `data/dev_task_a.*`, `data/eval_task_b.{json,csv}`, `data/dev_task_b.json`, `data/independent_task_b.{json,csv}` |
 | baseline vs intelligent checker | `results/task_a_summary.json`, `task_a_per_sentence.csv`, `task_a_details.json`, `task_a_metrics.png` |
 | knowledge graph | `data/kg/healthcare_kg.{json,graphml,png}`, `kg/build_kg.py`, `report/figures/kg_*.png` |
 | graph-assisted correction code | `kg/kg_checker.py`, `kg/knowledge_graph.py` |
-| Strategy 1 vs Strategy 2 | `results/task_b_summary.json`, `task_b_details.json`, `task_b_per_sentence.csv`, `task_b_metrics.png` |
+| Strategy 1 vs Strategy 2 | `results/task_b_summary.json`, `task_b_details.json`, `task_b_per_sentence.csv`, `task_b_metrics.png`; holdout: `results/task_b_independent_*` |
 | perturbation results | `results/task_b_perturbation.{json,md}` |
 | tuning logs | `results/tuning_task_a.json`, `results/tuning_task_b.json` |
 | screenshots | `screenshots/01–08_*.png` |

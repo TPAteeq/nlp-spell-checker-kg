@@ -1,9 +1,8 @@
 """Builds the labelled Task B dataset (healthcare, English + Spanish).
 
 Each entry: (category, language, original, expected, preserve, kg_coverage)
-* preserve     : correctly spelled named entities / domain terms / foreign
-                 words that must stay unchanged (used for the named-entity
-                 preservation rate)
+* preserve     : protected domain / multilingual terms that should remain unchanged
+* named_entities: manually reviewed clinical entity mentions used only for NE preservation
 * kg_coverage  : "in_kg" if the entities involved are in the knowledge graph,
                  "not_in_kg" otherwise
 
@@ -18,6 +17,31 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from speller.tokenizer import tokenize  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+
+# Manually reviewed clinical named-entity mentions for the 35 evaluation records.
+# This is intentionally narrower than `preserve`, which also includes ordinary
+# domain vocabulary and foreign-language words. Matching is case-insensitive.
+NAMED_ENTITIES = {
+    "B01": ["pnuemonia", "x-ray"], "B02": ["hypertenshun"],
+    "B03": ["amoxicilin"], "B04": ["Asthma"], "B05": ["diabetis", "HbA1c"],
+    "B06": ["Celebex", "arthritis"], "B07": ["Celexia"], "B08": ["Lamictel"],
+    "B09": ["Lamisill"], "B10": ["Hydroxizine"], "B11": ["Hydralazene"],
+    "B12": ["x-ray", "ileum"], "B13": ["Crohn's", "ilium"],
+    "B14": ["insulin"], "B15": ["prostrate"], "B16": ["HTN", "lisinopril"],
+    "B17": ["Tylenol", "acetaminophen", "paracetamol"],
+    "B18": ["MI", "AFib", "warfarin"], "B19": ["Acetaminophin"],
+    "B20": ["Ventolinn", "asthma"], "B21": [], "B22": [],
+    "B23": ["hipertension", "lisinoprel"], "B24": ["diabetes", "metformina"],
+    "B25": ["ibuprofeno"], "B26": ["amoxicilina", "neumonia"],
+    "B27": ["Metformin", "diabetes"], "B28": ["Atorvastatin"],
+    "B29": ["omeprazol"], "B30": ["Cetirizine"], "B31": ["Jardiance"],
+    "B32": ["Ozempic"], "B33": ["Keytrudda"], "B34": ["Dapagliflozin"],
+    "B35": ["rituximab"],
+    "BD01": ["metfromin"], "BD02": ["Zyrtek"], "BD03": ["Xanex"],
+    "BD04": ["Lipitorr"], "BD05": ["Ibuprofin"], "BD06": ["ilium", "Crohn's"],
+    "BD07": ["pian"], "BD08": ["Warfarin"], "BD09": ["ibuprofeno"],
+    "BD10": [], "BD11": [], "BD12": ["Sumatriptan"], "BD13": ["Eliquis"]
+}
 
 DATA = [
     # --- misspelled domain-specific terminology
@@ -135,6 +159,20 @@ DEV = [
 ]
 
 
+def annotation_for_tokens(tokens, words):
+    """Return validated token-position annotations for named entities."""
+    annotations, used = [], set()
+    for word in words:
+        for pos, token in enumerate(tokens):
+            if pos not in used and token.casefold() == word.casefold():
+                annotations.append({"position": pos, "token": token})
+                used.add(pos)
+                break
+        else:
+            raise ValueError(f"named entity {word!r} not found in {tokens}")
+    return annotations
+
+
 def build(entries=None, prefix="B"):
     out = []
     for i, (cat, lang, orig, exp, preserve, cov) in enumerate(entries or DATA, 1):
@@ -149,8 +187,11 @@ def build(entries=None, prefix="B"):
             if w not in to:
                 raise ValueError(f"{prefix}{i}: preserve token {w!r} not in {to}")
             pres.append({"position": to.index(w), "token": w})
-        out.append({"id": f"{prefix}{i:02d}", "category": cat, "language": lang, "kg_coverage": cov,
-                    "original": orig, "expected": exp, "errors": errors, "preserve": pres})
+        record_id = f"{prefix}{i:02d}"
+        ne = annotation_for_tokens(to, NAMED_ENTITIES.get(record_id, []))
+        out.append({"id": record_id, "category": cat, "language": lang, "kg_coverage": cov,
+                    "original": orig, "expected": exp, "errors": errors, "preserve": pres,
+                    "named_entities": ne})
     return out
 
 
@@ -161,13 +202,15 @@ if __name__ == "__main__":
     with open(os.path.join(HERE, "eval_task_b.csv"), "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
         w.writerow(["id", "category", "language", "kg_coverage", "original", "expected",
-                    "errors", "preserve"])
+                    "errors", "preserve", "named_entities"])
         for r in recs:
             w.writerow([r["id"], r["category"], r["language"], r["kg_coverage"], r["original"],
                         r["expected"], "; ".join(f"{e['original']}->{e['expected']}" for e in r["errors"]),
-                        "; ".join(p["token"] for p in r["preserve"])])
+                        "; ".join(p["token"] for p in r["preserve"]),
+                        "; ".join(p["token"] for p in r["named_entities"])])
     print(f"wrote eval_task_b: {len(recs)} sentences, {sum(len(r['errors']) for r in recs)} errors, "
-          f"{sum(len(r['preserve']) for r in recs)} entity tokens to preserve")
+          f"{sum(len(r['preserve']) for r in recs)} protected terms, "
+          f"{sum(len(r['named_entities']) for r in recs)} named entities")
     dev = build(DEV, "BD")
     with open(os.path.join(HERE, "dev_task_b.json"), "w", encoding="utf-8") as fh:
         json.dump(dev, fh, indent=2, ensure_ascii=False)

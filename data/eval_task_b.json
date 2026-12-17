@@ -18,6 +18,16 @@
         "position": 9,
         "token": "x-ray"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 5,
+        "token": "pnuemonia"
+      },
+      {
+        "position": 9,
+        "token": "x-ray"
+      }
     ]
   },
   {
@@ -38,6 +48,12 @@
       {
         "position": 9,
         "token": "cholesterol"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 6,
+        "token": "hypertenshun"
       }
     ]
   },
@@ -60,6 +76,12 @@
         "position": 7,
         "token": "infection"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 3,
+        "token": "amoxicilin"
+      }
     ]
   },
   {
@@ -81,6 +103,12 @@
         "position": 0,
         "token": "Asthma"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 0,
+        "token": "Asthma"
+      }
     ]
   },
   {
@@ -98,6 +126,16 @@
       }
     ],
     "preserve": [
+      {
+        "position": 6,
+        "token": "HbA1c"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 1,
+        "token": "diabetis"
+      },
       {
         "position": 6,
         "token": "HbA1c"
@@ -127,6 +165,16 @@
         "position": 6,
         "token": "arthritis"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 0,
+        "token": "Celebex"
+      },
+      {
+        "position": 6,
+        "token": "arthritis"
+      }
     ]
   },
   {
@@ -148,6 +196,12 @@
         "position": 4,
         "token": "depression"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 2,
+        "token": "Celexia"
+      }
     ]
   },
   {
@@ -168,6 +222,12 @@
       {
         "position": 6,
         "token": "seizures"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 0,
+        "token": "Lamictel"
       }
     ]
   },
@@ -194,6 +254,12 @@
         "position": 7,
         "token": "infection"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 0,
+        "token": "Lamisill"
+      }
     ]
   },
   {
@@ -214,6 +280,12 @@
       {
         "position": 4,
         "token": "itching"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 0,
+        "token": "Hydroxizine"
       }
     ]
   },
@@ -240,6 +312,12 @@
         "position": 7,
         "token": "pressure"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 0,
+        "token": "Hydralazene"
+      }
     ]
   },
   {
@@ -264,6 +342,16 @@
       {
         "position": 4,
         "token": "fracture"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 1,
+        "token": "x-ray"
+      },
+      {
+        "position": 7,
+        "token": "ileum"
       }
     ]
   },
@@ -290,6 +378,16 @@
         "position": 10,
         "token": "intestine"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 0,
+        "token": "Crohn's"
+      },
+      {
+        "position": 7,
+        "token": "ilium"
+      }
     ]
   },
   {
@@ -307,6 +405,12 @@
       }
     ],
     "preserve": [
+      {
+        "position": 4,
+        "token": "insulin"
+      }
+    ],
+    "named_entities": [
       {
         "position": 4,
         "token": "insulin"
@@ -336,6 +440,12 @@
         "position": 6,
         "token": "retention"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 2,
+        "token": "prostrate"
+      }
     ]
   },
   {
@@ -355,6 +465,16 @@
         "position": 6,
         "token": "lisinopril"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 2,
+        "token": "HTN"
+      },
+      {
+        "position": 6,
+        "token": "lisinopril"
+      }
     ]
   },
   {
@@ -366,6 +486,20 @@
     "expected": "Tylenol contains acetaminophen, also called paracetamol.",
     "errors": [],
     "preserve": [
+      {
+        "position": 0,
+        "token": "Tylenol"
+      },
+      {
+        "position": 2,
+        "token": "acetaminophen"
+      },
+      {
+        "position": 6,
+        "token": "paracetamol"
+      }
+    ],
+    "named_entities": [
       {
         "position": 0,
         "token": "Tylenol"
@@ -401,6 +535,20 @@
         "position": 8,
         "token": "warfarin"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 2,
+        "token": "MI"
+      },
+      {
+        "position": 4,
+        "token": "AFib"
+      },
+      {
+        "position": 8,
+        "token": "warfarin"
+      }
     ]
   },
   {
@@ -422,6 +570,12 @@
         "position": 5,
         "token": "fever"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 0,
+        "token": "Acetaminophin"
+      }
     ]
   },
   {
@@ -439,6 +593,16 @@
       }
     ],
     "preserve": [
+      {
+        "position": 6,
+        "token": "asthma"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 0,
+        "token": "Ventolinn"
+      },
       {
         "position": 6,
         "token": "asthma"
@@ -470,7 +634,8 @@
         "position": 7,
         "token": "cabeza"
       }
-    ]
+    ],
+    "named_entities": []
   },
   {
     "id": "B22",
@@ -495,7 +660,8 @@
         "position": 6,
         "token": "Monday"
       }
-    ]
+    ],
+    "named_entities": []
   },
   {
     "id": "B23",
@@ -521,6 +687,16 @@
         "position": 1,
         "token": "paciente"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 3,
+        "token": "hipertension"
+      },
+      {
+        "position": 6,
+        "token": "lisinoprel"
+      }
     ]
   },
   {
@@ -532,6 +708,16 @@
     "expected": "La paciente con diabetes toma metformina dos veces al día.",
     "errors": [],
     "preserve": [
+      {
+        "position": 3,
+        "token": "diabetes"
+      },
+      {
+        "position": 5,
+        "token": "metformina"
+      }
+    ],
+    "named_entities": [
       {
         "position": 3,
         "token": "diabetes"
@@ -563,6 +749,12 @@
         "position": 6,
         "token": "articular"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 2,
+        "token": "ibuprofeno"
+      }
     ]
   },
   {
@@ -588,6 +780,16 @@
         "position": 5,
         "token": "fiebre"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 1,
+        "token": "amoxicilina"
+      },
+      {
+        "position": 3,
+        "token": "neumonia"
+      }
     ]
   },
   {
@@ -599,6 +801,16 @@
     "expected": "Metformin is the first-line treatment for type 2 diabetes.",
     "errors": [],
     "preserve": [
+      {
+        "position": 0,
+        "token": "Metformin"
+      },
+      {
+        "position": 8,
+        "token": "diabetes"
+      }
+    ],
+    "named_entities": [
       {
         "position": 0,
         "token": "Metformin"
@@ -626,6 +838,12 @@
         "position": 2,
         "token": "cholesterol"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 0,
+        "token": "Atorvastatin"
+      }
     ]
   },
   {
@@ -649,6 +867,12 @@
         "position": 7,
         "token": "reflujo"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 1,
+        "token": "omeprazol"
+      }
     ]
   },
   {
@@ -667,6 +891,12 @@
       {
         "position": 3,
         "token": "antihistamine"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 0,
+        "token": "Cetirizine"
       }
     ]
   },
@@ -687,6 +917,12 @@
         "position": 7,
         "token": "glycemic"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 5,
+        "token": "Jardiance"
+      }
     ]
   },
   {
@@ -698,6 +934,12 @@
     "expected": "Ozempic injections were started last month.",
     "errors": [],
     "preserve": [
+      {
+        "position": 0,
+        "token": "Ozempic"
+      }
+    ],
+    "named_entities": [
       {
         "position": 0,
         "token": "Ozempic"
@@ -727,6 +969,12 @@
         "position": 6,
         "token": "cancer"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 3,
+        "token": "Keytrudda"
+      }
     ]
   },
   {
@@ -742,6 +990,12 @@
         "position": 0,
         "token": "Dapagliflozin"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 0,
+        "token": "Dapagliflozin"
+      }
     ]
   },
   {
@@ -753,6 +1007,12 @@
     "expected": "The patient received rituximab infusions every week.",
     "errors": [],
     "preserve": [
+      {
+        "position": 3,
+        "token": "rituximab"
+      }
+    ],
+    "named_entities": [
       {
         "position": 3,
         "token": "rituximab"

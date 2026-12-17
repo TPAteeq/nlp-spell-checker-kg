@@ -1,0 +1,257 @@
+{
+  "taskA_as_is": {
+    "overall": {
+      "detection_precision": 0.18421052631578946,
+      "detection_recall": 0.5833333333333334,
+      "detection_f1": 0.27999999999999997,
+      "correction_accuracy": 0.4166666666666667,
+      "false_correction_rate": 0.08152173913043478,
+      "sentence_accuracy": 0.52,
+      "tp": 7,
+      "fp": 31,
+      "fn": 5,
+      "gold_errors": 12,
+      "corrected": 5,
+      "correct_tokens": 184,
+      "false_changes": 15,
+      "sentences": 25,
+      "ne_preservation_rate": 1.0,
+      "ne_kept": 15,
+      "ne_total": 15,
+      "entity_correction_accuracy": 1.0,
+      "entity_errors_fixed": 0,
+      "entity_errors_total": 0,
+      "protected_term_preservation_rate": 0.7931034482758621,
+      "protected_terms_kept": 23,
+      "protected_terms_total": 29
+    },
+    "by_category": {
+      "alias": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 1.0,
+        "gold_errors": 0,
+        "corrected": 0
+      },
+      "code_mixed": {
+        "correction_accuracy": 0.5,
+        "false_correction_rate": 0.34615384615384615,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 0.42857142857142855,
+        "gold_errors": 2,
+        "corrected": 1
+      },
+      "context_meaning": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 1.0,
+        "gold_errors": 5,
+        "corrected": 0
+      },
+      "correct": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.23809523809523808,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 0.6,
+        "gold_errors": 0,
+        "corrected": 0
+      },
+      "domain_term": {
+        "correction_accuracy": 1.0,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 1.0,
+        "gold_errors": 3,
+        "corrected": 3
+      },
+      "ne_ambiguous": {
+        "correction_accuracy": 0.5,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 1.0,
+        "gold_errors": 2,
+        "corrected": 1
+      },
+      "not_in_kg": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.038461538461538464,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 1.0,
+        "gold_errors": 0,
+        "corrected": 0
+      }
+    }
+  },
+  "strategy1_lexical_context": {
+    "overall": {
+      "detection_precision": 0.35,
+      "detection_recall": 0.5833333333333334,
+      "detection_f1": 0.4375,
+      "correction_accuracy": 0.5,
+      "false_correction_rate": 0.005434782608695652,
+      "sentence_accuracy": 0.76,
+      "tp": 7,
+      "fp": 13,
+      "fn": 5,
+      "gold_errors": 12,
+      "corrected": 6,
+      "correct_tokens": 184,
+      "false_changes": 1,
+      "sentences": 25,
+      "ne_preservation_rate": 1.0,
+      "ne_kept": 15,
+      "ne_total": 15,
+      "entity_correction_accuracy": 1.0,
+      "entity_errors_fixed": 0,
+      "entity_errors_total": 0,
+      "protected_term_preservation_rate": 1.0,
+      "protected_terms_kept": 29,
+      "protected_terms_total": 29
+    },
+    "by_category": {
+      "alias": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 1.0,
+        "gold_errors": 0,
+        "corrected": 0
+      },
+      "code_mixed": {
+        "correction_accuracy": 1.0,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 1.0,
+        "gold_errors": 2,
+        "corrected": 2
+      },
+      "context_meaning": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 1.0,
+        "gold_errors": 5,
+        "corrected": 0
+      },
+      "correct": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 1.0,
+        "gold_errors": 0,
+        "corrected": 0
+      },
+      "domain_term": {
+        "correction_accuracy": 1.0,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 1.0,
+        "gold_errors": 3,
+        "corrected": 3
+      },
+      "ne_ambiguous": {
+        "correction_accuracy": 0.5,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 1.0,
+        "gold_errors": 2,
+        "corrected": 1
+      },
+      "not_in_kg": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.038461538461538464,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 1.0,
+        "gold_errors": 0,
+        "corrected": 0
+      }
+    }
+  },
+  "strategy2_kg": {
+    "overall": {
+      "detection_precision": 0.4375,
+      "detection_recall": 0.5833333333333334,
+      "detection_f1": 0.5,
+      "correction_accuracy": 0.5,
+      "false_correction_rate": 0.005434782608695652,
+      "sentence_accuracy": 0.76,
+      "tp": 7,
+      "fp": 9,
+      "fn": 5,
+      "gold_errors": 12,
+      "corrected": 6,
+      "correct_tokens": 184,
+      "false_changes": 1,
+      "sentences": 25,
+      "ne_preservation_rate": 1.0,
+      "ne_kept": 15,
+      "ne_total": 15,
+      "entity_correction_accuracy": 1.0,
+      "entity_errors_fixed": 0,
+      "entity_errors_total": 0,
+      "protected_term_preservation_rate": 1.0,
+      "protected_terms_kept": 29,
+      "protected_terms_total": 29
+    },
+    "by_category": {
+      "alias": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 1.0,
+        "gold_errors": 0,
+        "corrected": 0
+      },
+      "code_mixed": {
+        "correction_accuracy": 1.0,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 1.0,
+        "gold_errors": 2,
+        "corrected": 2
+      },
+      "context_meaning": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 1.0,
+        "gold_errors": 5,
+        "corrected": 0
+      },
+      "correct": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 1.0,
+        "gold_errors": 0,
+        "corrected": 0
+      },
+      "domain_term": {
+        "correction_accuracy": 1.0,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 1.0,
+        "gold_errors": 3,
+        "corrected": 3
+      },
+      "ne_ambiguous": {
+        "correction_accuracy": 0.5,
+        "false_correction_rate": 0.0,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 1.0,
+        "gold_errors": 2,
+        "corrected": 1
+      },
+      "not_in_kg": {
+        "correction_accuracy": 0.0,
+        "false_correction_rate": 0.038461538461538464,
+        "ne_preservation_rate": 1.0,
+        "protected_term_preservation_rate": 1.0,
+        "gold_errors": 0,
+        "corrected": 0
+      }
+    }
+  }
+}

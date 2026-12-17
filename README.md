@@ -87,6 +87,7 @@ To run the steps one at a time:
 | Task A evaluation | `python evaluate_task_a.py` | `results/task_a_*` |
 | Tune graph weights (dev set only) | `python evaluate_task_b.py --tune` | `results/tuning_task_b.json` |
 | Task B evaluation | `python evaluate_task_b.py` | `results/task_b_*` |
+| Task B second test set | `python evaluate_task_b.py --dataset independent_task_b.json --tag task_b_independent` | `results/task_b_independent_*` |
 | Perturbation experiment | `python perturbation.py` | `results/task_b_perturbation.{json,md}` |
 | Figures | `python make_figures.py` | `report/figures/*.png` |
 | Screenshots (app must be running) | `python screenshots/take_screenshots.py` | `screenshots/*.png` |
@@ -102,15 +103,15 @@ The tuning scripts report the best parameters but don't edit the code. The defau
 | Baseline | 0.653 | 0.696 | 0.674 | 0.587 | 0.026 |
 | Intelligent checker | 0.913 | 0.913 | 0.913 | 0.761 | 0.009 |
 
-**Task B** (healthcare, English + Spanish, 35 sentences, 22 errors, 61 entity tokens):
+**Task B** (healthcare, English + Spanish, 35 sentences, 22 errors; 29 correctly written entities):
 
-| System | Correction acc. | False-correction rate | Entity preservation | Detection F1 |
+| System | Correction acc. | False-correction rate | Named-entity preservation | Detection F1 |
 |---|---|---|---|---|
-| Task A checker, unchanged | 0.136 | 0.060 | 0.820 | 0.316 |
-| Strategy 1 (lexical + context) | 0.182 | 0.016 | 0.934 | 0.455 |
-| Strategy 2 (+ knowledge graph) | 0.773 | 0.004 | 0.984 | 0.857 |
+| Task A checker, unchanged | 0.136 | 0.060 | 0.931 | 0.316 |
+| Strategy 1 (lexical + context) | 0.182 | 0.016 | 0.931 | 0.455 |
+| Strategy 2 (+ knowledge graph) | 0.773 | 0.004 | 1.000 | 0.857 |
 
-Read the Task B numbers with Section 3.10 of the report in mind. Three rules in Strategy 2 were added after I looked at failures on the test sentences, so those figures are probably a bit optimistic.
+Read the Task B numbers with Section 3.10 of the report in mind. Three rules in Strategy 2 were added after I looked at failures on the test sentences, so those figures are probably a bit optimistic. On a second set of 25 sentences (`data/independent_task_b.json`, report Section 3.11) both strategies correct 6 of 12 errors, because the graph covers only 3 of them.
 
 ## 5. Project layout
 

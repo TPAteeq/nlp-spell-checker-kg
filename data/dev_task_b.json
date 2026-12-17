@@ -18,6 +18,12 @@
         "position": 5,
         "token": "diabetes"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 3,
+        "token": "metfromin"
+      }
     ]
   },
   {
@@ -38,6 +44,12 @@
       {
         "position": 5,
         "token": "allergy"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 0,
+        "token": "Zyrtek"
       }
     ]
   },
@@ -60,6 +72,12 @@
         "position": 5,
         "token": "anxiety"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 0,
+        "token": "Xanex"
+      }
     ]
   },
   {
@@ -80,6 +98,12 @@
       {
         "position": 5,
         "token": "cholesterol"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 0,
+        "token": "Lipitorr"
       }
     ]
   },
@@ -106,6 +130,12 @@
         "position": 4,
         "token": "pain"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 0,
+        "token": "Ibuprofin"
+      }
     ]
   },
   {
@@ -123,6 +153,16 @@
       }
     ],
     "preserve": [
+      {
+        "position": 5,
+        "token": "Crohn's"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 3,
+        "token": "ilium"
+      },
       {
         "position": 5,
         "token": "Crohn's"
@@ -147,6 +187,12 @@
       {
         "position": 7,
         "token": "palpitations"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 5,
+        "token": "pian"
       }
     ]
   },
@@ -173,6 +219,12 @@
         "position": 4,
         "token": "atrial"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 0,
+        "token": "Warfarin"
+      }
     ]
   },
   {
@@ -190,6 +242,12 @@
       }
     ],
     "preserve": [
+      {
+        "position": 3,
+        "token": "ibuprofeno"
+      }
+    ],
+    "named_entities": [
       {
         "position": 3,
         "token": "ibuprofeno"
@@ -213,7 +271,8 @@
         "position": 5,
         "token": "tos"
       }
-    ]
+    ],
+    "named_entities": []
   },
   {
     "id": "BD11",
@@ -236,7 +295,8 @@
         "position": 6,
         "token": "wheezing"
       }
-    ]
+    ],
+    "named_entities": []
   },
   {
     "id": "BD12",
@@ -255,6 +315,12 @@
         "position": 3,
         "token": "migraine"
       }
+    ],
+    "named_entities": [
+      {
+        "position": 0,
+        "token": "Sumatriptan"
+      }
     ]
   },
   {
@@ -266,6 +332,12 @@
     "expected": "Eliquis was continued after the procedure.",
     "errors": [],
     "preserve": [
+      {
+        "position": 0,
+        "token": "Eliquis"
+      }
+    ],
+    "named_entities": [
       {
         "position": 0,
         "token": "Eliquis"
