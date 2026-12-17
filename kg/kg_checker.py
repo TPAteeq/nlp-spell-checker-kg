@@ -191,7 +191,22 @@ class KGSpellChecker(MultilingualSpellChecker):
         reason = super().protection_reason(tok)
         if reason == "unknown proper noun (preserved)" and self._near_kg_label(tok.text):
             return None          # capitalised near-miss of a KG entity: check it
+        if reason is None and self._unknown_initial_name(tok):
+            return "unknown name at sentence start (preserved)"
         return reason
+
+    def _unknown_initial_name(self, tok):
+        """Sentence-initial capitalised unknown word that is probably a name.
+
+        Task A treats such a word as a typo if any dictionary word is within
+        1.5 edits. In clinical text it is often a drug name the graph does not
+        cover ("Eliquis" must not become "Liquid"), so here it is only checked
+        when a dictionary word is within one full edit, or a KG label is near.
+        """
+        w = tok.text
+        if not (tok.sent_initial and w[:1].isupper()) or self.is_valid(w) or self._near_kg_label(w):
+            return False
+        return not any(d <= 1.0 for _, d, _ in self.generate_candidates(w.lower()))
 
     def _near_kg_label(self, word, limit=1.5):
         nw = norm(word)
