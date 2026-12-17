@@ -6,9 +6,12 @@
 Metrics (word tokens):
   Correction accuracy          = gold errors whose output equals the expected word / gold errors
   False correction rate        = correct tokens changed by the system / correct tokens
-  Named-entity preservation    = labelled clinical named entities left unchanged /
-                                 total labelled clinical named entities (`named_entities`)
-Protected-term preservation = labelled domain / multilingual terms left unchanged /
+  Named-entity preservation    = correctly written named entities left unchanged /
+                                 correctly written named entities (`named_entities`
+                                 minus the mentions that are gold errors)
+  Entity correction accuracy   = misspelled / mixed-up named entities restored to the
+                                 expected form / misspelled or mixed-up named entities
+  Protected-term preservation  = labelled domain / multilingual terms left unchanged /
                                  total labelled protected terms (`preserve`)
   Detection P / R / F1         = as in Task A (evaluation/metrics.py)
 """
@@ -25,20 +28,40 @@ from kg.kg_checker import MultilingualSpellChecker, KGSpellChecker
 
 
 def preservation_metric(records, results, field):
-    """Preservation rate for one explicitly annotated token group."""
+    """Preservation rate for one explicitly annotated token group.
+
+    Mentions that are gold errors are skipped: changing "Celebex" to "Celebrex"
+    is the wanted behaviour, not a lost entity. entity_correction() scores those.
+    """
     kept = total = 0
     for rec, res in zip(records, results):
         _, out = system_output(rec, res)
         original = [t.text for t in tokenize(rec["original"])]
+        gold = {e["position"] for e in rec["errors"]}
         for item in rec.get(field, []):
             pos = item["position"]
             if pos < 0 or pos >= len(original) or pos >= len(out):
                 raise ValueError(f"{rec['id']}: invalid {field} token position {pos}")
             if original[pos].casefold() != item["token"].casefold():
                 raise ValueError(f"{rec['id']}: {field} annotation does not match token at {pos}")
+            if pos in gold:
+                continue
             total += 1
             kept += out[pos].casefold() == original[pos].casefold()
     return kept / total if total else 1.0, kept, total
+
+
+def entity_correction(records, results):
+    """Share of misspelled / mixed-up named entities restored to the expected form."""
+    fixed = total = 0
+    for rec, res in zip(records, results):
+        _, out = system_output(rec, res)
+        gold = {e["position"]: e["expected"] for e in rec["errors"]}
+        for item in rec.get("named_entities", []):
+            if item["position"] in gold:
+                total += 1
+                fixed += out[item["position"]].casefold() == gold[item["position"]].casefold()
+    return fixed / total if total else 1.0, fixed, total
 
 
 def ne_preservation(records, results):
@@ -55,7 +78,10 @@ def score(records, results):
     s, per = evaluate(records, results)
     ne_rate, ne_kept, ne_total = ne_preservation(records, results)
     pt_rate, pt_kept, pt_total = protected_term_preservation(records, results)
+    ec_rate, ec_fixed, ec_total = entity_correction(records, results)
     s.update({"ne_preservation_rate": ne_rate, "ne_kept": ne_kept, "ne_total": ne_total,
+              "entity_correction_accuracy": ec_rate,
+              "entity_errors_fixed": ec_fixed, "entity_errors_total": ec_total,
               "protected_term_preservation_rate": pt_rate,
               "protected_terms_kept": pt_kept, "protected_terms_total": pt_total})
     return s, per
@@ -170,7 +196,7 @@ def main(dataset_name="eval_task_b.json", output_tag="task_b"):
             ax.bar_label(bars, fmt="%.2f", fontsize=7)
         ax.set_xticks(x, ["Correction acc.", "False corr. rate", "NE preservation", "Protected terms", "Detection F1"])
         ax.set_ylim(0, 1.12)
-        ax.set_title("Task B (healthcare, EN+ES, 35 sentences)")
+        ax.set_title(f"Task B (healthcare, EN+ES, {len(data)} sentences, {dataset_name})")
         ax.legend(fontsize=8)
         fig.tight_layout()
         fig.savefig(os.path.join(RESULTS, f"{output_tag}_metrics.png"), dpi=150)
