@@ -470,22 +470,10 @@
       ]
     },
     "after": {
-      "output": "Hydralazine helped relieve the itching overnight.",
-      "recommendation": "Hydralazine",
-      "status": "non-word / correct (conf 1.00)",
-      "context_entities": [
-        "itching"
-      ],
-      "candidates": [
-        {
-          "word": "hydralazine",
-          "final_score": 1.0,
-          "lexical_similarity": 0.7818,
-          "context_score": 1.0,
-          "kg_score": 0.0,
-          "kg_evidence": []
-        }
-      ]
+      "output": "Hydroxizine helped relieve the itching overnight.",
+      "recommendation": "Hydroxizine",
+      "status": "protected: unknown name at sentence start (preserved)",
+      "candidates": []
     },
     "correct_before": true,
     "correct_after": false

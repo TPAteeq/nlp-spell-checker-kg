@@ -18,6 +18,9 @@
       "ne_preservation_rate": 1.0,
       "ne_kept": 15,
       "ne_total": 15,
+      "entity_correction_accuracy": 1.0,
+      "entity_errors_fixed": 0,
+      "entity_errors_total": 0,
       "protected_term_preservation_rate": 0.7931034482758621,
       "protected_terms_kept": 23,
       "protected_terms_total": 29
@@ -100,6 +103,9 @@
       "ne_preservation_rate": 1.0,
       "ne_kept": 15,
       "ne_total": 15,
+      "entity_correction_accuracy": 1.0,
+      "entity_errors_fixed": 0,
+      "entity_errors_total": 0,
       "protected_term_preservation_rate": 1.0,
       "protected_terms_kept": 29,
       "protected_terms_total": 29
@@ -182,6 +188,9 @@
       "ne_preservation_rate": 1.0,
       "ne_kept": 15,
       "ne_total": 15,
+      "entity_correction_accuracy": 1.0,
+      "entity_errors_fixed": 0,
+      "entity_errors_total": 0,
       "protected_term_preservation_rate": 1.0,
       "protected_terms_kept": 29,
       "protected_terms_total": 29

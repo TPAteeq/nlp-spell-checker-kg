@@ -3350,8 +3350,8 @@
               "kg_relatedness": 1.0,
               "kg_score": 3.0,
               "kg_evidence": [
-                "ileum -PART_OF-> small_intestine",
-                "crohns -AFFECTS-> ileum"
+                "crohns -AFFECTS-> ileum",
+                "ileum -PART_OF-> small_intestine"
               ],
               "final_score": 0.7169
             },

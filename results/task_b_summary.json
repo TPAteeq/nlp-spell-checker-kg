@@ -15,9 +15,12 @@
       "correct_tokens": 251,
       "false_changes": 15,
       "sentences": 35,
-      "ne_preservation_rate": 0.8541666666666666,
-      "ne_kept": 41,
-      "ne_total": 48,
+      "ne_preservation_rate": 0.9310344827586207,
+      "ne_kept": 27,
+      "ne_total": 29,
+      "entity_correction_accuracy": 0.15789473684210525,
+      "entity_errors_fixed": 3,
+      "entity_errors_total": 19,
       "protected_term_preservation_rate": 0.819672131147541,
       "protected_terms_kept": 50,
       "protected_terms_total": 61
@@ -26,7 +29,7 @@
       "alias": {
         "correction_accuracy": 0.0,
         "false_correction_rate": 0.030303030303030304,
-        "ne_preservation_rate": 0.9090909090909091,
+        "ne_preservation_rate": 0.8888888888888888,
         "protected_term_preservation_rate": 0.9,
         "gold_errors": 2,
         "corrected": 0
@@ -34,7 +37,7 @@
       "code_mixed": {
         "correction_accuracy": 0.0,
         "false_correction_rate": 0.20930232558139536,
-        "ne_preservation_rate": 0.7142857142857143,
+        "ne_preservation_rate": 1.0,
         "protected_term_preservation_rate": 0.5714285714285714,
         "gold_errors": 4,
         "corrected": 0
@@ -42,7 +45,7 @@
       "context_meaning": {
         "correction_accuracy": 0.0,
         "false_correction_rate": 0.030303030303030304,
-        "ne_preservation_rate": 0.8333333333333334,
+        "ne_preservation_rate": 0.6666666666666666,
         "protected_term_preservation_rate": 0.8571428571428571,
         "gold_errors": 4,
         "corrected": 0
@@ -58,7 +61,7 @@
       "domain_term": {
         "correction_accuracy": 0.6,
         "false_correction_rate": 0.0,
-        "ne_preservation_rate": 0.5714285714285714,
+        "ne_preservation_rate": 1.0,
         "protected_term_preservation_rate": 1.0,
         "gold_errors": 5,
         "corrected": 3
@@ -97,9 +100,12 @@
       "correct_tokens": 251,
       "false_changes": 4,
       "sentences": 35,
-      "ne_preservation_rate": 0.8333333333333334,
-      "ne_kept": 40,
-      "ne_total": 48,
+      "ne_preservation_rate": 0.9310344827586207,
+      "ne_kept": 27,
+      "ne_total": 29,
+      "entity_correction_accuracy": 0.21052631578947367,
+      "entity_errors_fixed": 4,
+      "entity_errors_total": 19,
       "protected_term_preservation_rate": 0.9344262295081968,
       "protected_terms_kept": 57,
       "protected_terms_total": 61
@@ -108,7 +114,7 @@
       "alias": {
         "correction_accuracy": 0.0,
         "false_correction_rate": 0.030303030303030304,
-        "ne_preservation_rate": 0.9090909090909091,
+        "ne_preservation_rate": 0.8888888888888888,
         "protected_term_preservation_rate": 0.9,
         "gold_errors": 2,
         "corrected": 0
@@ -116,7 +122,7 @@
       "code_mixed": {
         "correction_accuracy": 0.25,
         "false_correction_rate": 0.0,
-        "ne_preservation_rate": 0.7142857142857143,
+        "ne_preservation_rate": 1.0,
         "protected_term_preservation_rate": 1.0,
         "gold_errors": 4,
         "corrected": 1
@@ -124,7 +130,7 @@
       "context_meaning": {
         "correction_accuracy": 0.0,
         "false_correction_rate": 0.030303030303030304,
-        "ne_preservation_rate": 0.8333333333333334,
+        "ne_preservation_rate": 0.6666666666666666,
         "protected_term_preservation_rate": 0.8571428571428571,
         "gold_errors": 4,
         "corrected": 0
@@ -140,7 +146,7 @@
       "domain_term": {
         "correction_accuracy": 0.6,
         "false_correction_rate": 0.0,
-        "ne_preservation_rate": 0.5714285714285714,
+        "ne_preservation_rate": 1.0,
         "protected_term_preservation_rate": 1.0,
         "gold_errors": 5,
         "corrected": 3
@@ -148,7 +154,7 @@
       "ne_ambiguous": {
         "correction_accuracy": 0.0,
         "false_correction_rate": 0.0,
-        "ne_preservation_rate": 0.8571428571428571,
+        "ne_preservation_rate": 1.0,
         "protected_term_preservation_rate": 1.0,
         "gold_errors": 6,
         "corrected": 0
@@ -179,9 +185,12 @@
       "correct_tokens": 251,
       "false_changes": 1,
       "sentences": 35,
-      "ne_preservation_rate": 0.6666666666666666,
-      "ne_kept": 32,
-      "ne_total": 48,
+      "ne_preservation_rate": 1.0,
+      "ne_kept": 29,
+      "ne_total": 29,
+      "entity_correction_accuracy": 0.7894736842105263,
+      "entity_errors_fixed": 15,
+      "entity_errors_total": 19,
       "protected_term_preservation_rate": 0.9836065573770492,
       "protected_terms_kept": 60,
       "protected_terms_total": 61
@@ -190,7 +199,7 @@
       "alias": {
         "correction_accuracy": 1.0,
         "false_correction_rate": 0.0,
-        "ne_preservation_rate": 0.8181818181818182,
+        "ne_preservation_rate": 1.0,
         "protected_term_preservation_rate": 1.0,
         "gold_errors": 2,
         "corrected": 2
@@ -198,7 +207,7 @@
       "code_mixed": {
         "correction_accuracy": 0.75,
         "false_correction_rate": 0.0,
-        "ne_preservation_rate": 0.5714285714285714,
+        "ne_preservation_rate": 1.0,
         "protected_term_preservation_rate": 1.0,
         "gold_errors": 4,
         "corrected": 3
@@ -206,7 +215,7 @@
       "context_meaning": {
         "correction_accuracy": 0.25,
         "false_correction_rate": 0.0,
-        "ne_preservation_rate": 0.8333333333333334,
+        "ne_preservation_rate": 1.0,
         "protected_term_preservation_rate": 1.0,
         "gold_errors": 4,
         "corrected": 1
@@ -222,7 +231,7 @@
       "domain_term": {
         "correction_accuracy": 1.0,
         "false_correction_rate": 0.0,
-        "ne_preservation_rate": 0.42857142857142855,
+        "ne_preservation_rate": 1.0,
         "protected_term_preservation_rate": 1.0,
         "gold_errors": 5,
         "corrected": 5
@@ -230,7 +239,7 @@
       "ne_ambiguous": {
         "correction_accuracy": 1.0,
         "false_correction_rate": 0.0,
-        "ne_preservation_rate": 0.14285714285714285,
+        "ne_preservation_rate": 1.0,
         "protected_term_preservation_rate": 1.0,
         "gold_errors": 6,
         "corrected": 6

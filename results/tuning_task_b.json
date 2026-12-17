@@ -4,234 +4,234 @@
     {
       "kappa": 0.5,
       "nu": 0.0,
-      "J": -1.5,
+      "J": 6.0,
       "correction_accuracy": 0.6666666666666666,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.5
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 0.5,
       "nu": 0.5,
-      "J": -1.5,
+      "J": 6.0,
       "correction_accuracy": 0.6666666666666666,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.5
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 0.5,
       "nu": 1.0,
-      "J": -1.5,
+      "J": 6.0,
       "correction_accuracy": 0.6666666666666666,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.5
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 0.5,
       "nu": 1.5,
-      "J": -1.5,
+      "J": 6.0,
       "correction_accuracy": 0.6666666666666666,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.5
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 1.0,
       "nu": 0.0,
-      "J": -1.5,
+      "J": 6.0,
       "correction_accuracy": 0.6666666666666666,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.5
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 1.0,
       "nu": 0.5,
-      "J": -1.5,
+      "J": 6.0,
       "correction_accuracy": 0.6666666666666666,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.5
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 1.0,
       "nu": 1.0,
-      "J": -1.5,
+      "J": 6.0,
       "correction_accuracy": 0.6666666666666666,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.5
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 1.0,
       "nu": 1.5,
-      "J": -1.5,
+      "J": 7.0,
       "correction_accuracy": 0.7777777777777778,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.4166666666666667
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 2.0,
       "nu": 0.0,
-      "J": -1.5,
+      "J": 6.0,
       "correction_accuracy": 0.6666666666666666,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.5
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 2.0,
       "nu": 0.5,
-      "J": -1.5,
+      "J": 7.0,
       "correction_accuracy": 0.7777777777777778,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.4166666666666667
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 2.0,
       "nu": 1.0,
-      "J": -0.5,
+      "J": 8.0,
       "correction_accuracy": 0.8888888888888888,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.4166666666666667
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 2.0,
       "nu": 1.5,
-      "J": -0.5,
+      "J": 8.0,
       "correction_accuracy": 0.8888888888888888,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.4166666666666667
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 3.0,
       "nu": 0.0,
-      "J": -0.5,
+      "J": 9.0,
       "correction_accuracy": 1.0,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.3333333333333333
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 3.0,
       "nu": 0.5,
-      "J": -0.5,
+      "J": 9.0,
       "correction_accuracy": 1.0,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.3333333333333333
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 3.0,
       "nu": 1.0,
-      "J": -0.5,
+      "J": 9.0,
       "correction_accuracy": 1.0,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.3333333333333333
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 3.0,
       "nu": 1.5,
-      "J": -0.5,
+      "J": 9.0,
       "correction_accuracy": 1.0,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.3333333333333333
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 4.0,
       "nu": 0.0,
-      "J": -0.5,
+      "J": 9.0,
       "correction_accuracy": 1.0,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.3333333333333333
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 4.0,
       "nu": 0.5,
-      "J": -0.5,
+      "J": 9.0,
       "correction_accuracy": 1.0,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.3333333333333333
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 4.0,
       "nu": 1.0,
-      "J": -0.5,
+      "J": 9.0,
       "correction_accuracy": 1.0,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.3333333333333333
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 4.0,
       "nu": 1.5,
-      "J": -0.5,
+      "J": 9.0,
       "correction_accuracy": 1.0,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.3333333333333333
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 5.0,
       "nu": 0.0,
-      "J": -0.5,
+      "J": 9.0,
       "correction_accuracy": 1.0,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.3333333333333333
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 5.0,
       "nu": 0.5,
-      "J": -0.5,
+      "J": 9.0,
       "correction_accuracy": 1.0,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.3333333333333333
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 5.0,
       "nu": 1.0,
-      "J": -0.5,
+      "J": 9.0,
       "correction_accuracy": 1.0,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.3333333333333333
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 5.0,
       "nu": 1.5,
-      "J": -0.5,
+      "J": 9.0,
       "correction_accuracy": 1.0,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.3333333333333333
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 6.0,
       "nu": 0.0,
-      "J": -0.5,
+      "J": 9.0,
       "correction_accuracy": 1.0,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.3333333333333333
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 6.0,
       "nu": 0.5,
-      "J": -0.5,
+      "J": 9.0,
       "correction_accuracy": 1.0,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.3333333333333333
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 6.0,
       "nu": 1.0,
-      "J": -0.5,
+      "J": 9.0,
       "correction_accuracy": 1.0,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.3333333333333333
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     },
     {
       "kappa": 6.0,
       "nu": 1.5,
-      "J": -0.5,
+      "J": 9.0,
       "correction_accuracy": 1.0,
-      "false_correction_rate": 0.0136986301369863,
-      "ne_preservation_rate": 0.3333333333333333
+      "false_correction_rate": 0.0,
+      "ne_preservation_rate": 1.0
     }
   ],
   "best": {
     "kappa": 3.0,
     "nu": 0.0,
-    "J": -0.5,
+    "J": 9.0,
     "correction_accuracy": 1.0,
-    "false_correction_rate": 0.0136986301369863,
-    "ne_preservation_rate": 0.3333333333333333
+    "false_correction_rate": 0.0,
+    "ne_preservation_rate": 1.0
   }
 }
