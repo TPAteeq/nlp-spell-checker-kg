@@ -1269,13 +1269,13 @@
               "final_score": 4.23
             },
             {
-              "word": "chen",
+              "word": "cheek",
               "distance": 1,
               "frequency_zipf": 3.96,
               "final_score": 3.96
             },
             {
-              "word": "cheek",
+              "word": "chen",
               "distance": 1,
               "frequency_zipf": 3.96,
               "final_score": 3.96
@@ -1287,13 +1287,13 @@
               "final_score": 3.66
             },
             {
-              "word": "che",
+              "word": "chem",
               "distance": 1,
               "frequency_zipf": 3.46,
               "final_score": 3.46
             },
             {
-              "word": "chem",
+              "word": "che",
               "distance": 1,
               "frequency_zipf": 3.46,
               "final_score": 3.46
@@ -2678,7 +2678,7 @@
           "suggestion": "dessert",
           "action": "correct",
           "confidence": 0.7423,
-          "reason": "Valid word, but a confusable alternative is far more probable in this context (real-word error).",
+          "reason": "Valid word, but in this context the alternative scores higher than the typed word (posterior 0.742 vs 0.256): likely real-word error.",
           "context_entities": []
         }
       ],
@@ -2820,7 +2820,7 @@
           "suggestion": "They're",
           "action": "correct",
           "confidence": 0.777,
-          "reason": "Valid word, but a confusable alternative is far more probable in this context (real-word error).",
+          "reason": "Valid word, but in this context the alternative scores higher than the typed word (posterior 0.777 vs 0.159): likely real-word error.",
           "context_entities": []
         }
       ],
@@ -2919,7 +2919,7 @@
           "suggestion": "quite",
           "action": "correct",
           "confidence": 0.814,
-          "reason": "Valid word, but a confusable alternative is far more probable in this context (real-word error).",
+          "reason": "Valid word, but in this context the alternative scores higher than the typed word (posterior 0.814 vs 0.186): likely real-word error.",
           "context_entities": []
         }
       ],
@@ -3189,7 +3189,7 @@
           "suggestion": "its",
           "action": "correct",
           "confidence": 0.7506,
-          "reason": "Valid word, but a confusable alternative is far more probable in this context (real-word error).",
+          "reason": "Valid word, but in this context the alternative scores higher than the typed word (posterior 0.751 vs 0.249): likely real-word error.",
           "context_entities": []
         }
       ],
@@ -3368,7 +3368,7 @@
           "suggestion": "than",
           "action": "correct",
           "confidence": 0.9666,
-          "reason": "Valid word, but a confusable alternative is far more probable in this context (real-word error).",
+          "reason": "Valid word, but in this context the alternative scores higher than the typed word (posterior 0.967 vs 0.032): likely real-word error.",
           "context_entities": []
         }
       ],
@@ -3517,7 +3517,7 @@
           "suggestion": "were",
           "action": "correct",
           "confidence": 0.9893,
-          "reason": "Valid word, but a confusable alternative is far more probable in this context (real-word error).",
+          "reason": "Valid word, but in this context the alternative scores higher than the typed word (posterior 0.989 vs 0.009): likely real-word error.",
           "context_entities": []
         }
       ],
@@ -3919,7 +3919,7 @@
           "suggestion": "excited",
           "action": "correct",
           "confidence": 0.4889,
-          "reason": "Valid word, but a confusable alternative is far more probable in this context (real-word error).",
+          "reason": "Valid word, but in this context the alternative scores higher than the typed word (posterior 0.489 vs 0.488): likely real-word error.",
           "context_entities": []
         }
       ],
@@ -5165,7 +5165,7 @@
           "suggestion": "weather",
           "action": "correct",
           "confidence": 0.8005,
-          "reason": "Valid word, but a confusable alternative is far more probable in this context (real-word error).",
+          "reason": "Valid word, but in this context the alternative scores higher than the typed word (posterior 0.800 vs 0.151): likely real-word error.",
           "context_entities": []
         },
         {
@@ -5335,7 +5335,7 @@
           "suggestion": "said",
           "action": "correct",
           "confidence": 0.8503,
-          "reason": "Valid word, but a confusable alternative is far more probable in this context (real-word error).",
+          "reason": "Valid word, but in this context the alternative scores higher than the typed word (posterior 0.850 vs 0.016): likely real-word error.",
           "context_entities": []
         },
         {
@@ -5556,7 +5556,7 @@
           "suggestion": "There",
           "action": "correct",
           "confidence": 0.9828,
-          "reason": "Valid word, but a confusable alternative is far more probable in this context (real-word error).",
+          "reason": "Valid word, but in this context the alternative scores higher than the typed word (posterior 0.983 vs 0.013): likely real-word error.",
           "context_entities": []
         },
         {
@@ -6546,7 +6546,7 @@
           "suggestion": "letter",
           "action": "correct",
           "confidence": 0.5096,
-          "reason": "Valid word, but a confusable alternative is far more probable in this context (real-word error).",
+          "reason": "Valid word, but in this context the alternative scores higher than the typed word (posterior 0.510 vs 0.033): likely real-word error.",
           "context_entities": []
         }
       ],
@@ -8448,7 +8448,7 @@
           "suggestion": "Their",
           "action": "correct",
           "confidence": 0.7766,
-          "reason": "Valid word, but a confusable alternative is far more probable in this context (real-word error).",
+          "reason": "Valid word, but in this context the alternative scores higher than the typed word (posterior 0.777 vs 0.165): likely real-word error.",
           "context_entities": []
         }
       ],
@@ -8651,7 +8651,7 @@
           "suggestion": "then",
           "action": "correct",
           "confidence": 0.7875,
-          "reason": "Valid word, but a confusable alternative is far more probable in this context (real-word error).",
+          "reason": "Valid word, but in this context the alternative scores higher than the typed word (posterior 0.788 vs 0.205): likely real-word error.",
           "context_entities": []
         }
       ],

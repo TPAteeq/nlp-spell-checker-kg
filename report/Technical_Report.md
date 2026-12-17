@@ -14,7 +14,7 @@ On a held-out set of 48 sentences, I compared it with a plain dictionary + edit-
 
 For Task B I extended the checker to healthcare text in English and Spanish. I built a small knowledge graph in NetworkX: 85 entities, 106 relations of 6 types, Spanish and English labels on every entity, and 46 brand-name and abbreviation aliases. The checker uses it to protect entity mentions, to propose entity names as candidates, and to prefer candidates that are related to other entities in the sentence. It also uses it to notice when a valid entity looks like a mix-up with a similar one.
 
-On 35 domain sentences, adding the graph raises correction accuracy from 0.182 to 0.773 and named-entity preservation from 0.934 to 0.984. A perturbation experiment shows the other side: when the graph is missing an entity or contains a wrong fact, the checker can make confident and dangerous mistakes.
+On 35 domain sentences, adding the graph raises correction accuracy from 0.182 to 0.773 and protected-term preservation from 0.934 to 0.984. A perturbation experiment shows the other side: when the graph is missing an entity or contains a wrong fact, the checker can make confident and dangerous mistakes.
 
 Every number here comes from the scripts in `evaluation/` (`bash run_all.sh` reruns everything) and is stored in `results/`. Section 3.10 explains how the test sets were used during development, which matters for how far the Task B numbers can be trusted.
 
@@ -299,7 +299,7 @@ Run unchanged on this data, the Task A checker gets a correction accuracy of 0.1
 
 **It has no sense of meaning.** Nothing tells it that *ileum* is odd in a sentence about a pelvic fracture.
 
-Strategy 1 is the same mechanism with a Spanish dictionary, token-level language identification and a Spanish Kneser-Ney model trained on CESS-ESP. It fixes most of the Spanish damage (NE preservation 0.934). It still can't handle the entities: correction accuracy is only 0.182. *Celebex* becomes *Celebre*, *reflujo* becomes *reflejo*, *amoxicilin* is left as is, and *wheezng* becomes *wheeling*.
+Strategy 1 is the same mechanism with a Spanish dictionary, token-level language identification and a Spanish Kneser-Ney model trained on CESS-ESP. It fixes most of the Spanish damage (Protected-term preservation 0.934). It still can't handle the entities: correction accuracy is only 0.182. *Celebex* becomes *Celebre*, *reflujo* becomes *reflejo*, *amoxicilin* is left as is, and *wheezng* becomes *wheeling*.
 
 ## 3.4 The knowledge graph
 
@@ -341,15 +341,15 @@ Here rel is 1 when the candidate's entity is directly related to an entity in th
 
 ## 3.6 Results: Strategy 1 vs Strategy 2
 
-Both strategies ran on the same 35 sentences (`results/task_b_summary.json`, `task_b_details.json`, `task_b_per_sentence.csv`). Correction accuracy and FCR are defined as in Task A. **Named-entity preservation** is the share of the 61 labelled entity, domain or Spanish tokens that came through unchanged.
+Both strategies ran on the same 35 sentences (`results/task_b_summary.json`, `task_b_details.json`, `task_b_per_sentence.csv`). Correction accuracy and FCR are defined as in Task A. **Protected-term preservation (original metric)** is the share of the 61 labelled domain, entity or Spanish tokens that came through unchanged. This is broader than named-entity preservation and is now reported separately.
 
-| System | Correction acc. | FCR | NE preservation | Detection P / R / F1 | Sentence acc. |
+| System | Correction acc. | FCR | Protected-term preservation | Detection P / R / F1 | Sentence acc. |
 |---|---|---|---|---|---|
 | Task A checker, unchanged | 0.136 (3/22) | 0.060 | 0.820 | 0.257 / 0.409 / 0.316 | 0.314 |
 | Strategy 1 (lexical + context, EN+ES) | 0.182 (4/22) | 0.016 | 0.934 | 0.455 / 0.455 / 0.455 | 0.400 |
 | Strategy 2 (+ knowledge graph) | 0.773 (17/22) | 0.004 | 0.984 | 0.900 / 0.818 / 0.857 | 0.829 |
 
-| Category | Correction acc. S1 → S2 | NE preservation S1 → S2 |
+| Category | Correction acc. S1 → S2 | Protected-term preservation S1 → S2 |
 |---|---|---|
 | domain terms | 0.60 → 1.00 | 1.00 → 1.00 |
 | names with several candidates | 0.00 → 1.00 | 1.00 → 1.00 |
@@ -406,7 +406,7 @@ Two separate things are going on. The graph supplies candidates the dictionary d
 
 **Can the graph separate candidates that are lexically similar?** Yes, as long as the sentence mentions something the graph knows. For *Celebex*, the candidates *celebre* and *celebra* have lexical similarity 0.79, *celebrex* 0.88 and *cerebyx* 0.71. Only *celebrex* has a path to *arthritis*, and it ends at 0.998. Planting a false `Cerebyx TREATS arthritis` edge moves *Cerebyx* up from 0.000 to 0.048. That's the same mechanism working in the wrong direction. When no entity in the sentence is linked, every candidate gets rel = 0 and the ranking falls back to Strategy 1.
 
-**Does it help keep valid Spanish and domain terms?** Yes. NE preservation goes from 0.934 to 0.984 and the false-correction rate from 0.016 to 0.004. Spanish labels protect *reflujo*, *acidez* and *dolor articular*. Aliases protect *HTN*, *AFib* and *Tylenol*. Taking the *reflujo* label out brings the false correction straight back.
+**Does it help keep valid Spanish and domain terms?** Yes. Protected-term preservation goes from 0.934 to 0.984 and the false-correction rate from 0.016 to 0.004. Spanish labels protect *reflujo*, *acidez* and *dolor articular*. Aliases protect *HTN*, *AFib* and *Tylenol*. Taking the *reflujo* label out brings the false correction straight back.
 
 **What happens when entities or relations are missing?** It depends on what is missing:
 
@@ -494,7 +494,7 @@ The assignment's questions, answered against the experiments:
 
 One missing entity was enough to produce *Hydroxizine → Hydralazine* at full confidence.
 
-**Avoiding unnecessary corrections.** Protect linked mentions in every language, keep domain and user dictionaries, use bilingual dictionaries with per-token language detection, and penalise switching language. Entity preservation went from 0.820 (Task A as-is) to 0.934 (Strategy 1) to 0.984 (Strategy 2).
+**Avoiding unnecessary corrections.** Protect linked mentions in every language, keep domain and user dictionaries, use bilingual dictionaries with per-token language detection, and penalise switching language. Protected-term preservation went from 0.820 (Task A as-is) to 0.934 (Strategy 1) to 0.984 (Strategy 2).
 
 **When to keep the word or ask.**
 
@@ -584,7 +584,7 @@ For a small, safety-sensitive, bilingual checker, I think the evidence points to
 
 **Meaning.** Typed relations (TREATS, AFFECTS, PART_OF) pick between look-alike drugs and anatomy terms by what they mean rather than how they are spelled.
 
-**Multilingual support.** Labels in both languages share one entity and one set of relations. Spanish and mixed text work without any Spanish-specific rules (NE preservation 0.984).
+**Multilingual support.** Labels in both languages share one entity and one set of relations. Spanish and mixed text work without any Spanish-specific rules (Protected-term preservation 0.984).
 
 **Coverage.** This is the weak spot. A missing relation does little harm; a missing entity can do a lot. That is why the architecture adds provenance, an "ask before changing an entity" rule and a feedback loop.
 
@@ -644,3 +644,33 @@ Task B shows what lexical and context models are missing for domain text: knowle
 | perturbation results | `results/task_b_perturbation.{json,md}` |
 | tuning logs | `results/tuning_task_a.json`, `results/tuning_task_b.json` |
 | screenshots | `screenshots/01–08_*.png` |
+
+
+## 3.11 Corrected preservation metrics and independent Task B evaluation
+
+The earlier Task B preservation calculation used the `preserve` annotations. Those annotations include clinical entities, ordinary domain vocabulary and foreign-language terms. Therefore, the previously reported values (0.820, 0.934 and 0.984) are **protected-term preservation rates**, not strict named-entity preservation rates. They are retained under the corrected name rather than relabelled as named-entity results.
+
+The evaluation schema now separates two annotation groups:
+
+- `named_entities`: manually reviewed clinical named-entity mentions. Strict named-entity preservation is the number of these mentions left unchanged divided by the total number of labelled named-entity mentions.
+- `preserve`: broader protected domain and multilingual terms. Protected-term preservation is the number of these terms left unchanged divided by the total number of labelled protected terms.
+
+The evaluator validates every annotated token position against the source sentence and reports both metrics separately. The 35-sentence evaluation dataset and 13-sentence development dataset now carry separate `named_entities` annotations. The dataset builder also regenerates these annotations.
+
+A new 25-sentence dataset (`data/independent_task_b.json` and `.csv`) has been added. It is intended as a fresh holdout set for Strategy 1 versus Strategy 2, covering domain terminology, ambiguous named entities, context-dependent real-word errors, aliases, English-Spanish text, correct multilingual sentences and entities absent from the graph. The graph and correction implementation must remain frozen while this dataset is evaluated.
+
+**Important reporting rule:** the old 35-sentence results are exploratory because three general Strategy 2 rules were motivated by errors observed on that evaluation set (Section 3.10). The 25-sentence independent holdout was evaluated separately after the implementation was frozen; its results are reported below and must not be used for further tuning.
+
+On the independent set, Task A as-is, Strategy 1 and Strategy 2 achieved correction accuracies of 0.417, 0.500 and 0.500 respectively. Their false-correction rates were 0.082, 0.005 and 0.005; strict named-entity preservation was 1.000 for all three. Detection F1 was 0.280, 0.438 and 0.500, while sentence accuracy was 0.520, 0.760 and 0.760. This supports an improvement from multilingual lexical/context modelling over the Task A baseline, and a further detection precision/F1 improvement from KG assistance. However, Strategy 2 did **not** improve correction accuracy over Strategy 1 on this holdout, so the KG benefit should not be described as universal.
+
+The exploratory 35-sentence set gives a different warning: strict named-entity preservation was 0.833 for Strategy 1 and 0.667 for Strategy 2, even though Strategy 2's correction accuracy was higher (0.773 vs 0.182). In particular, preservation was weak in the `ne_ambiguous` and `domain_term` categories. This indicates that entity-confusion corrections can improve typo resolution while still risking valid entity changes. Report strict named-entity preservation separately from broader protected-term preservation; do not conflate the two metrics.
+
+The development-set tuning log selected `kappa=3.0` and `nu=0.0`. These are now the frozen defaults in `kg/kg_checker.py`; evaluation prints the active values instead of consulting a potentially stale tuning JSON and merely warning about a mismatch. The perturbation experiment must be rerun after this configuration change so its output corresponds to the submitted defaults.
+
+Run the independent comparison from the project root:
+
+```bash
+python evaluation/evaluate_task_b.py --dataset independent_task_b.json --tag task_b_independent
+```
+
+The evaluator writes `results/task_b_independent_summary.json`, `results/task_b_independent_details.json`, `results/task_b_independent_per_sentence.csv` and `results/task_b_independent_metrics.png`.

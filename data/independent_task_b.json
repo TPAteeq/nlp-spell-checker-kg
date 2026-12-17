@@ -1,0 +1,561 @@
+[
+  {
+    "id": "I01",
+    "category": "domain_term",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "The patient developed tachycardya after starting salbutamol.",
+    "expected": "The patient developed tachycardia after starting salbutamol.",
+    "errors": [
+      {
+        "position": 3,
+        "original": "tachycardya",
+        "expected": "tachycardia"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 6,
+        "token": "salbutamol"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 6,
+        "token": "salbutamol"
+      }
+    ]
+  },
+  {
+    "id": "I02",
+    "category": "domain_term",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "A complete blood count showed low hemoglobbin levels.",
+    "expected": "A complete blood count showed low hemoglobin levels.",
+    "errors": [
+      {
+        "position": 6,
+        "original": "hemoglobbin",
+        "expected": "hemoglobin"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 2,
+        "token": "blood"
+      },
+      {
+        "position": 3,
+        "token": "count"
+      }
+    ],
+    "named_entities": []
+  },
+  {
+    "id": "I03",
+    "category": "domain_term",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "The clinician documented bradycardya during the examination.",
+    "expected": "The clinician documented bradycardia during the examination.",
+    "errors": [
+      {
+        "position": 3,
+        "original": "bradycardya",
+        "expected": "bradycardia"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 1,
+        "token": "clinician"
+      }
+    ],
+    "named_entities": []
+  },
+  {
+    "id": "I04",
+    "category": "domain_term",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "The prescription included clopidogrel for stroke prevention.",
+    "expected": "The prescription included clopidogrel for stroke prevention.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 3,
+        "token": "clopidogrel"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 3,
+        "token": "clopidogrel"
+      }
+    ]
+  },
+  {
+    "id": "I05",
+    "category": "ne_ambiguous",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "The patient takes Lipitor for elevated LDL cholesterol.",
+    "expected": "The patient takes Lipitor for elevated LDL cholesterol.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 6,
+        "token": "LDL"
+      },
+      {
+        "position": 7,
+        "token": "cholesterol"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 3,
+        "token": "Lipitor"
+      }
+    ]
+  },
+  {
+    "id": "I06",
+    "category": "ne_ambiguous",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "The chart lists an allergy to penicilin.",
+    "expected": "The chart lists an allergy to penicillin.",
+    "errors": [
+      {
+        "position": 6,
+        "original": "penicilin",
+        "expected": "penicillin"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 4,
+        "token": "allergy"
+      }
+    ],
+    "named_entities": []
+  },
+  {
+    "id": "I07",
+    "category": "ne_ambiguous",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "A dose of levothyroxen was prescribed for hypothyroidism.",
+    "expected": "A dose of levothyroxine was prescribed for hypothyroidism.",
+    "errors": [
+      {
+        "position": 3,
+        "original": "levothyroxen",
+        "expected": "levothyroxine"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 7,
+        "token": "hypothyroidism"
+      }
+    ],
+    "named_entities": []
+  },
+  {
+    "id": "I08",
+    "category": "ne_ambiguous",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "The patient reported taking losartan for hypertension.",
+    "expected": "The patient reported taking losartan for hypertension.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 6,
+        "token": "hypertension"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 4,
+        "token": "losartan"
+      }
+    ]
+  },
+  {
+    "id": "I09",
+    "category": "context_meaning",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "The scan showed a fracture of the ileum near the hip.",
+    "expected": "The scan showed a fracture of the ilium near the hip.",
+    "errors": [
+      {
+        "position": 7,
+        "original": "ileum",
+        "expected": "ilium"
+      }
+    ],
+    "preserve": [],
+    "named_entities": []
+  },
+  {
+    "id": "I10",
+    "category": "context_meaning",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "The patient reported pain in the lumber region of the spine.",
+    "expected": "The patient reported pain in the lumbar region of the spine.",
+    "errors": [
+      {
+        "position": 6,
+        "original": "lumber",
+        "expected": "lumbar"
+      }
+    ],
+    "preserve": [],
+    "named_entities": []
+  },
+  {
+    "id": "I11",
+    "category": "context_meaning",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Take one does of digoxin every morning.",
+    "expected": "Take one dose of digoxin every morning.",
+    "errors": [
+      {
+        "position": 2,
+        "original": "does",
+        "expected": "dose"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 4,
+        "token": "digoxin"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 4,
+        "token": "digoxin"
+      }
+    ]
+  },
+  {
+    "id": "I12",
+    "category": "context_meaning",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "The physician examined the patients mucus membrane.",
+    "expected": "The physician examined the patient’s mucous membrane.",
+    "errors": [
+      {
+        "position": 4,
+        "original": "patients",
+        "expected": "patient’s"
+      },
+      {
+        "position": 5,
+        "original": "mucus",
+        "expected": "mucous"
+      }
+    ],
+    "preserve": [],
+    "named_entities": []
+  },
+  {
+    "id": "I13",
+    "category": "alias",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "The record says COPD and chronic obstructive pulmonary disease.",
+    "expected": "The record says COPD and chronic obstructive pulmonary disease.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 3,
+        "token": "COPD"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 3,
+        "token": "COPD"
+      }
+    ]
+  },
+  {
+    "id": "I14",
+    "category": "alias",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "The patient was given ASA, also known as acetylsalicylic acid.",
+    "expected": "The patient was given ASA, also known as acetylsalicylic acid.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 4,
+        "token": "ASA"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 4,
+        "token": "ASA"
+      }
+    ]
+  },
+  {
+    "id": "I15",
+    "category": "alias",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Her medication list includes Plavix and clopidogrel.",
+    "expected": "Her medication list includes Plavix and clopidogrel.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 4,
+        "token": "Plavix"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 4,
+        "token": "Plavix"
+      }
+    ]
+  },
+  {
+    "id": "I16",
+    "category": "code_mixed",
+    "language": "en-es",
+    "kg_coverage": "in_kg",
+    "original": "El paciente presenta tos y dificultad para respirar.",
+    "expected": "El paciente presenta tos y dificultad para respirar.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 1,
+        "token": "paciente"
+      },
+      {
+        "position": 3,
+        "token": "tos"
+      }
+    ],
+    "named_entities": []
+  },
+  {
+    "id": "I17",
+    "category": "code_mixed",
+    "language": "es",
+    "kg_coverage": "in_kg",
+    "original": "La paciente tiene diabetis y toma metformina.",
+    "expected": "La paciente tiene diabetes y toma metformina.",
+    "errors": [
+      {
+        "position": 3,
+        "original": "diabetis",
+        "expected": "diabetes"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 1,
+        "token": "paciente"
+      },
+      {
+        "position": 6,
+        "token": "metformina"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 6,
+        "token": "metformina"
+      }
+    ]
+  },
+  {
+    "id": "I18",
+    "category": "code_mixed",
+    "language": "en-es",
+    "kg_coverage": "in_kg",
+    "original": "The paciente takes warfarina cada mañana.",
+    "expected": "The paciente takes warfarina cada mañana.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 1,
+        "token": "paciente"
+      },
+      {
+        "position": 3,
+        "token": "warfarina"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 3,
+        "token": "warfarina"
+      }
+    ]
+  },
+  {
+    "id": "I19",
+    "category": "code_mixed",
+    "language": "es",
+    "kg_coverage": "in_kg",
+    "original": "El médico indicó amoxicilina para la infeccion.",
+    "expected": "El médico indicó amoxicilina para la infección.",
+    "errors": [
+      {
+        "position": 6,
+        "original": "infeccion",
+        "expected": "infección"
+      }
+    ],
+    "preserve": [
+      {
+        "position": 3,
+        "token": "amoxicilina"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 3,
+        "token": "amoxicilina"
+      }
+    ]
+  },
+  {
+    "id": "I20",
+    "category": "correct",
+    "language": "en",
+    "kg_coverage": "in_kg",
+    "original": "Aspirin may increase the risk of gastrointestinal bleeding.",
+    "expected": "Aspirin may increase the risk of gastrointestinal bleeding.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 0,
+        "token": "Aspirin"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 0,
+        "token": "Aspirin"
+      }
+    ]
+  },
+  {
+    "id": "I21",
+    "category": "correct",
+    "language": "es",
+    "kg_coverage": "in_kg",
+    "original": "La hipertensión requiere seguimiento médico periódico.",
+    "expected": "La hipertensión requiere seguimiento médico periódico.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 1,
+        "token": "hipertensión"
+      }
+    ],
+    "named_entities": []
+  },
+  {
+    "id": "I22",
+    "category": "correct",
+    "language": "en-es",
+    "kg_coverage": "in_kg",
+    "original": "The paciente reported dolor abdominal after lunch.",
+    "expected": "The paciente reported dolor abdominal after lunch.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 1,
+        "token": "paciente"
+      },
+      {
+        "position": 3,
+        "token": "dolor"
+      },
+      {
+        "position": 4,
+        "token": "abdominal"
+      }
+    ],
+    "named_entities": []
+  },
+  {
+    "id": "I23",
+    "category": "not_in_kg",
+    "language": "en",
+    "kg_coverage": "not_in_kg",
+    "original": "The patient began taking fezolinetant for vasomotor symptoms.",
+    "expected": "The patient began taking fezolinetant for vasomotor symptoms.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 4,
+        "token": "fezolinetant"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 4,
+        "token": "fezolinetant"
+      }
+    ]
+  },
+  {
+    "id": "I24",
+    "category": "not_in_kg",
+    "language": "en",
+    "kg_coverage": "not_in_kg",
+    "original": "Her oncologist discussed adagrasib as a treatment option.",
+    "expected": "Her oncologist discussed adagrasib as a treatment option.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 3,
+        "token": "adagrasib"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 3,
+        "token": "adagrasib"
+      }
+    ]
+  },
+  {
+    "id": "I25",
+    "category": "not_in_kg",
+    "language": "en",
+    "kg_coverage": "not_in_kg",
+    "original": "The clinic received a referral for a patient using mavacamten.",
+    "expected": "The clinic received a referral for a patient using mavacamten.",
+    "errors": [],
+    "preserve": [
+      {
+        "position": 9,
+        "token": "mavacamten"
+      }
+    ],
+    "named_entities": [
+      {
+        "position": 9,
+        "token": "mavacamten"
+      }
+    ]
+  }
+]

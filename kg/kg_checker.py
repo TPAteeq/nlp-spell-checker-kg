@@ -148,7 +148,7 @@ class KGSpellChecker(MultilingualSpellChecker):
     """Strategy 2: Strategy 1 + knowledge-graph-assisted ranking."""
 
     # kappa, nu tuned on data/dev_task_b.json (results/tuning_task_b.json)
-    KG_PARAMS = dict(kappa=4.0, nu=0.5, kg_max_dist=2.5)
+    KG_PARAMS = dict(kappa=3.0, nu=0.0, kg_max_dist=2.5)
 
     def __init__(self, kg=None, **params):
         super().__init__(**{**self.KG_PARAMS, **params})

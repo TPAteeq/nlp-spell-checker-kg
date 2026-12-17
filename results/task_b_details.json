@@ -2664,26 +2664,11 @@
                 "pneumonia"
               ],
               "kg_relatedness": 1.0,
-              "kg_score": 4.5,
+              "kg_score": 3.0,
               "kg_evidence": [
                 "pneumonia -DIAGNOSED_BY-> chest_xray"
               ],
               "final_score": 0.9999
-            },
-            {
-              "word": "neumonía",
-              "lexical_similarity": 0.7778,
-              "context_score": 0.0,
-              "context_logprob": -33.3607,
-              "kg_entities": [
-                "pneumonia"
-              ],
-              "kg_relatedness": 1.0,
-              "kg_score": 4.5,
-              "kg_evidence": [
-                "pneumonia -DIAGNOSED_BY-> chest_xray"
-              ],
-              "final_score": 0.0
             },
             {
               "word": "pneumonic",
@@ -2694,6 +2679,21 @@
               "kg_relatedness": 0.0,
               "kg_score": 0.0,
               "kg_evidence": [],
+              "final_score": 0.0001
+            },
+            {
+              "word": "neumonía",
+              "lexical_similarity": 0.7778,
+              "context_score": 0.0,
+              "context_logprob": -33.3607,
+              "kg_entities": [
+                "pneumonia"
+              ],
+              "kg_relatedness": 1.0,
+              "kg_score": 3.0,
+              "kg_evidence": [
+                "pneumonia -DIAGNOSED_BY-> chest_xray"
+              ],
               "final_score": 0.0
             }
           ]
@@ -2734,7 +2734,7 @@
                 "hypertension"
               ],
               "kg_relatedness": 0.5,
-              "kg_score": 2.5,
+              "kg_score": 1.5,
               "kg_evidence": [
                 "hypertension -AFFECTS-> blood_vessels ; hypercholesterolemia -AFFECTS-> blood_vessels"
               ],
@@ -2778,7 +2778,7 @@
                 "amoxicillin"
               ],
               "kg_relatedness": 1.0,
-              "kg_score": 4.5,
+              "kg_score": 3.0,
               "kg_evidence": [
                 "amoxicillin -TREATS-> bacterial_infection"
               ],
@@ -2793,7 +2793,7 @@
                 "amoxicillin"
               ],
               "kg_relatedness": 1.0,
-              "kg_score": 4.5,
+              "kg_score": 3.0,
               "kg_evidence": [
                 "amoxicillin -TREATS-> bacterial_infection"
               ],
@@ -2823,7 +2823,7 @@
           "error_type": "non-word",
           "recommended": "wheezing",
           "action": "correct",
-          "confidence": 0.9992,
+          "confidence": 0.9964,
           "context_entities": [
             "asthma"
           ],
@@ -2837,11 +2837,11 @@
                 "wheezing"
               ],
               "kg_relatedness": 1.0,
-              "kg_score": 4.5,
+              "kg_score": 3.0,
               "kg_evidence": [
                 "wheezing -SYMPTOM_OF-> asthma"
               ],
-              "final_score": 0.9992
+              "final_score": 0.9964
             },
             {
               "word": "wheeling",
@@ -2852,7 +2852,7 @@
               "kg_relatedness": 0.0,
               "kg_score": 0.0,
               "kg_evidence": [],
-              "final_score": 0.0006
+              "final_score": 0.0026
             },
             {
               "word": "wheezy",
@@ -2863,7 +2863,7 @@
               "kg_relatedness": 0.0,
               "kg_score": 0.0,
               "kg_evidence": [],
-              "final_score": 0.0002
+              "final_score": 0.0008
             },
             {
               "word": "wheeze",
@@ -2874,7 +2874,7 @@
               "kg_relatedness": 0.0,
               "kg_score": 0.0,
               "kg_evidence": [],
-              "final_score": 0.0001
+              "final_score": 0.0002
             }
           ]
         }
@@ -2899,7 +2899,7 @@
           "error_type": "non-word",
           "recommended": "diabetes",
           "action": "correct",
-          "confidence": 0.8798,
+          "confidence": 0.8161,
           "context_entities": [],
           "candidates": [
             {
@@ -2911,9 +2911,9 @@
                 "diabetes"
               ],
               "kg_relatedness": 0.0,
-              "kg_score": 0.5,
+              "kg_score": 0.0,
               "kg_evidence": [],
-              "final_score": 0.8798
+              "final_score": 0.8161
             },
             {
               "word": "diabetic",
@@ -2924,7 +2924,7 @@
               "kg_relatedness": 0.0,
               "kg_score": 0.0,
               "kg_evidence": [],
-              "final_score": 0.1202
+              "final_score": 0.1839
             }
           ]
         }
@@ -2947,7 +2947,7 @@
           "error_type": "non-word",
           "recommended": "Celebrex",
           "action": "correct",
-          "confidence": 0.9978,
+          "confidence": 0.9909,
           "context_entities": [
             "arthritis",
             "joints"
@@ -2962,11 +2962,11 @@
                 "celecoxib"
               ],
               "kg_relatedness": 1.0,
-              "kg_score": 4.5,
+              "kg_score": 3.0,
               "kg_evidence": [
                 "celecoxib -TREATS-> arthritis"
               ],
-              "final_score": 0.9978
+              "final_score": 0.9909
             },
             {
               "word": "celebre",
@@ -2977,7 +2977,7 @@
               "kg_relatedness": 0.0,
               "kg_score": 0.0,
               "kg_evidence": [],
-              "final_score": 0.001
+              "final_score": 0.0045
             },
             {
               "word": "celebra",
@@ -2988,20 +2988,18 @@
               "kg_relatedness": 0.0,
               "kg_score": 0.0,
               "kg_evidence": [],
-              "final_score": 0.0006
+              "final_score": 0.0026
             },
             {
-              "word": "cerebro",
-              "lexical_similarity": 0.6429,
-              "context_score": 0.5582,
-              "context_logprob": -40.9229,
-              "kg_entities": [
-                "brain"
-              ],
+              "word": "celebró",
+              "lexical_similarity": 0.7857,
+              "context_score": 0.0031,
+              "context_logprob": -46.1037,
+              "kg_entities": [],
               "kg_relatedness": 0.0,
-              "kg_score": 0.5,
+              "kg_score": 0.0,
               "kg_evidence": [],
-              "final_score": 0.0001
+              "final_score": 0.0006
             }
           ]
         }
@@ -3027,7 +3025,7 @@
           "error_type": "non-word",
           "recommended": "Celexa",
           "action": "correct",
-          "confidence": 0.9935,
+          "confidence": 0.9715,
           "context_entities": [
             "depression"
           ],
@@ -3041,11 +3039,11 @@
                 "citalopram"
               ],
               "kg_relatedness": 1.0,
-              "kg_score": 4.5,
+              "kg_score": 3.0,
               "kg_evidence": [
                 "citalopram -TREATS-> depression"
               ],
-              "final_score": 0.9935
+              "final_score": 0.9715
             },
             {
               "word": "celia",
@@ -3056,7 +3054,7 @@
               "kg_relatedness": 0.0,
               "kg_score": 0.0,
               "kg_evidence": [],
-              "final_score": 0.0042
+              "final_score": 0.0186
             },
             {
               "word": "alexia",
@@ -3067,7 +3065,7 @@
               "kg_relatedness": 0.0,
               "kg_score": 0.0,
               "kg_evidence": [],
-              "final_score": 0.0018
+              "final_score": 0.0078
             },
             {
               "word": "celeriac",
@@ -3078,7 +3076,7 @@
               "kg_relatedness": 0.0,
               "kg_score": 0.0,
               "kg_evidence": [],
-              "final_score": 0.0004
+              "final_score": 0.0019
             }
           ]
         }
@@ -3117,7 +3115,7 @@
                 "lamotrigine"
               ],
               "kg_relatedness": 1.0,
-              "kg_score": 4.5,
+              "kg_score": 3.0,
               "kg_evidence": [
                 "lamotrigine -TREATS-> epilepsy"
               ],
@@ -3146,7 +3144,7 @@
           "error_type": "non-word",
           "recommended": "Lamisil",
           "action": "correct",
-          "confidence": 1.0,
+          "confidence": 0.9999,
           "context_entities": [
             "fungal_infection"
           ],
@@ -3160,11 +3158,11 @@
                 "terbinafine"
               ],
               "kg_relatedness": 1.0,
-              "kg_score": 4.5,
+              "kg_score": 3.0,
               "kg_evidence": [
                 "terbinafine -TREATS-> fungal_infection"
               ],
-              "final_score": 1.0
+              "final_score": 0.9999
             },
             {
               "word": "amoxil",
@@ -3175,9 +3173,9 @@
                 "amoxicillin"
               ],
               "kg_relatedness": 0.0,
-              "kg_score": 0.5,
+              "kg_score": 0.0,
               "kg_evidence": [],
-              "final_score": 0.0
+              "final_score": 0.0001
             }
           ]
         }
@@ -3203,7 +3201,7 @@
           "error_type": "non-word",
           "recommended": "Hydroxyzine",
           "action": "correct",
-          "confidence": 0.9999,
+          "confidence": 0.9997,
           "context_entities": [
             "itching"
           ],
@@ -3217,11 +3215,11 @@
                 "hydroxyzine"
               ],
               "kg_relatedness": 1.0,
-              "kg_score": 4.5,
+              "kg_score": 3.0,
               "kg_evidence": [
                 "hydroxyzine -TREATS-> itching"
               ],
-              "final_score": 0.9999
+              "final_score": 0.9997
             },
             {
               "word": "hydralazine",
@@ -3232,9 +3230,9 @@
                 "hydralazine"
               ],
               "kg_relatedness": 0.0,
-              "kg_score": 0.5,
+              "kg_score": 0.0,
               "kg_evidence": [],
-              "final_score": 0.0001
+              "final_score": 0.0003
             }
           ]
         }
@@ -3273,7 +3271,7 @@
                 "hydralazine"
               ],
               "kg_relatedness": 0.5,
-              "kg_score": 2.5,
+              "kg_score": 1.5,
               "kg_evidence": [
                 "hydralazine -TREATS-> hypertension ; hypertension -DIAGNOSED_BY-> blood_pressure_test"
               ],
@@ -3288,7 +3286,7 @@
                 "hydralazine"
               ],
               "kg_relatedness": 0.5,
-              "kg_score": 2.5,
+              "kg_score": 1.5,
               "kg_evidence": [
                 "hydralazine -TREATS-> hypertension ; hypertension -DIAGNOSED_BY-> blood_pressure_test"
               ],
@@ -3335,7 +3333,7 @@
           "error_type": "real-word",
           "recommended": "ileum",
           "action": "correct",
-          "confidence": 0.8732,
+          "confidence": 0.7169,
           "context_entities": [
             "crohns",
             "small_intestine"
@@ -3350,12 +3348,12 @@
                 "ileum"
               ],
               "kg_relatedness": 1.0,
-              "kg_score": 4.5,
+              "kg_score": 3.0,
               "kg_evidence": [
                 "ileum -PART_OF-> small_intestine",
                 "crohns -AFFECTS-> ileum"
               ],
-              "final_score": 0.8732
+              "final_score": 0.7169
             },
             {
               "word": "ilium",
@@ -3366,9 +3364,9 @@
                 "ilium"
               ],
               "kg_relatedness": 0.0,
-              "kg_score": 0.5,
+              "kg_score": 0.0,
               "kg_evidence": [],
-              "final_score": 0.1268
+              "final_score": 0.2829
             },
             {
               "word": "ilion",
@@ -3379,7 +3377,7 @@
                 "ilium"
               ],
               "kg_relatedness": 0.0,
-              "kg_score": 0.5,
+              "kg_score": 0.0,
               "kg_evidence": [],
               "final_score": 0.0001
             }
@@ -3499,7 +3497,7 @@
                 "paracetamol"
               ],
               "kg_relatedness": 1.0,
-              "kg_score": 4.5,
+              "kg_score": 3.0,
               "kg_evidence": [
                 "paracetamol -TREATS-> fever"
               ],
@@ -3542,7 +3540,7 @@
                 "salbutamol"
               ],
               "kg_relatedness": 1.0,
-              "kg_score": 4.5,
+              "kg_score": 3.0,
               "kg_evidence": [
                 "salbutamol -TREATS-> asthma"
               ],
@@ -3587,7 +3585,7 @@
           "error_type": "non-word",
           "recommended": "cabeza",
           "action": "correct",
-          "confidence": 0.7552,
+          "confidence": 0.5316,
           "context_entities": [
             "pain"
           ],
@@ -3601,11 +3599,11 @@
                 "headache"
               ],
               "kg_relatedness": 0.5,
-              "kg_score": 2.5,
+              "kg_score": 1.5,
               "kg_evidence": [
                 "paracetamol -TREATS-> headache ; paracetamol -TREATS-> pain"
               ],
-              "final_score": 0.7552
+              "final_score": 0.5316
             },
             {
               "word": "caves",
@@ -3616,7 +3614,7 @@
               "kg_relatedness": 0.0,
               "kg_score": 0.0,
               "kg_evidence": [],
-              "final_score": 0.0835
+              "final_score": 0.1598
             },
             {
               "word": "cubes",
@@ -3627,7 +3625,7 @@
               "kg_relatedness": 0.0,
               "kg_score": 0.0,
               "kg_evidence": [],
-              "final_score": 0.0584
+              "final_score": 0.1117
             },
             {
               "word": "cases",
@@ -3638,7 +3636,7 @@
               "kg_relatedness": 0.0,
               "kg_score": 0.0,
               "kg_evidence": [],
-              "final_score": 0.0454
+              "final_score": 0.0868
             }
           ]
         }
@@ -3678,7 +3676,7 @@
                 "hypertension"
               ],
               "kg_relatedness": 1.0,
-              "kg_score": 4.5,
+              "kg_score": 3.0,
               "kg_evidence": [
                 "lisinopril -TREATS-> hypertension"
               ],
@@ -3693,7 +3691,7 @@
                 "hypertension"
               ],
               "kg_relatedness": 1.0,
-              "kg_score": 4.5,
+              "kg_score": 3.0,
               "kg_evidence": [
                 "lisinopril -TREATS-> hypertension"
               ],
@@ -3720,7 +3718,7 @@
                 "lisinopril"
               ],
               "kg_relatedness": 1.0,
-              "kg_score": 4.5,
+              "kg_score": 3.0,
               "kg_evidence": [
                 "lisinopril -TREATS-> hypertension"
               ],
@@ -3778,7 +3776,7 @@
           "error_type": "non-word",
           "recommended": "pneumonia",
           "action": "correct",
-          "confidence": 0.9838,
+          "confidence": 0.9837,
           "context_entities": [
             "amoxicillin",
             "fever"
@@ -3793,12 +3791,12 @@
                 "pneumonia"
               ],
               "kg_relatedness": 1.0,
-              "kg_score": 4.5,
+              "kg_score": 3.0,
               "kg_evidence": [
                 "amoxicillin -TREATS-> pneumonia",
                 "fever -SYMPTOM_OF-> pneumonia"
               ],
-              "final_score": 0.9838
+              "final_score": 0.9837
             },
             {
               "word": "neumonía",
@@ -3809,7 +3807,7 @@
                 "pneumonia"
               ],
               "kg_relatedness": 1.0,
-              "kg_score": 4.5,
+              "kg_score": 3.0,
               "kg_evidence": [
                 "amoxicillin -TREATS-> pneumonia",
                 "fever -SYMPTOM_OF-> pneumonia"
@@ -3825,7 +3823,7 @@
               "kg_relatedness": 0.0,
               "kg_score": 0.0,
               "kg_evidence": [],
-              "final_score": 0.0
+              "final_score": 0.0001
             },
             {
               "word": "neurona",

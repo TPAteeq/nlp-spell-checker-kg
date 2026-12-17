@@ -1,0 +1,2711 @@
+{
+  "taskA_as_is": [
+    {
+      "id": "I01",
+      "category": "domain_term",
+      "language": "en",
+      "original": "The patient developed tachycardya after starting salbutamol.",
+      "expected": "The patient developed tachycardia after starting salbutamol.",
+      "output": "The patient developed tachycardia after starting salbutamol.",
+      "expected_corrections": [
+        "tachycardya->tachycardia"
+      ],
+      "decisions": [
+        {
+          "token": "tachycardya",
+          "error_type": "non-word",
+          "recommended": "tachycardia",
+          "action": "correct",
+          "confidence": 1.0,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "tachycardia",
+              "lexical_similarity": 0.9091,
+              "context_score": 1.0,
+              "context_logprob": -35.7505,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 1.0
+            }
+          ]
+        },
+        {
+          "token": "salbutamol",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I02",
+      "category": "domain_term",
+      "language": "en",
+      "original": "A complete blood count showed low hemoglobbin levels.",
+      "expected": "A complete blood count showed low hemoglobin levels.",
+      "output": "A complete blood count showed low hemoglobin levels.",
+      "expected_corrections": [
+        "hemoglobbin->hemoglobin"
+      ],
+      "decisions": [
+        {
+          "token": "hemoglobbin",
+          "error_type": "non-word",
+          "recommended": "hemoglobin",
+          "action": "correct",
+          "confidence": 0.9906,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "hemoglobin",
+              "lexical_similarity": 0.9545,
+              "context_score": 0.9646,
+              "context_logprob": -25.2844,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.9906
+            },
+            {
+              "word": "haemoglobin",
+              "lexical_similarity": 0.8636,
+              "context_score": 0.0354,
+              "context_logprob": -28.5905,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0094
+            }
+          ]
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I03",
+      "category": "domain_term",
+      "language": "en",
+      "original": "The clinician documented bradycardya during the examination.",
+      "expected": "The clinician documented bradycardia during the examination.",
+      "output": "The clinician documented bradycardia during the examination.",
+      "expected_corrections": [
+        "bradycardya->bradycardia"
+      ],
+      "decisions": [
+        {
+          "token": "bradycardya",
+          "error_type": "non-word",
+          "recommended": "bradycardia",
+          "action": "correct",
+          "confidence": 1.0,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "bradycardia",
+              "lexical_similarity": 0.9091,
+              "context_score": 1.0,
+              "context_logprob": -26.0484,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 1.0
+            }
+          ]
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I04",
+      "category": "domain_term",
+      "language": "en",
+      "original": "The prescription included clopidogrel for stroke prevention.",
+      "expected": "The prescription included clopidogrel for stroke prevention.",
+      "output": "The prescription included clopidogrel for stroke prevention.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "clopidogrel",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I05",
+      "category": "ne_ambiguous",
+      "language": "en",
+      "original": "The patient takes Lipitor for elevated LDL cholesterol.",
+      "expected": "The patient takes Lipitor for elevated LDL cholesterol.",
+      "output": "The patient takes Lipitor for elevated LDL cholesterol.",
+      "expected_corrections": [],
+      "decisions": [],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I06",
+      "category": "ne_ambiguous",
+      "language": "en",
+      "original": "The chart lists an allergy to penicilin.",
+      "expected": "The chart lists an allergy to penicillin.",
+      "output": "The chart lists an allergy to penicillin.",
+      "expected_corrections": [
+        "penicilin->penicillin"
+      ],
+      "decisions": [
+        {
+          "token": "penicilin",
+          "error_type": "non-word",
+          "recommended": "penicillin",
+          "action": "correct",
+          "confidence": 1.0,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "penicillin",
+              "lexical_similarity": 0.95,
+              "context_score": 1.0,
+              "context_logprob": -17.4593,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 1.0
+            }
+          ]
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I07",
+      "category": "ne_ambiguous",
+      "language": "en",
+      "original": "A dose of levothyroxen was prescribed for hypothyroidism.",
+      "expected": "A dose of levothyroxine was prescribed for hypothyroidism.",
+      "output": "A dose of levothyroxen was prescribed for hypothyroidism.",
+      "expected_corrections": [
+        "levothyroxen->levothyroxine"
+      ],
+      "decisions": [
+        {
+          "token": "levothyroxen",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I08",
+      "category": "ne_ambiguous",
+      "language": "en",
+      "original": "The patient reported taking losartan for hypertension.",
+      "expected": "The patient reported taking losartan for hypertension.",
+      "output": "The patient reported taking losartan for hypertension.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "losartan",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I09",
+      "category": "context_meaning",
+      "language": "en",
+      "original": "The scan showed a fracture of the ileum near the hip.",
+      "expected": "The scan showed a fracture of the ilium near the hip.",
+      "output": "The scan showed a fracture of the ileum near the hip.",
+      "expected_corrections": [
+        "ileum->ilium"
+      ],
+      "decisions": [],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I10",
+      "category": "context_meaning",
+      "language": "en",
+      "original": "The patient reported pain in the lumber region of the spine.",
+      "expected": "The patient reported pain in the lumbar region of the spine.",
+      "output": "The patient reported pain in the lumber region of the spine.",
+      "expected_corrections": [
+        "lumber->lumbar"
+      ],
+      "decisions": [],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I11",
+      "category": "context_meaning",
+      "language": "en",
+      "original": "Take one does of digoxin every morning.",
+      "expected": "Take one dose of digoxin every morning.",
+      "output": "Take one does of digoxin every morning.",
+      "expected_corrections": [
+        "does->dose"
+      ],
+      "decisions": [
+        {
+          "token": "digoxin",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I12",
+      "category": "context_meaning",
+      "language": "en",
+      "original": "The physician examined the patients mucus membrane.",
+      "expected": "The physician examined the patient’s mucous membrane.",
+      "output": "The physician examined the patients mucus membrane.",
+      "expected_corrections": [
+        "patients->patient’s",
+        "mucus->mucous"
+      ],
+      "decisions": [],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I13",
+      "category": "alias",
+      "language": "en",
+      "original": "The record says COPD and chronic obstructive pulmonary disease.",
+      "expected": "The record says COPD and chronic obstructive pulmonary disease.",
+      "output": "The record says COPD and chronic obstructive pulmonary disease.",
+      "expected_corrections": [],
+      "decisions": [],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I14",
+      "category": "alias",
+      "language": "en",
+      "original": "The patient was given ASA, also known as acetylsalicylic acid.",
+      "expected": "The patient was given ASA, also known as acetylsalicylic acid.",
+      "output": "The patient was given ASA, also known as acetylsalicylic acid.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "acetylsalicylic",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I15",
+      "category": "alias",
+      "language": "en",
+      "original": "Her medication list includes Plavix and clopidogrel.",
+      "expected": "Her medication list includes Plavix and clopidogrel.",
+      "output": "Her medication list includes Plavix and clopidogrel.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "clopidogrel",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I16",
+      "category": "code_mixed",
+      "language": "en-es",
+      "original": "El paciente presenta tos y dificultad para respirar.",
+      "expected": "El paciente presenta tos y dificultad para respirar.",
+      "output": "El patients presents to y dificultad para respirator.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "paciente",
+          "error_type": "non-word",
+          "recommended": "patients",
+          "action": "correct",
+          "confidence": 0.7249,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "patients",
+              "lexical_similarity": 0.8125,
+              "context_score": 0.4067,
+              "context_logprob": -25.5583,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.7249
+            },
+            {
+              "word": "patient",
+              "lexical_similarity": 0.75,
+              "context_score": 0.3517,
+              "context_logprob": -25.7037,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.1504
+            },
+            {
+              "word": "patience",
+              "lexical_similarity": 0.75,
+              "context_score": 0.2416,
+              "context_logprob": -26.0793,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.1247
+            }
+          ]
+        },
+        {
+          "token": "presenta",
+          "error_type": "non-word",
+          "recommended": "presents",
+          "action": "correct",
+          "confidence": 0.6953,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "presents",
+              "lexical_similarity": 0.9375,
+              "context_score": 0.185,
+              "context_logprob": -26.5011,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.6953
+            },
+            {
+              "word": "present",
+              "lexical_similarity": 0.875,
+              "context_score": 0.1739,
+              "context_logprob": -26.563,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.248
+            },
+            {
+              "word": "presented",
+              "lexical_similarity": 0.8111,
+              "context_score": 0.5058,
+              "context_logprob": -25.4952,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0314
+            },
+            {
+              "word": "prevents",
+              "lexical_similarity": 0.8125,
+              "context_score": 0.0102,
+              "context_logprob": -29.4034,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0081
+            }
+          ]
+        },
+        {
+          "token": "tos",
+          "error_type": "non-word",
+          "recommended": "to",
+          "action": "correct",
+          "confidence": 0.3675,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "to",
+              "lexical_similarity": 0.6667,
+              "context_score": 0.1582,
+              "context_logprob": -39.821,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.3675
+            },
+            {
+              "word": "the",
+              "lexical_similarity": 0.5,
+              "context_score": 0.8351,
+              "context_logprob": -38.1572,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.1884
+            },
+            {
+              "word": "toss",
+              "lexical_similarity": 0.875,
+              "context_score": 0.0001,
+              "context_logprob": -46.9784,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0758
+            },
+            {
+              "word": "too",
+              "lexical_similarity": 0.6667,
+              "context_score": 0.0025,
+              "context_logprob": -43.9713,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0461
+            }
+          ]
+        },
+        {
+          "token": "dificultad",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        },
+        {
+          "token": "respirar",
+          "error_type": "non-word",
+          "recommended": "respirator",
+          "action": "correct",
+          "confidence": 1.0,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "respirator",
+              "lexical_similarity": 0.8,
+              "context_score": 1.0,
+              "context_logprob": -21.0341,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 1.0
+            }
+          ]
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I17",
+      "category": "code_mixed",
+      "language": "es",
+      "original": "La paciente tiene diabetis y toma metformina.",
+      "expected": "La paciente tiene diabetes y toma metformina.",
+      "output": "La patients tiene diabetes y toma metformina.",
+      "expected_corrections": [
+        "diabetis->diabetes"
+      ],
+      "decisions": [
+        {
+          "token": "paciente",
+          "error_type": "non-word",
+          "recommended": "patients",
+          "action": "correct",
+          "confidence": 0.7249,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "patients",
+              "lexical_similarity": 0.8125,
+              "context_score": 0.4067,
+              "context_logprob": -32.759,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.7249
+            },
+            {
+              "word": "patient",
+              "lexical_similarity": 0.75,
+              "context_score": 0.3517,
+              "context_logprob": -32.9044,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.1504
+            },
+            {
+              "word": "patience",
+              "lexical_similarity": 0.75,
+              "context_score": 0.2416,
+              "context_logprob": -33.28,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.1247
+            }
+          ]
+        },
+        {
+          "token": "tiene",
+          "error_type": "non-word",
+          "recommended": "towne",
+          "action": "keep",
+          "confidence": 0.1659,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "towne",
+              "lexical_similarity": 0.8,
+              "context_score": 0.0193,
+              "context_logprob": -35.5136,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.1659
+            },
+            {
+              "word": "tien",
+              "lexical_similarity": 0.8,
+              "context_score": 0.0062,
+              "context_logprob": -36.653,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0939
+            },
+            {
+              "word": "time",
+              "lexical_similarity": 0.7,
+              "context_score": 0.275,
+              "context_logprob": -32.859,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0847
+            },
+            {
+              "word": "tone",
+              "lexical_similarity": 0.7,
+              "context_score": 0.0818,
+              "context_logprob": -34.0714,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0761
+            }
+          ]
+        },
+        {
+          "token": "diabetis",
+          "error_type": "non-word",
+          "recommended": "diabetes",
+          "action": "correct",
+          "confidence": 0.8161,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "diabetes",
+              "lexical_similarity": 0.9125,
+              "context_score": 0.5449,
+              "context_logprob": -42.8608,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.8161
+            },
+            {
+              "word": "diabetic",
+              "lexical_similarity": 0.875,
+              "context_score": 0.4551,
+              "context_logprob": -43.041,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.1839
+            }
+          ]
+        },
+        {
+          "token": "metformina",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I18",
+      "category": "code_mixed",
+      "language": "en-es",
+      "original": "The paciente takes warfarina cada mañana.",
+      "expected": "The paciente takes warfarina cada mañana.",
+      "output": "The patient takes warfarina cada banana.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "paciente",
+          "error_type": "non-word",
+          "recommended": "patient",
+          "action": "correct",
+          "confidence": 0.4602,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "patient",
+              "lexical_similarity": 0.75,
+              "context_score": 0.9252,
+              "context_logprob": -42.6867,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.4602
+            },
+            {
+              "word": "patients",
+              "lexical_similarity": 0.8125,
+              "context_score": 0.0457,
+              "context_logprob": -45.6957,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.4582
+            },
+            {
+              "word": "patience",
+              "lexical_similarity": 0.75,
+              "context_score": 0.0291,
+              "context_logprob": -46.1459,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0816
+            }
+          ]
+        },
+        {
+          "token": "warfarina",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        },
+        {
+          "token": "cada",
+          "error_type": "non-word",
+          "recommended": "cars",
+          "action": "keep",
+          "confidence": 0.1195,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "cars",
+              "lexical_similarity": 0.75,
+              "context_score": 0.148,
+              "context_logprob": -25.1826,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.1195
+            },
+            {
+              "word": "cade",
+              "lexical_similarity": 0.825,
+              "context_score": 0.0083,
+              "context_logprob": -28.0586,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.115
+            },
+            {
+              "word": "cady",
+              "lexical_similarity": 0.75,
+              "context_score": 0.035,
+              "context_logprob": -26.6232,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0959
+            },
+            {
+              "word": "coda",
+              "lexical_similarity": 0.825,
+              "context_score": 0.0042,
+              "context_logprob": -28.7449,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0816
+            }
+          ]
+        },
+        {
+          "token": "mañana",
+          "error_type": "non-word",
+          "recommended": "banana",
+          "action": "correct",
+          "confidence": 0.426,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "banana",
+              "lexical_similarity": 0.7833,
+              "context_score": 0.0546,
+              "context_logprob": -14.9476,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.426
+            },
+            {
+              "word": "havana",
+              "lexical_similarity": 0.6667,
+              "context_score": 0.7068,
+              "context_logprob": -12.3875,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.1876
+            },
+            {
+              "word": "marina",
+              "lexical_similarity": 0.7167,
+              "context_score": 0.0905,
+              "context_logprob": -14.4427,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.1652
+            },
+            {
+              "word": "parana",
+              "lexical_similarity": 0.6667,
+              "context_score": 0.0622,
+              "context_logprob": -14.8175,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0557
+            }
+          ]
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I19",
+      "category": "code_mixed",
+      "language": "es",
+      "original": "El médico indicó amoxicilina para la infeccion.",
+      "expected": "El médico indicó amoxicilina para la infección.",
+      "output": "El mexico induce amoxicilina para la infection.",
+      "expected_corrections": [
+        "infeccion->infección"
+      ],
+      "decisions": [
+        {
+          "token": "médico",
+          "error_type": "non-word",
+          "recommended": "mexico",
+          "action": "correct",
+          "confidence": 0.6475,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "mexico",
+              "lexical_similarity": 0.8667,
+              "context_score": 0.94,
+              "context_logprob": -52.2927,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.6475
+            },
+            {
+              "word": "medico",
+              "lexical_similarity": 0.95,
+              "context_score": 0.0013,
+              "context_logprob": -58.8612,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.1793
+            },
+            {
+              "word": "medici",
+              "lexical_similarity": 0.8667,
+              "context_score": 0.0449,
+              "context_logprob": -55.3334,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.1416
+            },
+            {
+              "word": "medic",
+              "lexical_similarity": 0.7833,
+              "context_score": 0.0112,
+              "context_logprob": -56.7198,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.026
+            }
+          ]
+        },
+        {
+          "token": "indicó",
+          "error_type": "non-word",
+          "recommended": "induce",
+          "action": "correct",
+          "confidence": 0.3519,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "induce",
+              "lexical_similarity": 0.8,
+              "context_score": 0.0972,
+              "context_logprob": -48.938,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.3519
+            },
+            {
+              "word": "indigo",
+              "lexical_similarity": 0.7833,
+              "context_score": 0.0154,
+              "context_logprob": -50.7774,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.1713
+            },
+            {
+              "word": "india",
+              "lexical_similarity": 0.7167,
+              "context_score": 0.4024,
+              "context_logprob": -47.5169,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.1598
+            },
+            {
+              "word": "indices",
+              "lexical_similarity": 0.7571,
+              "context_score": 0.0875,
+              "context_logprob": -49.0423,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0745
+            }
+          ]
+        },
+        {
+          "token": "amoxicilina",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        },
+        {
+          "token": "infeccion",
+          "error_type": "non-word",
+          "recommended": "infection",
+          "action": "correct",
+          "confidence": 0.9436,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "infection",
+              "lexical_similarity": 0.8889,
+              "context_score": 0.6626,
+              "context_logprob": -13.9531,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.9436
+            },
+            {
+              "word": "inflection",
+              "lexical_similarity": 0.8,
+              "context_score": 0.1513,
+              "context_logprob": -15.43,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0224
+            },
+            {
+              "word": "injection",
+              "lexical_similarity": 0.7778,
+              "context_score": 0.1413,
+              "context_logprob": -15.4981,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0217
+            },
+            {
+              "word": "infections",
+              "lexical_similarity": 0.8,
+              "context_score": 0.0448,
+              "context_logprob": -16.648,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0122
+            }
+          ]
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I20",
+      "category": "correct",
+      "language": "en",
+      "original": "Aspirin may increase the risk of gastrointestinal bleeding.",
+      "expected": "Aspirin may increase the risk of gastrointestinal bleeding.",
+      "output": "Aspirin may increase the risk of gastrointestinal bleeding.",
+      "expected_corrections": [],
+      "decisions": [],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I21",
+      "category": "correct",
+      "language": "es",
+      "original": "La hipertensión requiere seguimiento médico periódico.",
+      "expected": "La hipertensión requiere seguimiento médico periódico.",
+      "output": "La hypertension require seguimiento mexico periodic.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "hipertensión",
+          "error_type": "non-word",
+          "recommended": "hypertension",
+          "action": "correct",
+          "confidence": 1.0,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "hypertension",
+              "lexical_similarity": 0.8917,
+              "context_score": 1.0,
+              "context_logprob": -47.8579,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 1.0
+            }
+          ]
+        },
+        {
+          "token": "requiere",
+          "error_type": "non-word",
+          "recommended": "require",
+          "action": "correct",
+          "confidence": 0.5812,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "require",
+              "lexical_similarity": 0.875,
+              "context_score": 0.2997,
+              "context_logprob": -43.4356,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.5812
+            },
+            {
+              "word": "requires",
+              "lexical_similarity": 0.85,
+              "context_score": 0.3637,
+              "context_logprob": -43.2421,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.2131
+            },
+            {
+              "word": "required",
+              "lexical_similarity": 0.85,
+              "context_score": 0.3355,
+              "context_logprob": -43.323,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.2047
+            },
+            {
+              "word": "requiem",
+              "lexical_similarity": 0.75,
+              "context_score": 0.0011,
+              "context_logprob": -49.0758,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.001
+            }
+          ]
+        },
+        {
+          "token": "seguimiento",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        },
+        {
+          "token": "médico",
+          "error_type": "non-word",
+          "recommended": "mexico",
+          "action": "correct",
+          "confidence": 0.6475,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "mexico",
+              "lexical_similarity": 0.8667,
+              "context_score": 0.94,
+              "context_logprob": -25.9663,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.6475
+            },
+            {
+              "word": "medico",
+              "lexical_similarity": 0.95,
+              "context_score": 0.0013,
+              "context_logprob": -32.5347,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.1793
+            },
+            {
+              "word": "medici",
+              "lexical_similarity": 0.8667,
+              "context_score": 0.0449,
+              "context_logprob": -29.0069,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.1416
+            },
+            {
+              "word": "medic",
+              "lexical_similarity": 0.7833,
+              "context_score": 0.0112,
+              "context_logprob": -30.3933,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.026
+            }
+          ]
+        },
+        {
+          "token": "periódico",
+          "error_type": "non-word",
+          "recommended": "periodic",
+          "action": "correct",
+          "confidence": 1.0,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "periodic",
+              "lexical_similarity": 0.8556,
+              "context_score": 1.0,
+              "context_logprob": -16.1839,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 1.0
+            }
+          ]
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I22",
+      "category": "correct",
+      "language": "en-es",
+      "original": "The paciente reported dolor abdominal after lunch.",
+      "expected": "The paciente reported dolor abdominal after lunch.",
+      "output": "The patient reported dolor abdominal after lunch.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "paciente",
+          "error_type": "non-word",
+          "recommended": "patient",
+          "action": "correct",
+          "confidence": 0.7649,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "patient",
+              "lexical_similarity": 0.75,
+              "context_score": 0.9945,
+              "context_logprob": -34.2429,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.7649
+            },
+            {
+              "word": "patients",
+              "lexical_similarity": 0.8125,
+              "context_score": 0.0034,
+              "context_logprob": -39.9305,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.1995
+            },
+            {
+              "word": "patience",
+              "lexical_similarity": 0.75,
+              "context_score": 0.0021,
+              "context_logprob": -40.3807,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0355
+            }
+          ]
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I23",
+      "category": "not_in_kg",
+      "language": "en",
+      "original": "The patient began taking fezolinetant for vasomotor symptoms.",
+      "expected": "The patient began taking fezolinetant for vasomotor symptoms.",
+      "output": "The patient began taking fezolinetant for vasomotor symptoms.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "fezolinetant",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I24",
+      "category": "not_in_kg",
+      "language": "en",
+      "original": "Her oncologist discussed adagrasib as a treatment option.",
+      "expected": "Her oncologist discussed adagrasib as a treatment option.",
+      "output": "Her ecologist discussed adagrasib as a treatment option.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "oncologist",
+          "error_type": "non-word",
+          "recommended": "ecologist",
+          "action": "correct",
+          "confidence": 1.0,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "ecologist",
+              "lexical_similarity": 0.83,
+              "context_score": 1.0,
+              "context_logprob": -52.2283,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 1.0
+            }
+          ]
+        },
+        {
+          "token": "adagrasib",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I25",
+      "category": "not_in_kg",
+      "language": "en",
+      "original": "The clinic received a referral for a patient using mavacamten.",
+      "expected": "The clinic received a referral for a patient using mavacamten.",
+      "output": "The clinic received a referral for a patient using mavacamten.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "mavacamten",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    }
+  ],
+  "strategy1_lexical_context": [
+    {
+      "id": "I01",
+      "category": "domain_term",
+      "language": "en",
+      "original": "The patient developed tachycardya after starting salbutamol.",
+      "expected": "The patient developed tachycardia after starting salbutamol.",
+      "output": "The patient developed tachycardia after starting salbutamol.",
+      "expected_corrections": [
+        "tachycardya->tachycardia"
+      ],
+      "decisions": [
+        {
+          "token": "tachycardya",
+          "error_type": "non-word",
+          "recommended": "tachycardia",
+          "action": "correct",
+          "confidence": 1.0,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "tachycardia",
+              "lexical_similarity": 0.9091,
+              "context_score": 1.0,
+              "context_logprob": -35.7505,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 1.0
+            }
+          ]
+        },
+        {
+          "token": "salbutamol",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I02",
+      "category": "domain_term",
+      "language": "en",
+      "original": "A complete blood count showed low hemoglobbin levels.",
+      "expected": "A complete blood count showed low hemoglobin levels.",
+      "output": "A complete blood count showed low hemoglobin levels.",
+      "expected_corrections": [
+        "hemoglobbin->hemoglobin"
+      ],
+      "decisions": [
+        {
+          "token": "hemoglobbin",
+          "error_type": "non-word",
+          "recommended": "hemoglobin",
+          "action": "correct",
+          "confidence": 0.9903,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "hemoglobin",
+              "lexical_similarity": 0.9545,
+              "context_score": 0.9645,
+              "context_logprob": -25.2844,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.9903
+            },
+            {
+              "word": "haemoglobin",
+              "lexical_similarity": 0.8636,
+              "context_score": 0.0354,
+              "context_logprob": -28.5905,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0094
+            },
+            {
+              "word": "hemoglobina",
+              "lexical_similarity": 0.8636,
+              "context_score": 0.0002,
+              "context_logprob": -33.8404,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0003
+            }
+          ]
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I03",
+      "category": "domain_term",
+      "language": "en",
+      "original": "The clinician documented bradycardya during the examination.",
+      "expected": "The clinician documented bradycardia during the examination.",
+      "output": "The clinician documented bradycardia during the examination.",
+      "expected_corrections": [
+        "bradycardya->bradycardia"
+      ],
+      "decisions": [
+        {
+          "token": "bradycardya",
+          "error_type": "non-word",
+          "recommended": "bradycardia",
+          "action": "correct",
+          "confidence": 1.0,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "bradycardia",
+              "lexical_similarity": 0.9091,
+              "context_score": 1.0,
+              "context_logprob": -26.0484,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 1.0
+            }
+          ]
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I04",
+      "category": "domain_term",
+      "language": "en",
+      "original": "The prescription included clopidogrel for stroke prevention.",
+      "expected": "The prescription included clopidogrel for stroke prevention.",
+      "output": "The prescription included clopidogrel for stroke prevention.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "clopidogrel",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I05",
+      "category": "ne_ambiguous",
+      "language": "en",
+      "original": "The patient takes Lipitor for elevated LDL cholesterol.",
+      "expected": "The patient takes Lipitor for elevated LDL cholesterol.",
+      "output": "The patient takes Lipitor for elevated LDL cholesterol.",
+      "expected_corrections": [],
+      "decisions": [],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I06",
+      "category": "ne_ambiguous",
+      "language": "en",
+      "original": "The chart lists an allergy to penicilin.",
+      "expected": "The chart lists an allergy to penicillin.",
+      "output": "The chart lists an allergy to penicillin.",
+      "expected_corrections": [
+        "penicilin->penicillin"
+      ],
+      "decisions": [
+        {
+          "token": "penicilin",
+          "error_type": "non-word",
+          "recommended": "penicillin",
+          "action": "correct",
+          "confidence": 0.9998,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "penicillin",
+              "lexical_similarity": 0.95,
+              "context_score": 1.0,
+              "context_logprob": -17.4593,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.9998
+            },
+            {
+              "word": "penicilina",
+              "lexical_similarity": 0.9,
+              "context_score": 0.0,
+              "context_logprob": -29.558,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0002
+            }
+          ]
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I07",
+      "category": "ne_ambiguous",
+      "language": "en",
+      "original": "A dose of levothyroxen was prescribed for hypothyroidism.",
+      "expected": "A dose of levothyroxine was prescribed for hypothyroidism.",
+      "output": "A dose of levothyroxen was prescribed for hypothyroidism.",
+      "expected_corrections": [
+        "levothyroxen->levothyroxine"
+      ],
+      "decisions": [
+        {
+          "token": "levothyroxen",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I08",
+      "category": "ne_ambiguous",
+      "language": "en",
+      "original": "The patient reported taking losartan for hypertension.",
+      "expected": "The patient reported taking losartan for hypertension.",
+      "output": "The patient reported taking losartan for hypertension.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "losartan",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I09",
+      "category": "context_meaning",
+      "language": "en",
+      "original": "The scan showed a fracture of the ileum near the hip.",
+      "expected": "The scan showed a fracture of the ilium near the hip.",
+      "output": "The scan showed a fracture of the ileum near the hip.",
+      "expected_corrections": [
+        "ileum->ilium"
+      ],
+      "decisions": [],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I10",
+      "category": "context_meaning",
+      "language": "en",
+      "original": "The patient reported pain in the lumber region of the spine.",
+      "expected": "The patient reported pain in the lumbar region of the spine.",
+      "output": "The patient reported pain in the lumber region of the spine.",
+      "expected_corrections": [
+        "lumber->lumbar"
+      ],
+      "decisions": [],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I11",
+      "category": "context_meaning",
+      "language": "en",
+      "original": "Take one does of digoxin every morning.",
+      "expected": "Take one dose of digoxin every morning.",
+      "output": "Take one does of digoxin every morning.",
+      "expected_corrections": [
+        "does->dose"
+      ],
+      "decisions": [
+        {
+          "token": "digoxin",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I12",
+      "category": "context_meaning",
+      "language": "en",
+      "original": "The physician examined the patients mucus membrane.",
+      "expected": "The physician examined the patient’s mucous membrane.",
+      "output": "The physician examined the patients mucus membrane.",
+      "expected_corrections": [
+        "patients->patient’s",
+        "mucus->mucous"
+      ],
+      "decisions": [],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I13",
+      "category": "alias",
+      "language": "en",
+      "original": "The record says COPD and chronic obstructive pulmonary disease.",
+      "expected": "The record says COPD and chronic obstructive pulmonary disease.",
+      "output": "The record says COPD and chronic obstructive pulmonary disease.",
+      "expected_corrections": [],
+      "decisions": [],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I14",
+      "category": "alias",
+      "language": "en",
+      "original": "The patient was given ASA, also known as acetylsalicylic acid.",
+      "expected": "The patient was given ASA, also known as acetylsalicylic acid.",
+      "output": "The patient was given ASA, also known as acetylsalicylic acid.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "acetylsalicylic",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I15",
+      "category": "alias",
+      "language": "en",
+      "original": "Her medication list includes Plavix and clopidogrel.",
+      "expected": "Her medication list includes Plavix and clopidogrel.",
+      "output": "Her medication list includes Plavix and clopidogrel.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "clopidogrel",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I16",
+      "category": "code_mixed",
+      "language": "en-es",
+      "original": "El paciente presenta tos y dificultad para respirar.",
+      "expected": "El paciente presenta tos y dificultad para respirar.",
+      "output": "El paciente presenta tos y dificultad para respirar.",
+      "expected_corrections": [],
+      "decisions": [],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I17",
+      "category": "code_mixed",
+      "language": "es",
+      "original": "La paciente tiene diabetis y toma metformina.",
+      "expected": "La paciente tiene diabetes y toma metformina.",
+      "output": "La paciente tiene diabetes y toma metformina.",
+      "expected_corrections": [
+        "diabetis->diabetes"
+      ],
+      "decisions": [
+        {
+          "token": "diabetis",
+          "error_type": "non-word",
+          "recommended": "diabetes",
+          "action": "correct",
+          "confidence": 0.9949,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "diabetes",
+              "lexical_similarity": 0.9125,
+              "context_score": 0.9968,
+              "context_logprob": -29.3794,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.9949
+            },
+            {
+              "word": "diabetic",
+              "lexical_similarity": 0.875,
+              "context_score": 0.0032,
+              "context_logprob": -35.1129,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0051
+            }
+          ]
+        },
+        {
+          "token": "metformina",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I18",
+      "category": "code_mixed",
+      "language": "en-es",
+      "original": "The paciente takes warfarina cada mañana.",
+      "expected": "The paciente takes warfarina cada mañana.",
+      "output": "The paciente takes warfarina cada mañana.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "warfarina",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I19",
+      "category": "code_mixed",
+      "language": "es",
+      "original": "El médico indicó amoxicilina para la infeccion.",
+      "expected": "El médico indicó amoxicilina para la infección.",
+      "output": "El médico indicó amoxicilina para la infección.",
+      "expected_corrections": [
+        "infeccion->infección"
+      ],
+      "decisions": [
+        {
+          "token": "amoxicilina",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        },
+        {
+          "token": "infeccion",
+          "error_type": "non-word",
+          "recommended": "infección",
+          "action": "correct",
+          "confidence": 0.9979,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "infección",
+              "lexical_similarity": 0.9667,
+              "context_score": 0.9945,
+              "context_logprob": -10.6367,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.9979
+            },
+            {
+              "word": "inyección",
+              "lexical_similarity": 0.8556,
+              "context_score": 0.0036,
+              "context_logprob": -16.2708,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0018
+            },
+            {
+              "word": "infecciones",
+              "lexical_similarity": 0.8182,
+              "context_score": 0.0018,
+              "context_logprob": -16.9318,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0002
+            },
+            {
+              "word": "intencion",
+              "lexical_similarity": 0.8333,
+              "context_score": 0.0001,
+              "context_logprob": -20.2922,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 0.0001
+            }
+          ]
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I20",
+      "category": "correct",
+      "language": "en",
+      "original": "Aspirin may increase the risk of gastrointestinal bleeding.",
+      "expected": "Aspirin may increase the risk of gastrointestinal bleeding.",
+      "output": "Aspirin may increase the risk of gastrointestinal bleeding.",
+      "expected_corrections": [],
+      "decisions": [],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I21",
+      "category": "correct",
+      "language": "es",
+      "original": "La hipertensión requiere seguimiento médico periódico.",
+      "expected": "La hipertensión requiere seguimiento médico periódico.",
+      "output": "La hipertensión requiere seguimiento médico periódico.",
+      "expected_corrections": [],
+      "decisions": [],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I22",
+      "category": "correct",
+      "language": "en-es",
+      "original": "The paciente reported dolor abdominal after lunch.",
+      "expected": "The paciente reported dolor abdominal after lunch.",
+      "output": "The paciente reported dolor abdominal after lunch.",
+      "expected_corrections": [],
+      "decisions": [],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I23",
+      "category": "not_in_kg",
+      "language": "en",
+      "original": "The patient began taking fezolinetant for vasomotor symptoms.",
+      "expected": "The patient began taking fezolinetant for vasomotor symptoms.",
+      "output": "The patient began taking fezolinetant for vasomotor symptoms.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "fezolinetant",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I24",
+      "category": "not_in_kg",
+      "language": "en",
+      "original": "Her oncologist discussed adagrasib as a treatment option.",
+      "expected": "Her oncologist discussed adagrasib as a treatment option.",
+      "output": "Her ecologist discussed adagrasib as a treatment option.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "oncologist",
+          "error_type": "non-word",
+          "recommended": "ecologist",
+          "action": "correct",
+          "confidence": 1.0,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "ecologist",
+              "lexical_similarity": 0.83,
+              "context_score": 1.0,
+              "context_logprob": -52.2283,
+              "kg_entities": [],
+              "kg_relatedness": 0,
+              "kg_score": 0,
+              "kg_evidence": [],
+              "final_score": 1.0
+            }
+          ]
+        },
+        {
+          "token": "adagrasib",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I25",
+      "category": "not_in_kg",
+      "language": "en",
+      "original": "The clinic received a referral for a patient using mavacamten.",
+      "expected": "The clinic received a referral for a patient using mavacamten.",
+      "output": "The clinic received a referral for a patient using mavacamten.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "mavacamten",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    }
+  ],
+  "strategy2_kg": [
+    {
+      "id": "I01",
+      "category": "domain_term",
+      "language": "en",
+      "original": "The patient developed tachycardya after starting salbutamol.",
+      "expected": "The patient developed tachycardia after starting salbutamol.",
+      "output": "The patient developed tachycardia after starting salbutamol.",
+      "expected_corrections": [
+        "tachycardya->tachycardia"
+      ],
+      "decisions": [
+        {
+          "token": "tachycardya",
+          "error_type": "non-word",
+          "recommended": "tachycardia",
+          "action": "correct",
+          "confidence": 1.0,
+          "context_entities": [
+            "salbutamol"
+          ],
+          "candidates": [
+            {
+              "word": "tachycardia",
+              "lexical_similarity": 0.9091,
+              "context_score": 1.0,
+              "context_logprob": -35.7505,
+              "kg_entities": [],
+              "kg_relatedness": 0.0,
+              "kg_score": 0.0,
+              "kg_evidence": [],
+              "final_score": 1.0
+            }
+          ]
+        }
+      ],
+      "kg_mentions": {
+        "6": "salbutamol"
+      }
+    },
+    {
+      "id": "I02",
+      "category": "domain_term",
+      "language": "en",
+      "original": "A complete blood count showed low hemoglobbin levels.",
+      "expected": "A complete blood count showed low hemoglobin levels.",
+      "output": "A complete blood count showed low hemoglobin levels.",
+      "expected_corrections": [
+        "hemoglobbin->hemoglobin"
+      ],
+      "decisions": [
+        {
+          "token": "hemoglobbin",
+          "error_type": "non-word",
+          "recommended": "hemoglobin",
+          "action": "correct",
+          "confidence": 0.9903,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "hemoglobin",
+              "lexical_similarity": 0.9545,
+              "context_score": 0.9645,
+              "context_logprob": -25.2844,
+              "kg_entities": [],
+              "kg_relatedness": 0.0,
+              "kg_score": 0.0,
+              "kg_evidence": [],
+              "final_score": 0.9903
+            },
+            {
+              "word": "haemoglobin",
+              "lexical_similarity": 0.8636,
+              "context_score": 0.0354,
+              "context_logprob": -28.5905,
+              "kg_entities": [],
+              "kg_relatedness": 0.0,
+              "kg_score": 0.0,
+              "kg_evidence": [],
+              "final_score": 0.0094
+            },
+            {
+              "word": "hemoglobina",
+              "lexical_similarity": 0.8636,
+              "context_score": 0.0002,
+              "context_logprob": -33.8404,
+              "kg_entities": [],
+              "kg_relatedness": 0.0,
+              "kg_score": 0.0,
+              "kg_evidence": [],
+              "final_score": 0.0003
+            }
+          ]
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I03",
+      "category": "domain_term",
+      "language": "en",
+      "original": "The clinician documented bradycardya during the examination.",
+      "expected": "The clinician documented bradycardia during the examination.",
+      "output": "The clinician documented bradycardia during the examination.",
+      "expected_corrections": [
+        "bradycardya->bradycardia"
+      ],
+      "decisions": [
+        {
+          "token": "bradycardya",
+          "error_type": "non-word",
+          "recommended": "bradycardia",
+          "action": "correct",
+          "confidence": 1.0,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "bradycardia",
+              "lexical_similarity": 0.9091,
+              "context_score": 1.0,
+              "context_logprob": -26.0484,
+              "kg_entities": [],
+              "kg_relatedness": 0.0,
+              "kg_score": 0.0,
+              "kg_evidence": [],
+              "final_score": 1.0
+            }
+          ]
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I04",
+      "category": "domain_term",
+      "language": "en",
+      "original": "The prescription included clopidogrel for stroke prevention.",
+      "expected": "The prescription included clopidogrel for stroke prevention.",
+      "output": "The prescription included clopidogrel for stroke prevention.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "clopidogrel",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I05",
+      "category": "ne_ambiguous",
+      "language": "en",
+      "original": "The patient takes Lipitor for elevated LDL cholesterol.",
+      "expected": "The patient takes Lipitor for elevated LDL cholesterol.",
+      "output": "The patient takes Lipitor for elevated LDL cholesterol.",
+      "expected_corrections": [],
+      "decisions": [],
+      "kg_mentions": {
+        "3": "atorvastatin"
+      }
+    },
+    {
+      "id": "I06",
+      "category": "ne_ambiguous",
+      "language": "en",
+      "original": "The chart lists an allergy to penicilin.",
+      "expected": "The chart lists an allergy to penicillin.",
+      "output": "The chart lists an allergy to penicillin.",
+      "expected_corrections": [
+        "penicilin->penicillin"
+      ],
+      "decisions": [
+        {
+          "token": "penicilin",
+          "error_type": "non-word",
+          "recommended": "penicillin",
+          "action": "correct",
+          "confidence": 0.9998,
+          "context_entities": [
+            "allergy"
+          ],
+          "candidates": [
+            {
+              "word": "penicillin",
+              "lexical_similarity": 0.95,
+              "context_score": 1.0,
+              "context_logprob": -17.4593,
+              "kg_entities": [],
+              "kg_relatedness": 0.0,
+              "kg_score": 0.0,
+              "kg_evidence": [],
+              "final_score": 0.9998
+            },
+            {
+              "word": "penicilina",
+              "lexical_similarity": 0.9,
+              "context_score": 0.0,
+              "context_logprob": -29.558,
+              "kg_entities": [],
+              "kg_relatedness": 0.0,
+              "kg_score": 0.0,
+              "kg_evidence": [],
+              "final_score": 0.0002
+            }
+          ]
+        }
+      ],
+      "kg_mentions": {
+        "4": "allergy"
+      }
+    },
+    {
+      "id": "I07",
+      "category": "ne_ambiguous",
+      "language": "en",
+      "original": "A dose of levothyroxen was prescribed for hypothyroidism.",
+      "expected": "A dose of levothyroxine was prescribed for hypothyroidism.",
+      "output": "A dose of levothyroxen was prescribed for hypothyroidism.",
+      "expected_corrections": [
+        "levothyroxen->levothyroxine"
+      ],
+      "decisions": [
+        {
+          "token": "levothyroxen",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I08",
+      "category": "ne_ambiguous",
+      "language": "en",
+      "original": "The patient reported taking losartan for hypertension.",
+      "expected": "The patient reported taking losartan for hypertension.",
+      "output": "The patient reported taking losartan for hypertension.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "losartan",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [
+            "hypertension"
+          ],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {
+        "6": "hypertension"
+      }
+    },
+    {
+      "id": "I09",
+      "category": "context_meaning",
+      "language": "en",
+      "original": "The scan showed a fracture of the ileum near the hip.",
+      "expected": "The scan showed a fracture of the ilium near the hip.",
+      "output": "The scan showed a fracture of the ileum near the hip.",
+      "expected_corrections": [
+        "ileum->ilium"
+      ],
+      "decisions": [],
+      "kg_mentions": {
+        "4": "pelvic_fracture",
+        "7": "ileum"
+      }
+    },
+    {
+      "id": "I10",
+      "category": "context_meaning",
+      "language": "en",
+      "original": "The patient reported pain in the lumber region of the spine.",
+      "expected": "The patient reported pain in the lumbar region of the spine.",
+      "output": "The patient reported pain in the lumber region of the spine.",
+      "expected_corrections": [
+        "lumber->lumbar"
+      ],
+      "decisions": [],
+      "kg_mentions": {
+        "3": "pain"
+      }
+    },
+    {
+      "id": "I11",
+      "category": "context_meaning",
+      "language": "en",
+      "original": "Take one does of digoxin every morning.",
+      "expected": "Take one dose of digoxin every morning.",
+      "output": "Take one does of digoxin every morning.",
+      "expected_corrections": [
+        "does->dose"
+      ],
+      "decisions": [
+        {
+          "token": "digoxin",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I12",
+      "category": "context_meaning",
+      "language": "en",
+      "original": "The physician examined the patients mucus membrane.",
+      "expected": "The physician examined the patient’s mucous membrane.",
+      "output": "The physician examined the patients mucus membrane.",
+      "expected_corrections": [
+        "patients->patient’s",
+        "mucus->mucous"
+      ],
+      "decisions": [],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I13",
+      "category": "alias",
+      "language": "en",
+      "original": "The record says COPD and chronic obstructive pulmonary disease.",
+      "expected": "The record says COPD and chronic obstructive pulmonary disease.",
+      "output": "The record says COPD and chronic obstructive pulmonary disease.",
+      "expected_corrections": [],
+      "decisions": [],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I14",
+      "category": "alias",
+      "language": "en",
+      "original": "The patient was given ASA, also known as acetylsalicylic acid.",
+      "expected": "The patient was given ASA, also known as acetylsalicylic acid.",
+      "output": "The patient was given ASA, also known as acetylsalicylic acid.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "acetylsalicylic",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [
+            "aspirin"
+          ],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {
+        "4": "aspirin"
+      }
+    },
+    {
+      "id": "I15",
+      "category": "alias",
+      "language": "en",
+      "original": "Her medication list includes Plavix and clopidogrel.",
+      "expected": "Her medication list includes Plavix and clopidogrel.",
+      "output": "Her medication list includes Plavix and clopidogrel.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "clopidogrel",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I16",
+      "category": "code_mixed",
+      "language": "en-es",
+      "original": "El paciente presenta tos y dificultad para respirar.",
+      "expected": "El paciente presenta tos y dificultad para respirar.",
+      "output": "El paciente presenta tos y dificultad para respirar.",
+      "expected_corrections": [],
+      "decisions": [],
+      "kg_mentions": {
+        "3": "cough"
+      }
+    },
+    {
+      "id": "I17",
+      "category": "code_mixed",
+      "language": "es",
+      "original": "La paciente tiene diabetis y toma metformina.",
+      "expected": "La paciente tiene diabetes y toma metformina.",
+      "output": "La paciente tiene diabetes y toma metformina.",
+      "expected_corrections": [
+        "diabetis->diabetes"
+      ],
+      "decisions": [
+        {
+          "token": "diabetis",
+          "error_type": "non-word",
+          "recommended": "diabetes",
+          "action": "correct",
+          "confidence": 0.9997,
+          "context_entities": [
+            "metformin"
+          ],
+          "candidates": [
+            {
+              "word": "diabetes",
+              "lexical_similarity": 0.9125,
+              "context_score": 0.9968,
+              "context_logprob": -29.3794,
+              "kg_entities": [
+                "diabetes"
+              ],
+              "kg_relatedness": 1.0,
+              "kg_score": 3.0,
+              "kg_evidence": [
+                "metformin -TREATS-> diabetes"
+              ],
+              "final_score": 0.9997
+            },
+            {
+              "word": "diabetic",
+              "lexical_similarity": 0.875,
+              "context_score": 0.0032,
+              "context_logprob": -35.1129,
+              "kg_entities": [],
+              "kg_relatedness": 0.0,
+              "kg_score": 0.0,
+              "kg_evidence": [],
+              "final_score": 0.0003
+            }
+          ]
+        }
+      ],
+      "kg_mentions": {
+        "6": "metformin"
+      }
+    },
+    {
+      "id": "I18",
+      "category": "code_mixed",
+      "language": "en-es",
+      "original": "The paciente takes warfarina cada mañana.",
+      "expected": "The paciente takes warfarina cada mañana.",
+      "output": "The paciente takes warfarina cada mañana.",
+      "expected_corrections": [],
+      "decisions": [],
+      "kg_mentions": {
+        "3": "warfarin"
+      }
+    },
+    {
+      "id": "I19",
+      "category": "code_mixed",
+      "language": "es",
+      "original": "El médico indicó amoxicilina para la infeccion.",
+      "expected": "El médico indicó amoxicilina para la infección.",
+      "output": "El médico indicó amoxicilina para la infección.",
+      "expected_corrections": [
+        "infeccion->infección"
+      ],
+      "decisions": [
+        {
+          "token": "infeccion",
+          "error_type": "non-word",
+          "recommended": "infección",
+          "action": "correct",
+          "confidence": 0.9999,
+          "context_entities": [
+            "amoxicillin"
+          ],
+          "candidates": [
+            {
+              "word": "infección",
+              "lexical_similarity": 0.9667,
+              "context_score": 0.9945,
+              "context_logprob": -10.6367,
+              "kg_entities": [
+                "bacterial_infection"
+              ],
+              "kg_relatedness": 1.0,
+              "kg_score": 3.0,
+              "kg_evidence": [
+                "amoxicillin -TREATS-> bacterial_infection"
+              ],
+              "final_score": 0.9999
+            },
+            {
+              "word": "inyección",
+              "lexical_similarity": 0.8556,
+              "context_score": 0.0036,
+              "context_logprob": -16.2708,
+              "kg_entities": [],
+              "kg_relatedness": 0.0,
+              "kg_score": 0.0,
+              "kg_evidence": [],
+              "final_score": 0.0001
+            },
+            {
+              "word": "infection",
+              "lexical_similarity": 0.8889,
+              "context_score": 0.0,
+              "context_logprob": -23.5619,
+              "kg_entities": [
+                "bacterial_infection"
+              ],
+              "kg_relatedness": 1.0,
+              "kg_score": 3.0,
+              "kg_evidence": [
+                "amoxicillin -TREATS-> bacterial_infection"
+              ],
+              "final_score": 0.0
+            },
+            {
+              "word": "infecciones",
+              "lexical_similarity": 0.8182,
+              "context_score": 0.0018,
+              "context_logprob": -16.9318,
+              "kg_entities": [],
+              "kg_relatedness": 0.0,
+              "kg_score": 0.0,
+              "kg_evidence": [],
+              "final_score": 0.0
+            }
+          ]
+        }
+      ],
+      "kg_mentions": {
+        "3": "amoxicillin",
+        "6": "bacterial_infection"
+      }
+    },
+    {
+      "id": "I20",
+      "category": "correct",
+      "language": "en",
+      "original": "Aspirin may increase the risk of gastrointestinal bleeding.",
+      "expected": "Aspirin may increase the risk of gastrointestinal bleeding.",
+      "output": "Aspirin may increase the risk of gastrointestinal bleeding.",
+      "expected_corrections": [],
+      "decisions": [],
+      "kg_mentions": {
+        "0": "aspirin",
+        "7": "bleeding"
+      }
+    },
+    {
+      "id": "I21",
+      "category": "correct",
+      "language": "es",
+      "original": "La hipertensión requiere seguimiento médico periódico.",
+      "expected": "La hipertensión requiere seguimiento médico periódico.",
+      "output": "La hipertensión requiere seguimiento médico periódico.",
+      "expected_corrections": [],
+      "decisions": [],
+      "kg_mentions": {
+        "1": "hypertension"
+      }
+    },
+    {
+      "id": "I22",
+      "category": "correct",
+      "language": "en-es",
+      "original": "The paciente reported dolor abdominal after lunch.",
+      "expected": "The paciente reported dolor abdominal after lunch.",
+      "output": "The paciente reported dolor abdominal after lunch.",
+      "expected_corrections": [],
+      "decisions": [],
+      "kg_mentions": {
+        "3": "pain"
+      }
+    },
+    {
+      "id": "I23",
+      "category": "not_in_kg",
+      "language": "en",
+      "original": "The patient began taking fezolinetant for vasomotor symptoms.",
+      "expected": "The patient began taking fezolinetant for vasomotor symptoms.",
+      "output": "The patient began taking fezolinetant for vasomotor symptoms.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "fezolinetant",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I24",
+      "category": "not_in_kg",
+      "language": "en",
+      "original": "Her oncologist discussed adagrasib as a treatment option.",
+      "expected": "Her oncologist discussed adagrasib as a treatment option.",
+      "output": "Her ecologist discussed adagrasib as a treatment option.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "oncologist",
+          "error_type": "non-word",
+          "recommended": "ecologist",
+          "action": "correct",
+          "confidence": 1.0,
+          "context_entities": [],
+          "candidates": [
+            {
+              "word": "ecologist",
+              "lexical_similarity": 0.83,
+              "context_score": 1.0,
+              "context_logprob": -52.2283,
+              "kg_entities": [],
+              "kg_relatedness": 0.0,
+              "kg_score": 0.0,
+              "kg_evidence": [],
+              "final_score": 1.0
+            }
+          ]
+        },
+        {
+          "token": "adagrasib",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    },
+    {
+      "id": "I25",
+      "category": "not_in_kg",
+      "language": "en",
+      "original": "The clinic received a referral for a patient using mavacamten.",
+      "expected": "The clinic received a referral for a patient using mavacamten.",
+      "output": "The clinic received a referral for a patient using mavacamten.",
+      "expected_corrections": [],
+      "decisions": [
+        {
+          "token": "mavacamten",
+          "error_type": "non-word",
+          "recommended": null,
+          "action": "keep",
+          "confidence": 0.0,
+          "context_entities": [],
+          "candidates": []
+        }
+      ],
+      "kg_mentions": {}
+    }
+  ]
+}
