@@ -1,0 +1,27 @@
+KG parameters: {'kappa': 3.0, 'nu': 0.0}
+taskA_as_is                  CorrAcc=0.136  FCR=0.060  NEPres=0.931  P=0.257 R=0.409 F1=0.316  SentAcc=0.314
+strategy1_lexical_context    CorrAcc=0.182  FCR=0.016  NEPres=0.931  P=0.455 R=0.455 F1=0.455  SentAcc=0.400
+strategy2_kg                 CorrAcc=0.773  FCR=0.004  NEPres=1.000  P=0.900 R=0.818 F1=0.857  SentAcc=0.829
+
+Per category (S1 -> S2) correction accuracy | NE preservation
+  alias            0.00 -> 1.00   | 0.89 -> 1.00
+  code_mixed       0.25 -> 0.75   | 1.00 -> 1.00
+  context_meaning  0.00 -> 0.25   | 0.67 -> 1.00
+  correct          0.00 -> 0.00   | 1.00 -> 1.00
+  domain_term      0.60 -> 1.00   | 1.00 -> 1.00
+  ne_ambiguous     0.00 -> 1.00   | 1.00 -> 1.00
+  not_in_kg        0.00 -> 0.00   | 1.00 -> 1.00
+
+Sentences S2 got wrong:
+  B12 [context_meaning] The x-ray showed a fracture of the ileum near the hip.
+        expected: The x-ray showed a fracture of the ilium near the hip.
+  B14 [context_meaning] Take one does of insulin before each meal.
+        expected: Take one dose of insulin before each meal.
+  B15 [context_meaning] An enlarged prostrate can cause urinary retention.
+        expected: An enlarged prostate can cause urinary retention.
+  B26 [code_mixed] Prescribed amoxicilina for pneumonia, fiebre persists.
+        expected: Prescribed amoxicilina for neumonía, fiebre persists.
+  B31 [not_in_kg] The patient was switched to Jardiance for glycerin control.
+        expected: The patient was switched to Jardiance for glycemic control.
+  B33 [not_in_kg] She was prescribed Keytrudda for lung cancer.
+        expected: She was prescribed Keytruda for lung cancer.

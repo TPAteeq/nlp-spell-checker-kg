@@ -1,0 +1,38 @@
+
+B06 'Celebex' (expected 'Celebrex') - celecoxib -TREATS-> arthritis removed
+  before: -> 'Celebrex'       [non-word / correct (conf 0.99)] celebrex=0.991(kg 3.0), celebre=0.004(kg 0.0), celebra=0.003(kg 0.0), celebró=0.001(kg 0.0)
+  after : -> 'Celebrex'       [non-word / correct (conf 0.96)] celebrex=0.961(kg 1.5), celebre=0.020(kg 0.0), celebra=0.011(kg 0.0), celebró=0.003(kg 0.0)
+
+B07 'Celexia' (expected 'Celexa') - citalopram -TREATS-> depression removed
+  before: -> 'Celexa'         [non-word / correct (conf 0.97)] celexa=0.972(kg 3.0), celia=0.019(kg 0.0), alexia=0.008(kg 0.0), celeriac=0.002(kg 0.0)
+  after : -> 'Celexa'         [non-word / correct (conf 0.63)] celexa=0.629(kg 0.0), celia=0.242(kg 0.0), alexia=0.101(kg 0.0), celeriac=0.025(kg 0.0)
+
+B08 'Lamictel' (expected 'Lamictal') - lamotrigine -TREATS-> epilepsy removed AND wrong edge terbinafine -TREATS-> epilepsy added
+  before: -> 'Lamictal'       [non-word / correct (conf 1.00)] lamictal=1.000(kg 3.0)
+  after : -> 'Lamictal'       [non-word / correct (conf 1.00)] lamictal=1.000(kg 0.0)
+
+B19 'Acetaminophin' (expected 'Acetaminophen') - English alias 'acetaminophen' removed from paracetamol
+  before: -> 'Acetaminophen'  [non-word / correct (conf 1.00)] acetaminophen=1.000(kg 3.0)
+  after : -> 'Acetaminophin'  [protected: unknown proper noun (preserved)] 
+
+B22 'cabesa' (expected 'cabeza') - Spanish label 'dolor de cabeza' removed from headache
+  before: -> 'cabeza'         [non-word / correct (conf 0.53)] cabeza=0.532(kg 1.5), caves=0.160(kg 0.0), cubes=0.112(kg 0.0), cases=0.087(kg 0.0)
+  after : -> 'cabesa'         [non-word / keep (conf 0.27)] caves=0.272(kg 0.0), cabeza=0.202(kg 0.0), cubes=0.190(kg 0.0), cases=0.148(kg 0.0)
+
+B29 'reflujo' (expected 'reflujo') - Spanish label 'reflujo' removed from GERD
+  before: -> 'reflujo'        [protected: knowledge-graph entity 'gerd' (label: reflujo)] 
+  after : -> 'reflejo'        [non-word / correct (conf 0.75)] reflejo=0.749(kg 0.0), refleja=0.093(kg 0.0), refleje=0.063(kg 0.0), reflejó=0.029(kg 0.0)
+
+B10 'Hydroxizine' (expected 'Hydroxyzine') - entity hydroxyzine (and its relations) removed
+  before: -> 'Hydroxyzine'    [non-word / correct (conf 1.00)] hydroxyzine=1.000(kg 3.0), hydralazine=0.000(kg 0.0)
+  after : -> 'Hydroxizine'    [protected: unknown name at sentence start (preserved)] 
+
+B06 'Celebex' (expected 'Celebrex') - celecoxib -TREATS-> arthritis removed AND wrong edge fosphenytoin (Cerebyx) -TREATS-> arthritis added
+  before: -> 'Celebrex'       [non-word / correct (conf 0.99)] celebrex=0.991(kg 3.0), celebre=0.004(kg 0.0), celebra=0.003(kg 0.0), celebró=0.001(kg 0.0)
+  after : -> 'Celebrex'       [non-word / correct (conf 0.93)] celebrex=0.934(kg 1.5), cerebyx=0.029(kg 3.0), celebre=0.019(kg 0.0), celebra=0.011(kg 0.0)
+
+B11 'Hydralazene' (expected 'Hydralazine') - wrong edge hydroxyzine -TREATS-> hypertension added
+  before: -> 'Hydralazine'    [non-word / correct (conf 1.00)] hydralazine=1.000(kg 1.5), hidralazina=0.000(kg 1.5)
+  after : -> 'Hydralazine'    [non-word / correct (conf 1.00)] hydralazine=1.000(kg 1.5), hidralazina=0.000(kg 1.5)
+
+wrote results/task_b_perturbation.json and .md

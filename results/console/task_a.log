@@ -1,0 +1,40 @@
+baseline     P=0.653 R=0.696 F1=0.674 CorrAcc=0.587 FCR=0.026 SentAcc=0.542
+intelligent  P=0.913 R=0.913 F1=0.913 CorrAcc=0.761 FCR=0.009 SentAcc=0.708
+
+Per-category (baseline -> intelligent): correction accuracy / false correction rate
+  ambiguous      CorrAcc 0.50 -> 0.50   FCR 0.000 -> 0.000   F1 0.93 -> 1.00
+  correct        CorrAcc 0.00 -> 0.00   FCR 0.000 -> 0.027   F1 0.00 -> 0.00
+  multiple       CorrAcc 0.65 -> 0.85   FCR 0.000 -> 0.000   F1 0.86 -> 0.97
+  non_word       CorrAcc 1.00 -> 0.88   FCR 0.000 -> 0.000   F1 1.00 -> 1.00
+  proper_domain  CorrAcc 1.00 -> 0.50   FCR 0.111 -> 0.000   F1 0.20 -> 0.50
+  real_word      CorrAcc 0.00 -> 0.75   FCR 0.020 -> 0.020   F1 0.00 -> 0.80
+
+Sentences the intelligent checker got wrong:
+  A05 [non_word] The restraint was closed on Monday.
+        expected: The restaurant was closed on Monday.
+  A12 [real_word] Please except my apology for the delay.
+        expected: Please accept my apology for the delay.
+  A13 [real_word] The dog waged its tail happily.
+        expected: The dog wagged its tail happily.
+  A15 [real_word] I need to by some milk on the way home.
+        expected: I need to buy some milk on the way home.
+  A19 [multiple] My friend sent me a message last nite.
+        expected: My friend sent me a message last night.
+  A20 [multiple] The weather forecast said it will rain tomorrow.
+        expected: The weather forecast says it will rain tomorrow.
+  A23 [multiple] We should of finished the assignment yesterday.
+        expected: We should have finished the assignment yesterday.
+  A26 [ambiguous] She fell down and hurt her hed badly.
+        expected: She fell down and hurt her head badly.
+  A28 [ambiguous] The and was blowing very hard last night.
+        expected: The wind was blowing very hard last night.
+  A29 [ambiguous] He fought the ball with one hand.
+        expected: He caught the ball with one hand.
+  A31 [ambiguous] The boys on the corner was sold last year.
+        expected: The house on the corner was sold last year.
+  A39 [proper_domain] The meeting with Ms. Okonkwo is scheduled for Wensday.
+        expected: The meeting with Ms. Okonkwo is scheduled for Wednesday.
+  A44 [correct] Their planning to travel to Spain in the summer.
+        expected: They're planning to travel to Spain in the summer.
+  A48 [correct] I would rather walk then wait for the bus.
+        expected: I would rather walk than wait for the bus.

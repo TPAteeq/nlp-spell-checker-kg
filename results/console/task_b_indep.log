@@ -1,0 +1,27 @@
+KG parameters: {'kappa': 3.0, 'nu': 0.0}
+taskA_as_is                  CorrAcc=0.417  FCR=0.082  NEPres=1.000  P=0.184 R=0.583 F1=0.280  SentAcc=0.520
+strategy1_lexical_context    CorrAcc=0.500  FCR=0.005  NEPres=1.000  P=0.350 R=0.583 F1=0.438  SentAcc=0.760
+strategy2_kg                 CorrAcc=0.500  FCR=0.005  NEPres=1.000  P=0.438 R=0.583 F1=0.500  SentAcc=0.760
+
+Per category (S1 -> S2) correction accuracy | NE preservation
+  alias            0.00 -> 0.00   | 1.00 -> 1.00
+  code_mixed       1.00 -> 1.00   | 1.00 -> 1.00
+  context_meaning  0.00 -> 0.00   | 1.00 -> 1.00
+  correct          0.00 -> 0.00   | 1.00 -> 1.00
+  domain_term      1.00 -> 1.00   | 1.00 -> 1.00
+  ne_ambiguous     0.50 -> 0.50   | 1.00 -> 1.00
+  not_in_kg        0.00 -> 0.00   | 1.00 -> 1.00
+
+Sentences S2 got wrong:
+  I07 [ne_ambiguous] A dose of levothyroxen was prescribed for hypothyroidism.
+        expected: A dose of levothyroxine was prescribed for hypothyroidism.
+  I09 [context_meaning] The scan showed a fracture of the ileum near the hip.
+        expected: The scan showed a fracture of the ilium near the hip.
+  I10 [context_meaning] The patient reported pain in the lumber region of the spine.
+        expected: The patient reported pain in the lumbar region of the spine.
+  I11 [context_meaning] Take one does of digoxin every morning.
+        expected: Take one dose of digoxin every morning.
+  I12 [context_meaning] The physician examined the patients mucus membrane.
+        expected: The physician examined the patient’s mucous membrane.
+  I24 [not_in_kg] Her ecologist discussed adagrasib as a treatment option.
+        expected: Her oncologist discussed adagrasib as a treatment option.
