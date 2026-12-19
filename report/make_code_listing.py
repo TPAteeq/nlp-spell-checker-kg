@@ -57,7 +57,7 @@ pre{{font:9px/1.35 Menlo,Consolas,monospace;white-space:pre-wrap;word-break:brea
 padding:8px;border:1px solid #e4e7eb}} img{{max-width:100%;border:1px solid #e4e7eb;margin:6px 0 18px}}
 .part{{page-break-before:always}}</style></head><body>
 <h1>NLP Applications, Assignment 1 (PS5): Intelligent spell checker with KG-assisted multilingual correction</h1>
-<p>Group 68. Source code and the output it produces. Repository: https://github.com/TPAteeq/nlp-spell-checker-kg</p>
+<p>Group 68: Mohammed Ateequddin (2025ab05144), Mohammed Nihal Shareef (2025aa05953), Md Shakeeb Ashraf (2025aa05144), Mondeddu Radhika (2025ab05301).</p><p>Source code and the output it produces. Repository: https://github.com/TPAteeq/nlp-spell-checker-kg</p>
 <h2>Part 1: source code</h2><ol>{''.join(toc)}</ol>
 {''.join(body)}
 <div class="part"><h1>Part 2: output</h1>{''.join(out)}</div></body></html>"""

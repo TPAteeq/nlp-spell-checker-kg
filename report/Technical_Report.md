@@ -1,7 +1,12 @@
 ---
 title: "Intelligent Spell Checker with Knowledge Graph-Assisted Multilingual Correction"
 subtitle: "NLP Applications – Assignment 1, Problem Statement 5 – Technical Report"
-author: "Mohammed Ateequddin (2025ab05144), Group 68"
+author:
+  - "Group 68"
+  - "Mohammed Ateequddin (2025ab05144)"
+  - "Mohammed Nihal Shareef (2025aa05953)"
+  - "Md Shakeeb Ashraf (2025aa05144)"
+  - "Mondeddu Radhika (2025ab05301)"
 ---
 
 # 1. Overview
@@ -652,6 +657,10 @@ For a small, safety-sensitive, bilingual checker, I think the evidence points to
 For Task A, a carefully built noisy-channel ranker beats the dictionary + edit-distance baseline on every detection metric. It combines a weighted error model, phonetic candidates, a Kneser-Ney context model, protection rules and the option to keep a word when unsure. Correction accuracy rises by 17 points and false corrections drop by about two thirds.
 
 Task B shows what lexical and context models are missing for domain text: knowledge of the entities themselves. A small bilingual healthcare graph lifts correction accuracy from 0.18 to 0.77, and every decision can be traced to a relation. The perturbation experiment is the caveat I'd stress. When the graph is missing an entity or contains a wrong fact, the checker can be confidently wrong. The architecture I propose answers that with agreement between signals, provenance for every fact, and a rule that entity-changing corrections always go to the user. The Task B numbers should also be read with Section 3.10 in mind.
+
+# Use of AI tools
+
+AI assistants were used to help write and debug code, run and check experiments, and draft and edit parts of this report. The group reviewed and tested all submitted work and is responsible for it. Every reported number comes from the scripts in the repository.
 
 # References
 
