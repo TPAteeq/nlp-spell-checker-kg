@@ -134,6 +134,7 @@ evaluation/                 metrics, tuning, evaluation, perturbation, figure sc
 results/                    experiment outputs (JSON, CSV, Markdown, PNG)
 report/                     report and figures
 screenshots/                screenshots and the script that takes them
+screenshots/virtual_lab/    screenshots of the run on BITS Prayogshala
 ```
 
 When you submit, you can leave out `.venv/`, `cache/` and `nltk_data/`. They are large and the setup steps recreate them.

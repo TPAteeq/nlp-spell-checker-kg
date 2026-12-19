@@ -44,6 +44,18 @@ I tested this sequence from scratch in a clean folder (new virtual environment, 
 
 No GPU or pretrained neural model is involved. The first start builds the dictionaries, the phonetic index and the n-gram models, which takes about a minute, and caches them. After that the app starts in a couple of seconds. An English sentence takes 10–200 ms to check, and the bilingual KG mode takes about a second.
 
+### Run on BITS Prayogshala
+
+The project was also run on the BITS Prayogshala virtual lab on 18 December 2026. The steps were: clone the GitHub repository, install the requirements, then run `run_all.sh` and the web app. Nine screenshots are in `screenshots/virtual_lab/`. I cropped off the browser's address bar because it showed the lab session token.
+
+The Task A numbers in the lab match the ones in this report exactly: F1 0.913, correction accuracy 0.761 and FCR 0.009 for the intelligent checker, from the same 2,916-configuration dev-set search. The lab run used the code from before the Task B fixes in Section 3.11, so its Task B and perturbation output (screenshots 06 and 09) shows the earlier κ = 4, ν = 0.5 scores. Section 3 uses the final code.
+
+![The web app running in the Prayogshala lab (Task A mode).](../screenshots/virtual_lab/01_app_task_a.jpg)
+
+![Lab terminal: the server prints the original text, the corrected text and each user decision.](../screenshots/virtual_lab/04_terminal_user_decisions.jpg)
+
+![Lab terminal: Task A evaluation, with the same numbers as Section 2.5.](../screenshots/virtual_lab/05_task_a_evaluation.jpg)
+
 ## 2.2 How a word gets checked
 
 The tokenizer keeps character offsets for every token. This lets the UI highlight errors in place and apply corrections without touching spacing or punctuation. It also splits sentences, ignoring the period in titles such as *Dr.* and *Ms.*
@@ -676,4 +688,5 @@ Task B shows what lexical and context models are missing for domain text: knowle
 | Strategy 1 vs Strategy 2 | `results/task_b_summary.json`, `task_b_details.json`, `task_b_per_sentence.csv`, `task_b_metrics.png`; holdout: `results/task_b_independent_*` |
 | perturbation results | `results/task_b_perturbation.{json,md}` |
 | tuning logs | `results/tuning_task_a.json`, `results/tuning_task_b.json` |
-| screenshots | `screenshots/01–08_*.png` |
+| screenshots | `screenshots/01–08_*.png`; virtual lab: `screenshots/virtual_lab/` |
+| code and output (PDF/HTML) | `report/Code_and_Output.{pdf,html}` (`python report/make_code_listing.py`) |
